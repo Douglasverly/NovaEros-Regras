@@ -237,6 +237,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ### Magias específicas de Classe Mística
 
+**Afinidades Rúnicas:** qualquer Afinidade Rúnica habilitada permite sacrificar o turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso e penitências que impeçam a recarga. Possuir mais de uma afinidade não concede ações adicionais de recarga.
+
 **Afinidade Rúnico Glacial.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
 
 **Afinidade Rúnico Flamejante.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
