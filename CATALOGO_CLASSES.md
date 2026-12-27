@@ -2,7 +2,7 @@
 
 **Primeiro arco · Guia de referência para jogadores e narradores · Edição de revisão**
 
-Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as classes e descrições de habilidades de classe, subclasse e magias. A escolha de uma classe não concede todas as habilidades automaticamente: respeite os espaços, desbloqueios, estágios, custos, requisitos e autorizações descritos no manual. As especializações apresentadas dependem da disponibilidade na campanha; não se presumem efeitos que não estejam na descrição. O narrador arbitra aplicações circunstanciais e vantagens expressamente narrativas. Qualquer exceção às regras de jogo expressamente autorizada por ele vale para sua própria campanha, sem alterar o padrão oficial. A classificação por peso não proíbe equipar armas ou armaduras sem perícia; consulte a regra de perícia e sua tabela de bônus no manual. Para características raciais e habilidades de raça, consulte o [Catálogo de raças](CATALOGO_RACAS.md).
+Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as classes e descrições de habilidades de classe, subclasse e magias. A escolha de uma classe não concede todas as habilidades automaticamente: respeite os espaços, desbloqueios, estágios, custos, requisitos e autorizações descritos no manual. As especializações apresentadas dependem da disponibilidade na campanha; não se presumem efeitos que não estejam na descrição. Arredonde para baixo todo resultado final fracionário, preservando a precisão intermediária e os limites de cada regra. O narrador arbitra aplicações circunstanciais e vantagens expressamente narrativas. Qualquer exceção às regras de jogo expressamente autorizada por ele vale para sua própria campanha, sem alterar o padrão oficial. A classificação por peso não proíbe equipar armas ou armaduras sem perícia; consulte a regra de perícia e sua tabela de bônus no manual. Para características raciais e habilidades de raça, consulte o [Catálogo de raças](CATALOGO_RACAS.md).
 
 ## Índice
 
@@ -265,7 +265,7 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Penitência Branda (Atributos Físicos).** Feitiços que têm como penitência restrição, redução ou bloqueio parcial ou total dos atributos físicos (HP, Vigor, Força, Resistência, Velocidade e Inteligência) terão redução de 10% do efeito a cada estágio.
 
-**Penitência Branda (Tempo de Reutilização).** Reduz em 1,5 turno por estágio o intervalo necessário para reutilizar um feitiço, respeitando o mínimo de 1 turno. Não se aplica aos feitiços que já possuem intervalo de 1 turno.
+**Penitência Branda (Tempo de Reutilização).** Reduz em 1,5 turno por estágio o intervalo necessário para reutilizar um feitiço, respeitando o mínimo de 1 turno. Não se aplica aos feitiços que já possuem intervalo de 1 turno. Calcule a redução e arredonde o intervalo final para baixo, respeitando o mínimo.
 
 **Penitência Branda (Estafa).** Feitiços que causam estafa após a utilização terão redução do efeito danoso de 10% a cada estágio.
 
