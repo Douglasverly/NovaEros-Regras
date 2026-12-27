@@ -59,6 +59,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ### Habilidades de classe
 
+**Alvos Múltiplos.** Permite disparar mais de uma flecha simultaneamente, contra um único alvo ou vários alvos. A cada estágio permite uma flecha adicional: estágio I, até 2 flechas; estágio II, até 3; estágio III, até 4.
+
 **Disparo Cego.** Tornam seus sentidos mais apurados para efetuar disparos rápidos em casos de ataques surpresas em pontos cegos. A cada Estágio sua reação dobra em situações de ações rápidas.
 
 **Disparo Desfavorável.** Da a possibilidade do Arqueiro efetuar disparos em terrenos desfavoráveis sem perder dano nas flechas. No primeiro estágio: Disparo deitado. Segundo Estágio: Campo aberto com ventania. Terceiro Estágio: Disparo no Ar.
