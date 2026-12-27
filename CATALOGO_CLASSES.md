@@ -443,6 +443,16 @@ Proteção, artes marciais e conjuração de equipamentos rúnicos.
 
 **Camuflagem.** Essa Habilidade da Total discrição ao Caçador Selvagem em áreas de mata densa ou pantanoso. A cada Estágio reduz a possibilidade de Sorte do Oponente em -1.
 
+#### Caçador Bestial
+
+**Dominador.** Permite ao Caçador Bestial controlar feras. Uma fera torna-se passível de domínio ao atingir o limite de HP correspondente ao estágio da habilidade:
+
+| Estágio | Limite de HP da fera |
+|---|---:|
+| I | 10% |
+| II | 25% |
+| III | 50% |
+
 #### Caçador da Noite
 
 **Sangue Puro.** Habilidade que Aumenta a resistência do Caçador da Noite de ser afetado por Vampiros e Lycans. Acréscimo de +50 de Defesa a cada Estágio contra Ataque de Vampiros e Lycans.
