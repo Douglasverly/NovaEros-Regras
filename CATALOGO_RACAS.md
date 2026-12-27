@@ -812,7 +812,7 @@ Habilidade que permite que o Lycan espalhe sua maldição e tenha controle sobre
 
 ### Uivo Atordoador
 
-Uivo mágico que atordoa o oponente por três turnos e reduz inicialmente sua Inteligência e Velocidade em 10%. A cada estágio, acrescenta um turno à duração, 10% à redução desses atributos e um turno ao intervalo entre ativações. A restrição de uso se refere ao intervalo de reutilização; respeite o intervalo inicial adotado pelo narrador.
+Uivo mágico que atordoa o oponente por três turnos e reduz inicialmente sua Inteligência e Velocidade em 10%. A cada estágio, acrescenta um turno à duração, 10% à redução desses atributos e um turno ao intervalo entre ativações. O intervalo inicial de reutilização no estágio zero é de 0 turnos e aumenta um turno por estágio (I: 1 turno, II: 2, III: 3, IV: 4, V: 5). A restrição de uso refere-se a esse intervalo entre ativações.
 
 ### Perícia
 
