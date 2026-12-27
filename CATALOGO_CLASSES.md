@@ -497,6 +497,16 @@ Proteção, artes marciais e conjuração de equipamentos rúnicos.
 
 **Transcendência.** Habilidade do Eremita de elevação espiritual através de meditação dobrando todos seus status físicos, crítico, Defesa Instintiva e Rúnico. No Primeiro Estágio: 3 Turnos. No Segundo Estágio: 6 Turnos. No Terceiro Estágio: 8 Turnos + acréscimo de 200 HP, Rúnico e Vigor.
 
+#### Punidor
+
+**Abate Cruel.** Permite ao Punidor combinar Críticos em um ataque, com Chances de Uso adicionais destinadas ao Crítico e garantias de ATK base em cada movimento.
+
+| Estágio | Chance de Uso para Crítico | 1º movimento | 2º movimento | 3º movimento |
+|---|---:|---:|---:|---:|
+| I | +1 | 25% | 20% | 15% |
+| II | +2 | 50% | 40% | 30% |
+| III | +3 | 75% | 60% | 45% |
+
 #### Exorcista
 
 **Exorcismo.** A cada Estágio é acrescentado +2 em quatro dados d6 em Exorcismo e +80 de dano em Ataque contra demônios.
