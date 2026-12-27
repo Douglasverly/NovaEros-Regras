@@ -2,7 +2,7 @@
 
 **Primeiro arco · Guia de referência para jogadores e narradores · Edição de revisão**
 
-Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as classes e descrições de habilidades de classe, subclasse e magias. A escolha de uma classe não concede todas as habilidades automaticamente: respeite os espaços, desbloqueios, estágios, custos, requisitos e autorizações descritos no manual. As especializações apresentadas dependem da disponibilidade na campanha; não se presumem efeitos que não estejam na descrição. O narrador arbitra aplicações circunstanciais e vantagens expressamente narrativas. A classificação por peso não proíbe equipar armas ou armaduras sem perícia; consulte a regra de perícia e sua tabela de bônus no manual. Para características raciais e habilidades de raça, consulte o [Catálogo de raças](CATALOGO_RACAS.md).
+Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as classes e descrições de habilidades de classe, subclasse e magias. A escolha de uma classe não concede todas as habilidades automaticamente: respeite os espaços, desbloqueios, estágios, custos, requisitos e autorizações descritos no manual. As especializações apresentadas dependem da disponibilidade na campanha; não se presumem efeitos que não estejam na descrição. O narrador arbitra aplicações circunstanciais e vantagens expressamente narrativas. Qualquer exceção às regras de jogo expressamente autorizada por ele vale para sua própria campanha, sem alterar o padrão oficial. A classificação por peso não proíbe equipar armas ou armaduras sem perícia; consulte a regra de perícia e sua tabela de bônus no manual. Para características raciais e habilidades de raça, consulte o [Catálogo de raças](CATALOGO_RACAS.md).
 
 ## Índice
 
@@ -211,7 +211,7 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ## Mago (Classe Mística)
 
-**Classe leve.** Exclusiva de Humanos na criação padrão, salvo exceção autorizada pelo narrador. O Mago desenvolve áreas de estudo e utiliza magias. As habilidades básicas místicas disputam os dois espaços de classe; as magias ficam em lista de espaços próprios, em quantidade determinada pelo narrador. A escolha, liberação, progressão de magias e graus de estudo seguem as regras do manual. É possível desenvolver mais de uma área de estudo mediante autorização do narrador.
+**Classe leve.** Exclusiva de Humanos na criação padrão, salvo exceção autorizada pelo narrador. O Mago desenvolve áreas de estudo e utiliza magias. As habilidades básicas místicas disputam os dois espaços de classe; as magias ficam em lista de espaços próprios, em quantidade determinada pelo narrador. A escolha, liberação, progressão de magias e graus de estudo seguem as regras do manual. É possível desenvolver mais de uma área de estudo mediante autorização do narrador. Uma magia pode avançar para um estágio superior ao grau da área se o narrador autorizar.
 
 ### Habilidades básicas de classe
 
