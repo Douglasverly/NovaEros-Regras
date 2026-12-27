@@ -265,6 +265,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Penitência Branda (Atributos Físicos).** Feitiços que têm como penitência restrição, redução ou bloqueio parcial ou total dos atributos físicos (HP, Vigor, Força, Resistência, Velocidade e Inteligência) terão redução de 10% do efeito a cada estágio.
 
+**Penitência Branda (Tempo de Reutilização).** Reduz em 1,5 turno por estágio o intervalo necessário para reutilizar um feitiço, respeitando o mínimo de 1 turno. Não se aplica aos feitiços que já possuem intervalo de 1 turno.
+
 **Penitência Branda (Estafa).** Feitiços que causam estafa após a utilização terão redução do efeito danoso de 10% a cada estágio.
 
 ### Magias por área de estudo
