@@ -80,7 +80,7 @@ Escolha uma classe e uma subclasse compatíveis. A ficha do personagem dispõe d
 | Média | Caçador e Cavaleiro |
 | Pesada | Guerreiro |
 
-**Restrições de raça:** Lanceiro está disponível para Humanos, Meta-Humanos, Ancestrais e Arcanos. Lutador é exclusivo de Humanos no primeiro arco. Mago é exclusivo de Humanos na criação padrão. O narrador pode autorizar exceções específicas. Respeite as condições de cada classe, subclasse e perícia.
+**Restrições de raça:** Lanceiro está disponível para Humanos, Meta-Humanos, Ancestrais e Arcanos. Lutador é exclusivo de Humanos no primeiro arco. Mago, também denominado Classe Mística, é exclusivo de Humanos na criação padrão. O narrador pode autorizar exceções específicas. Respeite as condições de cada classe, subclasse e perícia.
 
 Uma escolha de classe é permanente por padrão. Se houver mudança autorizada pelo narrador, cabe a ele decidir quais habilidades conquistadas permanecem e se os SCP das habilidades removidas serão restituídos.
 
