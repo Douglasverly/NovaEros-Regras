@@ -134,7 +134,7 @@ A ficha padrão tem 14 espaços de habilidades.
 
 **Particularidades raciais:** Meta-Humano não possui habilidades de raça. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
-**Magias do Mago:** em vez da seleção convencional de habilidades gerais de classe, Mago possui uma lista própria de magias. As magias são escolhidas durante a criação da ficha, mas só podem ser utilizadas após liberação do narrador. A evolução dos estágios também é determinada por ele. Não se aplicam automaticamente os desbloqueios por nível nem os custos comuns em SCP às magias.
+**Habilidades e magias do Mago:** habilidades místicas ocupam os espaços convencionais de classe. As magias possuem espaços próprios, separados das habilidades de classe. Na criação, o narrador determina a quantidade de magias permitida para cada personagem conforme a narrativa. Elas são escolhidas durante a criação da ficha, mas só podem ser utilizadas após liberação do narrador. A evolução dos estágios também é determinada por ele. Não se aplicam automaticamente os desbloqueios por nível nem os custos comuns em SCP às magias.
 
 Desbloquear uma habilidade comum não consome pontos. Para liberar habilidades de subclasse pelo modelo padrão, as duas habilidades de classe devem estar efetivamente escolhidas. O jogador pode adiar a escolha após atingir o nível necessário. Uma vez confirmada, a escolha de habilidade racial, de classe ou de subclasse é permanente para o jogador, salvo intervenção do narrador.
 
