@@ -223,6 +223,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Aptidão em Estudo.** +1 no D6 e +2 no D10 a cada estágio.
 
+**Proeficiente em Gemas.** +10% nos efeitos da gema portada a cada estágio.
+
 ### Magias específicas de Classe Mística
 
 **Afinidade Rúnico Glacial.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
