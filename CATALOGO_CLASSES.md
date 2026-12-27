@@ -331,6 +331,15 @@ Magias de luz, cura e proteção.
 
 **Imunidade Implacável.** Essa habilidade permite que o mago torne o corpo de seu aliado invulnerável a ataques físicos e aumenta sua resistência contra feitiços negros e maldições. O Rúnico gasto sempre será o dobro do adicional em Bloqueio aplicado no aliado. A cada estagio aumenta a resistência a feitiços negros, reduzindo 10% do dano.
 
+**Eco Vital.** Permite ao Mago replicar a mesma quantidade de seu HP em aliados ou inimigos. Para executar o feitiço, é necessário carregá-lo por 3 turnos e sacrificar todo o Rúnico. A penitência impede a ação de recarga de Rúnico durante o intervalo indicado abaixo. Ao terminar a penitência, não há recuperação automática; o personagem que possuir Sangue Rúnico ou uma das Afinidades Rúnicas habilitadas poderá voltar a sacrificar seu turno de ataque para recarregar Rúnico, conforme o manual.
+
+| Estágio | Penitência |
+|---|---:|
+| 0 | 10 turnos |
+| I | 8 turnos |
+| II | 6 turnos |
+| III | 4 turnos |
+
 #### Negro
 
 Magia negra, sombras, maldições e manipulação do Rúnico.
