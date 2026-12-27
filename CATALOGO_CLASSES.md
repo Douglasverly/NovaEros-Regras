@@ -249,6 +249,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ### Magias específicas de Classe Mística
 
+As propriedades especiais Rúnico Negativo, Caótico e Magnético não são opções padrão de personagens jogadores no primeiro arco. São reservadas para arcos futuros ou NPCs específicos do narrador. Essa regra não altera a habilidade Rúnico Negativo do Mago Guardião.
+
 **Afinidades Rúnicas:** qualquer uma das oito Afinidades Rúnicas listadas abaixo, quando habilitada, permite sacrificar o turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso e penitências que impeçam a recarga. Possuir mais de uma afinidade não concede ações adicionais de recarga. A quantidade de Rúnico obtida por Drenagem Rúnica de ambientes, corpos e objetos é definida pelo narrador; o bônus no D10 de Drenagem não determina automaticamente uma quantidade ou porcentagem de Rúnico.
 
 **Afinidade Rúnico Glacial.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
