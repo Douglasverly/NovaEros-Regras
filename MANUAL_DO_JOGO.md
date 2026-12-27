@@ -360,7 +360,7 @@ Ao atingir zero de HP, as ações são interrompidas. O narrador decide se o per
 
 O Rúnico nativo não recarrega passivamente durante o combate. Sua recuperação integral ocorre após o encerramento do combate e um repouso reconhecido pelo narrador. A duração do repouso fica a critério do narrador. Pedras possuem reservas e recargas próprias; o Rúnico nativo não transfere excedentes a elas.
 
-**Sangue Rúnico:** personagem com a habilidade ativa pode sacrificar seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva.
+**Recarga ativa de Rúnico:** somente personagens com Sangue Rúnico ou uma Afinidade Rúnica habilitada podem sacrificar seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva e não pode ser utilizada durante uma penitência que impeça a recarga.
 
 ### 9.3. Poder Biológico
 
