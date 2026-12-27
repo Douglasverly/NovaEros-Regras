@@ -362,6 +362,8 @@ O Rúnico nativo não recarrega passivamente durante o combate. Sua recuperaçã
 
 **Recarga ativa de Rúnico:** somente personagens com Sangue Rúnico ou uma Afinidade Rúnica habilitada podem sacrificar seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva e não pode ser utilizada durante uma penitência que impeça a recarga.
 
+**Gemas rúnicas e penitência:** Quando o Rúnico utilizado provém de uma gema rúnica com recarga própria e está sujeito a uma penitência de espera, a contagem da recarga automática da gema utilizada começa somente após o término dessa penitência, respeitando o ciclo, a taxa e a capacidade da gema. Não creditar ciclos durante a espera, nem preencher automaticamente a reserva ao expirar. Outras gemas não afetadas mantêm suas próprias regras de recarga.
+
 Habilidades que habilitam a recarga ativa no modelo oficial:
 
 - Sangue Rúnico
