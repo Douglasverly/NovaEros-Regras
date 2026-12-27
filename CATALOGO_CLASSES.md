@@ -343,6 +343,15 @@ Magias temporais e espaciais, reconstituição e deslocamento.
 
 **Reconstituição Memorial.** Essa habilidade permite que o mago visualize regressivamente os acontecimentos de um determinado local. No Estágio Zero o feitiço só tem efeito dentro de uma área de 15 metros e pode ser visto os acontecimentos de até uma hora antes. A cada estágio aumenta o limite do campo espacial do feitiço em 50 metros e é acrescentado +3 horas no primeiro Estágio, +5 horas no segundo Estágio e +15 horas no terceiro Estágio. O consumo de rúnico inicial é 100 e depois é descontado +25 de rúnico por hora.
 
+**Contato Paradoxal.** Permite que o Mago do Tempo transporte sua consciência para seu eu do passado. Para que a informação do futuro seja totalmente compreendida e nenhum problema psicológico seja desencadeado, é necessário rolar Sorte conforme o estágio:
+
+| Estágio | Alcance temporal | Rolagem de Sorte |
+|---|---|---|
+| 0 | Até 24 horas no passado | D6 |
+| I | Até 3 dias no passado | D6 + 1 |
+| II | Até 5 dias no passado | D6 + 2 |
+| III | Até 7 dias no passado | D6 + 3 |
+
 **Bullet Time.** Essa habilidade aumenta a percepção do mago, permitindo que ele efetue até três ataques sequenciados no espaço de um único movimento consumindo Rúnico e Vigor fixo de 150. Em defesa é acrescentado +80 de Esquiva em cada estágio.
 
 #### Domador
