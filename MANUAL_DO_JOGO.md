@@ -358,7 +358,9 @@ Ao atingir zero de HP, as ações são interrompidas. O narrador decide se o per
 
 ### 9.2. Rúnico
 
-O Rúnico nativo não recarrega durante o combate. Sua recuperação integral ocorre após o encerramento do combate e um repouso reconhecido pelo narrador. A duração do repouso fica a critério do narrador. Pedras possuem reservas e recargas próprias; o Rúnico nativo não transfere excedentes a elas.
+O Rúnico nativo não recarrega passivamente durante o combate. Sua recuperação integral ocorre após o encerramento do combate e um repouso reconhecido pelo narrador. A duração do repouso fica a critério do narrador. Pedras possuem reservas e recargas próprias; o Rúnico nativo não transfere excedentes a elas.
+
+**Sangue Rúnico:** personagem com a habilidade ativa pode sacrificar seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva.
 
 ### 9.3. Poder Biológico
 
@@ -425,7 +427,7 @@ Uma arma perdida por desarme e ainda presente no cenário fica desequipada e ind
 
 ### 11.1. Perícias de armas e instrumentos
 
-A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio.
+A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio. A evolução de perícia ocorre mediante treino narrativo; o narrador determina quando a perícia avança, sem custo automático de SP ou SCP.
 
 Uma restrição de classe para adquirir perícia não impede equipar ou usar a arma sem essa perícia. Um Assassino pode utilizar uma arma restrita à perícia de classe pesada, sem receber o bônus de perícia que não possui.
 
