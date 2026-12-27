@@ -5,6 +5,15 @@
 
 > O Nova Eros combina a interpretação narrativa com regras de progressão, resolução de ações e combate. Este manual apresenta o sistema oficial. Cada narrador pode adaptar sua campanha, sem alterar o padrão das demais mesas.
 
+## Catálogos de personagens
+
+Acesse as referências complementares para escolher seu personagem e consultar a descrição das habilidades disponíveis:
+
+- [Catálogo de raças e habilidades raciais](CATALOGO_RACAS.md): atributos-base das raças jogáveis, afinidades, linhagens e habilidades raciais.
+- [Catálogo de classes, subclasses e magias](CATALOGO_CLASSES.md): escolha de classe, especializações, habilidades básicas, específicas e magias do Mago.
+
+As condições de desbloqueio, evolução e autorização do narrador continuam regidas por este manual. A disponibilidade de uma raça ou classe não garante acesso imediato a todas as habilidades do catálogo.
+
 ## Sumário
 
 1. [Fundamentos da mesa](#1-fundamentos-da-mesa)
