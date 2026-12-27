@@ -331,7 +331,7 @@ Magias de luz, cura e proteção.
 
 **Imunidade Implacável.** Essa habilidade permite que o mago torne o corpo de seu aliado invulnerável a ataques físicos e aumenta sua resistência contra feitiços negros e maldições. O Rúnico gasto sempre será o dobro do adicional em Bloqueio aplicado no aliado. A cada estagio aumenta a resistência a feitiços negros, reduzindo 10% do dano.
 
-**Eco Vital.** Permite ao Mago replicar a mesma quantidade de seu HP em aliados ou inimigos. Para executar o feitiço, é necessário carregá-lo por 3 turnos e sacrificar todo o Rúnico. A penitência impede a ação de recarga de Rúnico durante o intervalo indicado abaixo. Ao terminar a penitência, não há recuperação automática; o personagem que possuir Sangue Rúnico ou uma das Afinidades Rúnicas habilitadas poderá voltar a sacrificar seu turno de ataque para recarregar Rúnico, conforme o manual.
+**Eco Vital.** Permite ao Mago replicar a mesma quantidade de seu HP em aliados ou inimigos. Para executar o feitiço, é necessário carregá-lo por 3 turnos e sacrificar todo o Rúnico. A penitência impede a ação de recarga de Rúnico durante o intervalo indicado abaixo. Ao terminar a penitência, não há restituição automática do Rúnico nativo; o personagem elegível poderá voltar a sacrificar seu turno de ataque para recarregar. Se o Rúnico vier de uma gema com recarga própria, a contagem da sua regeneração automática começa após o término da penitência, conforme o manual.
 
 | Estágio | Penitência |
 |---|---:|
@@ -382,6 +382,17 @@ Magias de influência mental e controle físico.
 **Ventríloquo.** Essa habilidade permite que o Mago domador tenha controle sobre o corpo de seus oponentes. O mago pode usar o feitiço para controlar um ponto específico do corpo de seu oponente, como: Um braço ou sua perna. Nesse caso o Rúnico necessário será 100. O oponente terá chance de se livrar do controle lançando 4 dados d6 de força de vontade caso sua Inteligência seja superior ao do mago. Para o mago ter controle total sobre seu oponente, terá que sacrificar todo seu Rúnico e o HP do oponente deve estar abaixo de 50%. Uma vez que o mago domador estiver sobre o controle do corpo do seu oponente como uma marionete, toda HP perdida do corpo dominado será reverberado na HP do Domador, mas com dano reduzido pela metade. O tempo de controle é indeterminado, mas volta e meia o dominado terá novas chances de sair do controle. A cada estágio o Dominador ganha +1 no dado de Sorte para sobrepor a Força de Vontade do oponente.
 
 **Sugestão Mental.** Com essa habilidade o mago domador pode influenciar pessoas a tomar determinadas ações, mesmo que ela esteja consciente. A vitima se sentirá inclinada a fazer a ação ordenada desde que ela seja capacitada e seja fisicamente possível. Uma vez que a vitima cumprir a ordem o feitiço se desfaz. Para o mago obter êxito é recomendável que a vítima não saiba que está sendo enfeitiçada. Se for esse o caso basta o mago iniciar uma conversa onde terá que encaixar no diálogo palavras de sugestão para induzir a ação desejada. Caso a vítima perceba algo de errado durante a conversa ou o mago não tenha a preocupação de agir de forma insuspeita, será necessário rolar um d100 e o status de Inteligência dos envolvidos entraram como adicional. A cada estágio o Mago domador ganha +15 de adicional no d100.
+
+**Subjugação.** Quando o feitiço atinge um oponente, coloca-o em estado vegetativo e permite ao Mago Domador controlar seu corpo, que passa a obedecer às suas ordens. Diferentemente de Ventríloquo, o dominado não tem chance de sair do controle e o dano não reverbera no Domador. Todos os atributos do dominado caem pela metade e o feitiço se desfaz após 3 horas. O feitiço exige sacrificar todo o Rúnico e impõe uma penitência que impede recarregar o recurso.
+
+| Estágio | Penitência em combate |
+|---|---:|
+| 0 | 8 turnos |
+| I | 7 turnos |
+| II | 6 turnos |
+| III | 5 turnos |
+
+Fora de combate, a alternativa é uma hora cronometrada em OFF. Ao terminar a penitência, não há restituição automática do Rúnico nativo. Personagens elegíveis podem voltar a recarregá-lo sacrificando o turno de ataque; gemas utilizadas com recarga própria começam a contar sua regeneração automática após o intervalo.
 
 **Ataque Mental.** Com essa habilidade o mago domador consegue alterar o espectro rúnico bruto em ondas psíquicas invisíveis. O dano causado no oponente é descontado direto no status de Inteligência. O Rúnico gasto é proporcional ao dano que o domador desejar causar. Limite de Uso: Essa habilidade só pode ser usada uma vez a cada 10 turnos. A cada estágio é adicionado +20 de dano mental.
 
