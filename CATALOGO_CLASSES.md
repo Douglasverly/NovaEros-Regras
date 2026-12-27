@@ -444,6 +444,11 @@ Proteção, artes marciais e conjuração de equipamentos rúnicos.
 
 **Mestre das Armadilhas.** Habilidade que dá ao Caçador engenhosidade para criações de armadilhas para capturas ou abate das presas. A cada Estágio aumenta a possibilidade de Sorte em +1 no d6 para encontrar materiais para construção da armadilha e da +80 de Inteligência.
 
+**Abate Feroz.** Permite ao Caçador identificar os pontos vitais de suas presas, ampliando o potencial de Crítico em ataques a esses pontos. Concede bônus de Força no cálculo do Crítico e Chances de Uso adicionais destinadas ao Crítico.
+- Estágio I: +15% de Força no Crítico e +1 em Chance de Uso para Crítico.
+- Estágio II: +30% de Força no Crítico e +2 em Chance de Uso para Crítico.
+- Estágio III: +45% de Força no Crítico e +3 em Chance de Uso para Crítico.
+
 ### Habilidades específicas
 
 #### Caçador de Recompensas
