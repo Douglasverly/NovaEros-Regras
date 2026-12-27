@@ -221,7 +221,7 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ## Mago (Classe Mística)
 
-**Classe leve.** Exclusiva de Humanos na criação padrão, salvo exceção autorizada pelo narrador. O Mago desenvolve áreas de estudo e utiliza magias. As habilidades básicas místicas ocupam os dois espaços de classe; três escolhas da lista Magias específicas de Classe Mística ocupam o espaço de perícia e os dois de subclasse. As magias por área de estudo ficam em lista própria, em quantidade determinada pelo narrador. A escolha, liberação, progressão dessas magias e graus de estudo seguem as regras do manual. É possível desenvolver mais de uma área de estudo mediante autorização do narrador. Uma magia pode avançar para um estágio superior ao grau da área se o narrador autorizar.
+**Classe leve.** Exclusiva de Humanos na criação padrão, salvo exceção autorizada pelo narrador. O Mago desenvolve áreas de estudo e utiliza magias. Três escolhas da lista Habilidades básicas de classe ocupam os dois espaços de classe e o de perícia, evoluindo pelos custos em SCP de classe. Duas escolhas da lista Magias específicas de Classe Mística ocupam os espaços de subclasse, evoluindo pelos custos em SCP de subclasse. As magias por área de estudo ficam em lista própria, em quantidade determinada pelo narrador. A escolha, liberação, progressão dessas magias e graus de estudo seguem as regras do manual. É possível desenvolver mais de uma área de estudo mediante autorização do narrador. Uma magia pode avançar para um estágio superior ao grau da área se o narrador autorizar.
 
 ### Habilidades básicas de classe
 
