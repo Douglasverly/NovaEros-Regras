@@ -821,7 +821,7 @@ A habilidade de Perícia do Lycan está relacionada à caça. A cada Estágio au
 
 ### Extinto Superior
 
-Instinto que aumenta a possibilidade de utilizar a Defesa Instintiva. A intensidade do benefício é determinada pelo narrador.
+Instinto que aumenta a possibilidade de utilizar a Defesa Instintiva, concedendo +1 em Chance de Uso para Defesa Instintiva a cada estágio.
 
 ### Controle Sensorial
 
