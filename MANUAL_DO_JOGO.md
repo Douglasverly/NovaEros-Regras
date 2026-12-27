@@ -52,7 +52,7 @@ O manual cobre as regras gerais do primeiro arco. Consulte as descrições espec
 
 ### 2.1. Escolha de raça e distribuição de atributos
 
-Escolha uma das 14 raças disponíveis e utilize seus atributos-base. Na criação, o personagem recebe **50 Points**, que podem ser distribuídos livremente entre Força, Resistência, Velocidade e Inteligência, na proporção de 1 Point por ponto de atributo.
+Escolha uma das 13 raças disponíveis e utilize seus atributos-base. Orks não estão disponíveis como raça jogável até nova atualização. Na criação, o personagem recebe **50 Points**, que podem ser distribuídos livremente entre Força, Resistência, Velocidade e Inteligência, na proporção de 1 Point por ponto de atributo.
 
 | Raça | HP | Vigor | Força | Resistência | Velocidade | Inteligência |
 |---|---:|---:|---:|---:|---:|---:|
@@ -68,7 +68,6 @@ Escolha uma das 14 raças disponíveis e utilize seus atributos-base. Na criaç�
 | Humano | 100 | 30 | 50 | 30 | 50 | 80 |
 | Lycan | 180 | 80 | 150 | 120 | 100 | 100 |
 | Meta-Humano | 120 | 40 | 70 | 50 | 70 | 100 |
-| Ork | 120 | 40 | 100 | 70 | 70 | 20 |
 | Vampiro | 200 | 75 | 100 | 90 | 150 | 120 |
 
 ### 2.2. Escolha de classe e subclasse
