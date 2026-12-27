@@ -446,6 +446,8 @@ Proteção, artes marciais e conjuração de equipamentos rúnicos.
 
 **Armadura Rúnica.** Permite que o mago crie armadura com Rúnico sólido. Estágio Zero: +30 de Bloqueio, uso restrito na defesa de 01 único ataque. Estágio I: +50 de Bloqueio, uso restrito na defesa de até 02 movimentos de ataque sequenciado. Estágio II: +70 de Bloqueio, uso restrito na defesa de até 03 movimentos de ataque sequenciado. Estágio III: +100 de Bloqueio, uso restrito na defesa de até 04 movimentos de ataque sequenciado. Estágio IV: +140 de Bloqueio, uso restrito na defesa de até 05 movimentos de ataque sequenciado. Estágio V: +190 de Bloqueio, uso restrito na defesa de até 06 movimentos de ataque sequenciado. O custo de Rúnico é 100 por componente de armadura. Critério de peso não se aplica nesse caso.
 
+**Rúnico Negativo.** Permite manipular Rúnico Negativo para enfraquecer feitiços de outros magos ou diminuir seu Rúnico. O consumo é igual à quantidade de Rúnico Negativo investida. Em cada ataque com Rúnico Negativo investido, o Mago Guardião recupera 10% do Rúnico investido por estágio (I: 10%, II: 20%, III: 30%), respeitando o máximo do recurso e eventuais penitências que impeçam a recuperação.
+
 **Abdução Mental.** Essa habilidade permite que mago copie informações da mente de seus oponentes e implante na sua mente. As aplicações vão desde um estilo de combate específico a manuseio de armas para reduzir as perícias dos seus inimigos. Será necessário lançar 4 dados d10. A cada estágio o mago ganha +2 de adicional.
 
 ---
