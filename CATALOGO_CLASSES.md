@@ -209,6 +209,10 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ### Habilidades específicas
 
+#### Monge
+
+**Chi.** Permite ao Monge aumentar o poder de Ataque e a resistência de seu bastão em Bloqueios utilizando uma reserva própria de Chi. Ao habilitar a habilidade, acrescenta 100 de Chi à ficha, com +50 a cada estágio a partir do primeiro. Cada ponto de Chi consumido concede +1 de Ataque ou +1 de Bloqueio com o bastão. A reserva é recuperada integralmente apenas após repouso reconhecido pelo narrador; não há recarga passiva durante a batalha.
+
 #### Artista Marcial
 
 **Wushu.** Um guerreiro que possui o conhecimento de múltiplas artes marciais orientais. A cada estágio abre um subslot para habilitar uma técnica de luta distinta.
