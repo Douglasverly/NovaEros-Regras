@@ -239,7 +239,7 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Conjuração.** +20% de Reação para conjuração a cada estágio.
 
-**Absorção Energética.** 20% de absorção de energia de fontes místicas a cada estágio.
+**Absorção Energética.** Absorve 20% da energia disponível em uma fonte mística por estágio: I = 20%, II = 40%, III = 60%. Arredonde o valor final para baixo.
 
 **Economista.** Reduz em 10% o consumo de Rúnico das magias conjuradas da sua área de estudo a cada estágio; para magias conjuradas fora da sua área de estudo, a redução é de 5% por estágio.
 
