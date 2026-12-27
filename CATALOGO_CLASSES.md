@@ -199,6 +199,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Classe leve.** Especialista no combate físico e no desenvolvimento do próprio corpo. Exclusivo de Humanos no primeiro arco.
 
+**Perícias de classe disponíveis:** bastões, manoplas e equipamentos equivalentes de combate corporal, por tipo específico e com evolução por treino narrativo.
+
 **Especializações documentadas:** Monge, Artista Marcial, Pugilista.
 
 ### Habilidades de classe
@@ -303,8 +305,6 @@ Magias relacionadas ao plano espiritual, aos mortos, invocações e barganhas so
 
 **Mediunidade.** Essa Habilidade possibilita o contato com espíritos. A cada estágio é acrescentado +1 de Sorte no d6 para obter êxito no contato.
 
-**Fúria Demoníaca.** O Mago invoca um espírito demoníaco domado para incorporar seu corpo. Seu Ataque aumenta 50%, com garantia mínima de 50% do poder de Ataque, sem consumo de Vigor enquanto a possessão estiver ativa. A habilidade começa no estágio I. A cada rodada completa de possessão ativa, perde 80 HP no estágio I, 160 HP no II e 240 HP no III. Após desativar a habilidade, todos os seus status são reduzidos em 20% até repouso reconhecido pelo narrador.
-
 **Projeção Espiritual.** Essa Habilidade permite que o Necromante projete seu espírito para fora do seu corpo. Essa habilidade é aplicada em trabalho investigativos, já que dessa forma conseguem atravessar paredes e acessar lugares secretos. Penitência: Apesar das vantagens, enquanto a habilidade está ativa, seu corpo físico fica totalmente vulnerável. O Necromante se torna também vulnerável aos espíritos vagantes, podendo ser atacado e só ter chance de defesa no mundo astral se tiver uma arma espectral. Nessa forma o Necromante fica limitado a ações físicas, já que o Rúnico fica indisponível. A cada estágio recebe +1 de Sorte em Discrição e +4 minutos (Cronometrados em OFF) para manter a projeção sem que seu corpo morra.
 
 **Barganhador da Morte.** Essa habilidade permite que o Necromante negocie com a Morte a alma de qualquer ser no mundo dos mortos, desde que o Necromante dê como pagamento a alma que a Morte desejar no mundo dos vivos. Uma vez que a barganha for feita, o Necromante terá um prazo de sete dias para ceifar em nome da morte. Se o Necromante cumprir com a sua parte, a Morte entregará a alma que o negociou previamente sobre total controle dele, mas se o prazo não for cumprido a Morte ceifará o Necromante.
@@ -318,6 +318,8 @@ Manipulação de chamas e energia infernal.
 **Serpentes Flamejantes.** Quando esse feitiço é lançado, as chamas assumem a forma de dezenas de serpentes flamejantes que perseguem teleguiadamente seus oponentes. Esse feitiço causa 250 de dano e o Rúnico necessário para conjurá-lo é 500. O oponente terá que lançar no dado a Reação que deverá ser superior ao do mago para conseguir desviar do ataque. A cada estágio aumenta a distancia percorrida no alvo e o oponente terá que lançar no dado a Reação mais uma vez.
 
 **Chamas Infernais.** Feitiço de ataque em área, onde chamas são conjuradas do inferno no plano real. O feitiço causa 200 de dano e a cada estágio aumenta 50. O rúnico necessário é 300. Penitência: Após da Invocação das Chamas Infernais, o mago entra em estafa por um turno, perdendo a possibilidade de ataque e só poderá se defender com Bloqueio.
+
+**Fúria Demoníaca.** O Mago invoca um espírito demoníaco domado para incorporar seu corpo. Seu Ataque aumenta 50%, com garantia mínima de 50% do poder de Ataque, sem consumo de Vigor enquanto a possessão estiver ativa. A habilidade começa no estágio I. A cada rodada completa de possessão ativa, perde 80 HP no estágio I, 160 HP no II e 240 HP no III. Após desativar a habilidade, todos os seus status são reduzidos em 20% até repouso reconhecido pelo narrador.
 
 **Brutal Fenix.** Habilidade onde o mago usa sua energia vital para desferir um ataque de fogo poderoso, resultando em sua morte. Mas se o mago tiver sorte, terá chances de renascer das suas cinzas com metade do nível que tinha. A cada estágio ganha mais uma chance de lançar a sorte.
 
