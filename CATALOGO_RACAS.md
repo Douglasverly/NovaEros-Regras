@@ -10,6 +10,7 @@ Este catálogo acompanha o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as raça
 - As habilidades raciais são escolhas, não vantagens concedidas automaticamente pela raça. A ficha padrão tem cinco espaços raciais, desbloqueados nos níveis 0, 10, 20, 30 e 40. O narrador pode autorizar exceções. Qualquer exceção a uma regra de jogo expressamente autorizada é válida na campanha dele, sem alterar o padrão oficial.
 - Arredonde para baixo todo resultado final fracionário, preservando a precisão intermediária e os limites de cada regra. O estágio inicial e os efeitos seguem a descrição individual. A progressão de habilidades raciais utiliza Skill Points (SP), respeitando o estágio V como teto de evolução por pontos no primeiro arco e as condições específicas de cada habilidade.
 - Um personagem pode ter restrições adicionais de linhagem, afinidade ou circunstância. O narrador valida a escolha e a aplicação dos efeitos. Quando um resultado depender de elementos do cenário, afinidade, circunstâncias narrativas ou valores não determinados pela descrição, a resolução cabe ao narrador. Não se aplicam efeitos não descritos por analogia.
+- Reaplicar a mesma habilidade ao mesmo alvo renova a duração do efeito ativo sem acumular sua intensidade, salvo efeito explicitamente cumulativo.
 - A nomenclatura Defesa Instintiva designa a defesa especial que consome Chance de Uso. A referência a Fuga, Percepção ou outras ações específicas de uma habilidade deve ser resolvida pelo narrador quando a descrição não definir o cálculo.
 
 ## Raças disponíveis
