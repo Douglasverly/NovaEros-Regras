@@ -812,7 +812,7 @@ Habilidade que permite que o Lycan espalhe sua maldição e tenha controle sobre
 
 ### Uivo Atordoador
 
-Uivo mágico que atordoa o oponente por três turnos e reduz inicialmente sua Inteligência e Velocidade em 10%. A cada estágio, acrescenta 0,5 turno à duração, 10% à redução desses atributos e um turno ao tempo de espera. Arredonde a duração final para baixo. O narrador arbitra os limites de uso.
+Uivo mágico que atordoa o oponente por três turnos e reduz inicialmente sua Inteligência e Velocidade em 10%. A cada estágio, acrescenta um turno à duração, 10% à redução desses atributos e um turno ao intervalo entre ativações. A restrição de uso se refere ao intervalo de reutilização; respeite o intervalo inicial adotado pelo narrador.
 
 ### Perícia
 
