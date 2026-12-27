@@ -352,6 +352,8 @@ O Crítico de ativação se aplica a todos os alvos atingidos por uma magia em �
 
 Quando o narrador reconhece a realização de um repouso, o HP é restaurado integralmente. Em combate, habilidades, poções e itens restauram HP conforme suas descrições.
 
+O Chi do Monge é recuperado integralmente apenas após repouso reconhecido pelo narrador; não há recarga passiva em combate.
+
 Ferimentos graves podem impor penitências persistentes. Restabelecer o HP não remove automaticamente essas condições, que permanecem até serem removidas pelo narrador.
 
 Ao atingir zero de HP, as ações são interrompidas. O narrador decide se o personagem está incapacitado, inconsciente ou morto. Um personagem inconsciente ou incapacitado volta a agir quando tiver HP positivo e o narrador remover a condição. A morte não é revertida por recuperação comum: o retorno depende de uma habilidade apropriada, como habilidade necromântica ou Barganha com a Morte, ou de uma decisão narrativa.
