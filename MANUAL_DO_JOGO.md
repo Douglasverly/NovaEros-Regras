@@ -139,8 +139,8 @@ A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo d
 | Racial | 5 | 0, 10, 20, 30 e 40 |
 | Instrumental | 5 | Conforme equipamentos e seleção |
 | Classe | 2 | 1 e 10 |
-| Perícia | 1 | Após o segundo espaço de classe |
-| Subclasse | 2 | Após o espaço de perícia, em sequência |
+| Perícia | 1 | 20 |
+| Subclasse | 2 | 30 e 40 |
 
 A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para uma habilidade específica de Classe Mística.
 
