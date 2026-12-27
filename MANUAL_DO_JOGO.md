@@ -142,7 +142,7 @@ A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo d
 | Perícia | 1 | 20 |
 | Subclasse | 2 | 30 e 40 |
 
-A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística.
+A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística. Excepcionalmente, o Mago Arcano pode escolher perícia em um tipo específico de espada no nível 20, em vez dessa terceira habilidade básica. A perícia evolui por treino narrativo.
 
 **Particularidades raciais:** Meta-Humano não possui habilidades de raça. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
