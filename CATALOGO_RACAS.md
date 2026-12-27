@@ -407,30 +407,65 @@ A raça Elemental possui afinidades definidas na criação. A rolagem padrão de
 
 #### Super Nova
 
-Ao ser sobrecarregado, o Elemental converte sua energia biológica em uma explosão de grande alcance, sacrificando sua própria vida e atingindo quem estiver perto. A potência e a extensão da explosão crescem com sua capacidade de Poder Biológico e com o estágio. O narrador determina os valores e as condições de ativação.
+Quando o HP do Elemental está em 15%, próximo da morte, ele sobrecarrega o próprio corpo com energia elemental e provoca uma explosão mortífera, sacrificando a própria vida. Dano: duas vezes o Poder Biológico máximo de seu nível, somado ao HP restante no momento da ativação. A cada estágio, acrescenta 15 metros à extensão da explosão além da área da aura. A cada 10 metros que um oponente precise se deslocar para fugir da área da explosão, realiza uma rolagem de Esquiva contra a Reação do Elemental acrescida de 60%.
 
 #### Aura Tóxica
 
-O Elemental usa sua aura para prejudicar aqueles que estiverem dentro de sua área de efeito, inclusive aliados. Nos estágios iniciais, a aura reduz Inteligência, Velocidade e Força; depois também compromete Resistência, Vigor e Poder Biológico. No estágio III, a redução de Resistência é de 25%. No estágio V, a redução de Poder Biológico é de 25%. O narrador arbitra o alcance, a intensidade dos demais efeitos e as condições de ativação da aura.
+Quando ativada, funciona passivamente e afeta qualquer personagem dentro da área, inclusive aliados. Se a aura estiver dormente, a habilidade fica inativa e o Elemental não pode utilizar habilidades elementais.
+- **Estágio 0:** reduz Inteligência em 10%.
+- **Estágio I:** reduz também Velocidade em 15%.
+- **Estágio II:** reduz também Força em 15%.
+- **Estágio III:** reduz também Resistência em 25%. Pode ativar e desativar Aura Tóxica sem tornar a aura dormente, com penitência de -50% de Poder Biológico enquanto a habilidade estiver inativa.
+- **Estágio IV:** causa também perda de 50 de Vigor a cada turno enquanto o alvo estiver na área. A penitência de Poder Biológico para retirar a habilidade da condição passiva passa a -25%.
+- **Estágio V:** reduz também Poder Biológico em 25%.
 
 #### Transferência de Energia
 
-Permite drenar Vigor ou Poder Biológico de outros Elementais ou de fontes de energia elemental, armazenando a energia em seu corpo, em cristais ou outros receptáculos. A disputa é realizada com quatro D10; os modificadores e limites de uso são determinados pelo narrador.
-- Estágio 0: 10% de Vigor ou Poder Biológico de Elementais da mesma etnia.
-- Estágio I: 15% de Elementais com afinidade elemental.
-- Estágio II: 25% de Elementais com qualquer etnia, exceto elementos conflitantes.
-- Estágio III: 35% de Elementais naturais, inclusive elementos conflitantes, e criaturas elementais.
-- Estágio IV: 50% de qualquer Elemental, incluindo raros, e criaturas elementais.
-- Estágio V: 50% do Vigor e Poder Biológico de qualquer Elemental, criatura elemental ou fonte rúnica elemental.
-- **Penitência:** a falha pode consumir Vigor ou Poder Biológico do próprio Elemental, conforme arbitragem do narrador.
+Permite drenar Vigor ou Poder Biológico de outros Elementais ou de energia elemental, condensá-los em cristais, armazená-los no próprio corpo ou em outros receptáculos. É necessário vencer na Reação para tocar o alvo; se o movimento for agarrar ou imobilizar, utiliza-se uma rolagem de Força.
+- **Estágio 0:** roubo de 10% de Vigor ou Poder Biológico de Elementais da mesma etnia; disputa de 4D10.
+- **Estágio I:** roubo de 15% de Elementais com afinidade elemental; disputa de 4D10 +2.
+- **Estágio II:** roubo de 25% de Elementais de qualquer etnia exceto elementos conflitantes; disputa de 4D10 +4.
+- **Estágio III:** roubo de 35% de qualquer Elemental natural, inclusive elementos conflitantes, e criaturas elementais; disputa de 4D10 +6.
+- **Estágio IV:** roubo de 50% de qualquer Elemental, inclusive raro, e criaturas elementais; disputa de 4D10 +8.
+- **Estágio V:** roubo de 50% do Vigor e do Poder Biológico de qualquer Elemental, criatura elemental ou energia elemental de fonte rúnica; disputa de 4D10 +10.
+- **Penitência:** em caso de falha, perde Vigor ou Poder Biológico no valor relativo ao estágio zero da habilidade e sofre penalidade de -2 no acréscimo a cada falha.
+- **Limite de uso:** uma vez a cada rodada.
+- **Energia excedente:** pode permanecer como adicional de Vigor ou Poder Biológico por até três dias no jogo. Depois, os atributos retornam ao teto convencional. Para armazenar a energia, pode-se utilizar cristal vazio no espaço de droplist físico, dedicar espaço de droplist extrafísico/espiritual ou transferi-la para um receptáculo externo, como pepitas, cristais vazios ou com pouca carga, ou outro Elemental com Poder Biológico reduzido.
+
+| Energia para condensação | Resultado |
+|---|---|
+| 150 | 1 pepita (50 de energia descartável) |
+| 450 | 3 pepitas ou 1 pedra pequena (150 de energia descartável) |
+| 900 | 6 pepitas ou 2 pedras pequenas (300 de energia descartável) |
+| 1350 | 9 pepitas, 3 pedras pequenas ou 1 pedra média (450 de energia recarregável) |
+| 2700 | 18 pepitas, 6 pedras pequenas, 2 pedras médias ou 1 pedra grande (900 de energia autossuficiente) |
 
 #### Legacy
 
-Invoca o espírito de um antepassado guerreiro para auxiliar o Elemental em combate. O espírito tem como referência o nível do invocador e aumenta suas possibilidades de atuação à medida que a habilidade evolui. A invocação consome Poder Biológico enquanto permanece ativa; o narrador determina os atributos, duração e custo aplicáveis.
+Invoca o espírito de um antepassado para auxiliar o Elemental em combate. O nível e atributos físicos básicos do espírito têm como referência os do invocador. As habilidades de raça e classe do espírito podem ser redefinidas.
+
+| Estágio | Nível e atributos físicos básicos do espírito | Habilidades do espírito | Custo de PB por rodada em campo |
+|---|---|---|---|
+| 0 | 50% do invocador | — | 140 |
+| I | 50% do invocador +10 | 1 racial e 1 de classe | 120 |
+| II | 50% do invocador +20 | 2 raciais e 2 de classe | 100 |
+| III | 50% do invocador +30 | 3 raciais, 2 de classe e perícia | 80 |
+| IV | 50% do invocador +40 | 4 raciais, 3 de classe e perícia | 60 |
+| V | 50% do invocador +50 | 5 raciais, 4 de classe e perícia | 40 |
+
+- **ATK Legacy (III):** gasta uma Chance de Uso para ataque coordenado com espírito parcialmente invocado; somam-se os valores de ATK.
+- **Block Legacy (IV):** gasta uma Chance de Uso para defesa coordenada; somam-se os valores de Bloqueio.
+- **ESQ Legacy (V):** gasta uma Chance de Uso para defesa coordenada; somam-se os valores de Esquiva.
+- Nas três ações coordenadas, o invocador consome o dobro do Vigor e o espírito fica impossibilitado de nova invocação por três rodadas.
+- **Penitência:** caso Legacy seja reativado, o custo é dobrado.
 
 #### Masterialização
 
-Permite fabricar construtores de energia elemental, como armas, escudos e peças de armadura, a partir do próprio Poder Biológico. A cada estágio, é possível habilitar um subslot para um instrumento ou peça. O narrador arbitra o custo, a duração e os atributos conforme a natureza do construtor e a referência do equipamento.
+Permite fabricar construtos de Poder Biológico, como armas, escudos e partes de armadura. A cada estágio, a partir do zero, disponibiliza um subslot para instrumento ou peça.
+- **Armas:** o custo é o dano do elemento no nível 1 somado ao peso da arma de metal paladino conforme a Tabela de Armas. Dano e Bloqueio dos instrumentos seguem essa tabela.
+- **Vida útil:** 3, aumentando em +1 a cada estágio.
+- **Evolução:** pode abrir novo subslot ou aumentar o refino de instrumento já habilitado.
+- Para aumentar o poder de ATK ou DEF do mesmo instrumento masterizado, consuma novamente o custo do construto para ganhar +50% de eficácia.
 
 #### Aura Protetora
 
