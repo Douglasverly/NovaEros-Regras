@@ -184,9 +184,10 @@ Os atributos físicos universais são Força, Resistência, Velocidade e Intelig
 | Bloqueio | (Força + Resistência) ÷ 10 |
 | Esquiva | (Velocidade + Inteligência) ÷ 10 |
 | Reação | (Velocidade + Inteligência) ÷ 10 |
+| Percepção | (Velocidade + Inteligência) ÷ 10 |
 | Arremesso | (Força + Inteligência) ÷ 10 |
 
-Bônus passivos de equipamentos que alteram atributos físicos são aplicados antes dos cálculos derivados. Bônus próprios de dano e bloqueio de armas e efeitos específicos são aplicados conforme as respectivas descrições.
+Bônus passivos de equipamentos que alteram atributos físicos são aplicados antes dos cálculos derivados. Bônus próprios de dano e bloqueio de armas e efeitos específicos são aplicados conforme as respectivas descrições. Modificadores específicos de Percepção não se transferem automaticamente para Reação ou Esquiva.
 
 ### 4.2. Rolagem convencional
 
