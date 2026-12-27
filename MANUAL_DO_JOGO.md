@@ -469,6 +469,7 @@ Quando uma habilidade ou condição tem duração definida, o efeito é contado 
 - Dois turnos equivalem a uma rodada; três turnos correspondem a uma rodada e meia.
 - O turno de ativação conta para a duração apenas se o efeito já tiver sido aplicado e utilizado naquele turno.
 - Ataques sequenciados dentro do mesmo turno descontam apenas uma unidade de duração.
+- Reaplicar a mesma habilidade ao mesmo alvo enquanto seu efeito está ativo renova a duração, sem acumular a intensidade. Efeitos explicitamente cumulativos seguem suas próprias descrições.
 - O narrador pode prolongar ou interromper efeitos conforme a situação. Se o combate terminar antes de o efeito expirar, o narrador decide sua continuidade.
 
 Penitências de ferimentos graves permanecem até que o narrador as remova. Condições com critérios próprios de encerramento, como Cansado, seguem esses critérios.
