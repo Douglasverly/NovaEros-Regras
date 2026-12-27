@@ -241,6 +241,22 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Afinidade Rúnico Negro.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
 
+**Conversão de Energia (HP → Rúnico).** Permite converter HP em Rúnico.
+
+| Estágio | Conversão |
+|---|---|
+| I | 3 HP = 1 Rúnico |
+| II | 1,5 HP = 1 Rúnico |
+| III | 0,5 HP = 1 Rúnico |
+
+**Conversão de Energia (Vigor → Rúnico).** Permite converter Vigor em Rúnico.
+
+| Estágio | Conversão |
+|---|---|
+| I | 3 Vigor = 1 Rúnico |
+| II | 1,5 Vigor = 1 Rúnico |
+| III | 0,5 Vigor = 1 Rúnico |
+
 **Perito Invocador.** A cada estágio, +1 no dado referente à quantidade de criaturas aliadas invocadas.
 
 **Penitência Branda (Rúnico).** Feitiços que têm como penitência restrição ou bloqueio parcial ou total do Rúnico terão redução de 10% do efeito a cada estágio.
