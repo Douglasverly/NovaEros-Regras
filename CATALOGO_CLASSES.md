@@ -171,6 +171,14 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ### Habilidades específicas
 
+#### Guerreiro Tribal
+
+**Instrumento de Caça.** Permite que o Lanceiro use sua arma para múltiplas funções.
+- Estágio zero: aumenta a possibilidade de sucesso na escalada de árvores, paredões e áreas elevadas em ambiente selvagem.
+- Estágio I: aumenta a possibilidade de sucesso na pesca com lança.
+- Estágio II: garante crítico máximo (resultado 10 no dado de Crítico, sem necessidade de rolagem) em ataques surpresa contra animais selvagens.
+- Estágio III: permite movimentação acrobática em ambientes florestais com lança e cordas, facilitando a locomoção sobre árvores e dobrando o status de Fuga em ambientes selvagens.
+
 #### Escudeiro
 
 **Investida Espartana.** Toda defesa com escudo bem sucedida com 3 números do dado de Defesa acima do dado de Ataque do oponente te garante contra-ataque direto com Lança com 20% de poder de Ataque garantido no estágio Zero/30% de poder de Ataque garantido no estágio l/40% de poder de Ataque garantido no estágio II/50% do poder de Ataque garantido no estágio III.
