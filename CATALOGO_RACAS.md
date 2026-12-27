@@ -723,7 +723,7 @@ Habilidade que permite o Elfo manipular seus sentidos. Podendo reduzir a sua vis
 
 ### Super Destreza
 
-Eleva as chances de Defesa Instintiva, aumentando a destreza do Elfo para realizar a defesa especial. O narrador determina a aplicação do benefício ao resultado da defesa.
+Dobra as Chances de Uso para Defesa Instintiva e acrescenta +1 no dado de Defesa Instintiva a cada estágio.
 
 ## Gigante e Gigante Endiabrado
 
