@@ -364,11 +364,13 @@ Ao atingir zero de HP, as ações são interrompidas. O narrador decide se o per
 
 O Rúnico nativo não recarrega passivamente durante o combate. Sua recuperação integral ocorre após o encerramento do combate e um repouso reconhecido pelo narrador. A duração do repouso fica a critério do narrador. Pedras possuem reservas e recargas próprias; o Rúnico nativo não transfere excedentes a elas.
 
-**Recarga ativa de Rúnico:** somente personagens com Sangue Rúnico ou uma Afinidade Rúnica habilitada podem sacrificar seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva e não pode ser utilizada durante uma penitência que impeça a recarga.
+**Recarga ativa de Rúnico (15 × D10):** somente personagens com Sangue Rúnico ou uma Afinidade Rúnica habilitada podem usar esta ação sacrificando seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva e não pode ser utilizada durante uma penitência que impeça a recarga.
+
+**Absorção Energética (Classe Mística):** recupera Rúnico nativo a partir de uma fonte mística disponível (I: 20%, II: 40%, III: 60% da energia da fonte), respeitando o máximo e as penitências. Em combate, exige autorização do narrador e sacrifício do turno de ataque. É uma habilidade distinta da recarga de 15 × D10.
 
 **Gemas rúnicas e penitência:** Quando o Rúnico utilizado provém de uma gema rúnica com recarga própria e está sujeito a uma penitência de espera, a contagem da recarga automática da gema utilizada começa somente após o término dessa penitência, respeitando o ciclo, a taxa e a capacidade da gema. Não creditar ciclos durante a espera, nem preencher automaticamente a reserva ao expirar. Outras gemas não afetadas mantêm suas próprias regras de recarga.
 
-Habilidades que habilitam a recarga ativa no modelo oficial:
+Habilidades que habilitam a recarga de 15 × D10 no modelo oficial:
 
 - Sangue Rúnico
 - Afinidade Rúnico Glacial
