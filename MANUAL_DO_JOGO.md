@@ -132,14 +132,17 @@ O progresso de uma campanha distingue objetivos concluídos, total e restantes. 
 
 ### 3.2. Habilidades e desbloqueios
 
-A ficha padrão tem 14 espaços de habilidades.
+A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo de perícia de classe.
 
 | Categoria | Espaços | Níveis de desbloqueio |
 |---|---:|---|
 | Racial | 5 | 0, 10, 20, 30 e 40 |
 | Instrumental | 5 | Conforme equipamentos e seleção |
 | Classe | 2 | 1 e 10 |
+| Perícia | 1 | Conforme liberação do narrador |
 | Subclasse | 2 | 20 e 30 |
+
+O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe.
 
 **Particularidades raciais:** Meta-Humano não possui habilidades de raça. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
