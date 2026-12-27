@@ -159,6 +159,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Classe leve.** Especialista em lanças, alcance, combate em área e arremessos. Disponível para Humanos, Meta-Humanos, Ancestrais e Arcanos.
 
+**Perícias de classe disponíveis:** tipos específicos de lanças e escudos, conforme a arma escolhida e a evolução por treino narrativo.
+
 **Especializações documentadas:** Guerreiro Tribal, Escudeiro, Arremessador.
 
 ### Habilidades de classe
