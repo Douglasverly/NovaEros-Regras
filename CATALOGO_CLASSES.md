@@ -167,6 +167,8 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Impacto.** Ataque em Área com efeito atordoador. Impacto reduz 10% do status de Inteligência do oponente por 1 turno no Estágio Zero/2 turnos no Estágio I/3 turnos no Estágio II/5 turnos no Estágio III. A cada estágio também aumenta o efeito atordoador em 5%
 
+**Ataque Aéreo.** Esse movimento furtivo adiciona +50 de dano a cada estágio e +100 por ataque surpresa. Com o uso de Crítico, tem garantia de +1 no dado de Crítico.
+
 ### Habilidades específicas
 
 #### Escudeiro
