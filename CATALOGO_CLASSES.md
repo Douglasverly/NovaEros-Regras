@@ -253,6 +253,21 @@ As propriedades especiais Rúnico Negativo, Caótico e Magnético não são opç
 
 Habilitar uma Afinidade Rúnica comum concede também os bônus próprios da propriedade correspondente, sem ocupar outro slot. Esses bônus se acumulam com os benefícios da habilidade de Afinidade quando ambos se aplicam.
 
+**Bônus das propriedades rúnicas comuns**
+
+| Propriedade | Bônus próprios |
+|---|---|
+| Glacial | +10% no efeito de feitiços que afetam a mobilidade do oponente; +5% no efeito de feitiços temporais que retardam o tempo. |
+| Flamejante | +10% no efeito de feitiços que aumentam Força e Vigor; +5% no efeito de feitiços de reversão de outros feitiços. |
+| Electrostático | +10% no efeito de feitiços que aumentam Velocidade e Inteligência; +5% no efeito de feitiços de canalização. |
+| Líquido | +10% no efeito de feitiços que dão vantagem de mobilidade e infiltração; +5% no efeito de feitiços de materialização e modificação. |
+| Mineral | +10% no efeito de feitiços que aumentam Resistência ou Bloqueio; +5% no efeito de feitiços de fortalecimento, reforço e efeito em área. |
+| Éolo | +10% no efeito de feitiços que aumentam HP; +5% no efeito de feitiços elementais. |
+| Psíquico | +25% de dano em feitiços psíquicos; +15% de efeito em feitiços mentais; +10% de Reação para conjuração. Áreas recomendadas: Domador e Ilusionista. |
+| Negro | +35% no efeito danoso de feitiços negros; +25% de prolongamento de maldições; +20% de Reação para conjuração; +40% de resistência contra magias brancas e arcanas; +1 estágio de área de magia para Necromancia. Área recomendada: Magia Negra. |
+
+**Rúnico Elemental.** É uma propriedade distinta de Glacial, Flamejante, Electrostático, Líquido, Mineral e Éolo. Seus bônus próprios são +25% de dano em feitiços elementais, +15% de dano em feitiços de base elemental e +10% de Reação para conjuração. Habilitar uma das seis afinidades citadas não concede esses bônus. Áreas recomendadas: Alquimista e Tempestuoso.
+
 **Afinidades Rúnicas:** qualquer uma das oito Afinidades Rúnicas listadas abaixo, quando habilitada, permite sacrificar o turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso e penitências que impeçam a recarga. Possuir mais de uma afinidade não concede ações adicionais de recarga. A quantidade de Rúnico obtida por Drenagem Rúnica de ambientes, corpos e objetos é definida pelo narrador; o bônus no D10 de Drenagem não determina automaticamente uma quantidade ou porcentagem de Rúnico.
 
 **Afinidade Rúnico Glacial.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
