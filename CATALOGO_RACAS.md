@@ -731,7 +731,7 @@ Gigante e Gigante Endiabrado compartilham a lista de habilidades raciais, manten
 
 ### Sangue Rúnico
 
-Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço.
+Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso.
 
 ### Alteração de Tamanho
 
@@ -795,7 +795,7 @@ As habilidades raciais de Lycan envolvem sentidos aprimorados, transformação, 
 
 ### Sangue Rúnico
 
-Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço.
+Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso.
 
 ### Convocação dos Lobos
 
@@ -871,7 +871,7 @@ Vampiros possuem tradições de habilidades distintas, incluindo as linhagens Vl
 
 #### Sangue Rúnico
 
-Habilidade que possibilita o Vampiro usar seu corpo como canalizador de feitiços. A cada Estágio abre um subslot onde pode ser adicionado um feitiço. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço.
+Habilidade que possibilita o Vampiro usar seu corpo como canalizador de feitiços. A cada Estágio abre um subslot onde pode ser adicionado um feitiço. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso.
 
 #### Enxame de Morcegos
 
