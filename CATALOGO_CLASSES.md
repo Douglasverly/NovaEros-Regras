@@ -251,21 +251,21 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Afinidades Rúnicas:** qualquer uma das oito Afinidades Rúnicas listadas abaixo, quando habilitada, permite sacrificar o turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso e penitências que impeçam a recarga. Possuir mais de uma afinidade não concede ações adicionais de recarga.
 
-**Afinidade Rúnico Glacial.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Glacial.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Flamejante.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Flamejante.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Electrostático.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Electrostático.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Líquido.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Líquido.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Mineral.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Mineral.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Éolo.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Éolo.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Psíquico.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Psíquico.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
-**Afinidade Rúnico Negro.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso provocado por feitiços com essa propriedade.
+**Afinidade Rúnico Negro.** +1 no D6 de Sorte para rastreio a cada estágio; +2 no D10 de Drenagem Rúnica em ambientes, corpos e objetos a cada estágio; -5% de efeito danoso por estágio provocado por feitiços com essa propriedade (I: -5%, II: -10%, III: -15%).
 
 **Conversão de Energia (HP → Rúnico).** Permite converter HP em Rúnico.
 
