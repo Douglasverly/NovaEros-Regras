@@ -193,7 +193,7 @@ Cada face do D10 corresponde a 10% do atributo de batalha aplicável.
 
 Por exemplo, Força 100 e Velocidade 120 resultam em Ataque 22. Uma rolagem de 5 corresponde a 50%, resultando em 11 de Ataque.
 
-Preserve a precisão dos cálculos intermediários. Arredonde para baixo somente o resultado final e considere zero como mínimo, exceto quando uma regra admitir dívida de Vigor.
+**Arredondamento geral:** preserve a precisão dos cálculos intermediários, incluindo taxas e incrementos. Todo resultado final fracionário é arredondado para baixo, incluindo custos, recursos, dano, defesa e durações ou intervalos em turnos. Exemplo: 2,5 turnos resultam em 2 turnos. Respeite os mínimos específicos de cada regra; resultados de combate têm mínimo zero, exceto quando uma regra admitir dívida de Vigor. Uma meia rodada corresponde a um turno inteiro.
 
 ### 4.3. Resolução das ações
 
