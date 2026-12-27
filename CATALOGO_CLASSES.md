@@ -233,7 +233,7 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 ## Mago (Classe Mística)
 
-**Classe leve.** Exclusiva de Humanos na criação padrão, salvo exceção autorizada pelo narrador. O Mago desenvolve áreas de estudo e utiliza magias. Três escolhas da lista Habilidades básicas de classe ocupam os dois espaços de classe e o de perícia, evoluindo pelos custos em SCP de classe. Duas escolhas da lista Magias específicas de Classe Mística ocupam os espaços de subclasse, evoluindo pelos custos em SCP de subclasse. As magias por área de estudo ficam em lista própria, em quantidade determinada pelo narrador. A escolha, liberação, progressão dessas magias e graus de estudo seguem as regras do manual. É possível desenvolver mais de uma área de estudo mediante autorização do narrador. Uma magia pode avançar para um estágio superior ao grau da área se o narrador autorizar.
+**Classe leve.** Exclusiva de Humanos na criação padrão, salvo exceção autorizada pelo narrador. O Mago desenvolve áreas de estudo e utiliza magias. Três escolhas da lista Habilidades básicas de classe ocupam os dois espaços de classe e o de perícia, evoluindo pelos custos em SCP de classe. Mago Arcano pode escolher perícia em um tipo específico de espada no espaço de nível 20, em vez da terceira habilidade básica, conforme o manual. Duas escolhas da lista Magias específicas de Classe Mística ocupam os espaços de subclasse, evoluindo pelos custos em SCP de subclasse. As magias por área de estudo ficam em lista própria, em quantidade determinada pelo narrador. A escolha, liberação, progressão dessas magias e graus de estudo seguem as regras do manual. É possível desenvolver mais de uma área de estudo mediante autorização do narrador. Uma magia pode avançar para um estágio superior ao grau da área se o narrador autorizar.
 
 ### Habilidades básicas de classe
 
@@ -326,6 +326,8 @@ Manipulação de chamas e energia infernal.
 #### Arcano
 
 Magias de energia arcana, purificação e proteção contra criaturas sombrias.
+
+**Perícia excepcional:** o Mago Arcano pode optar por perícia de classe em um tipo específico de espada no slot do nível 20, em vez da terceira habilidade básica. Sua evolução ocorre por treino narrativo.
 
 **Oração.** Através desta habilidade é dado ao mago arcano contato com forças Celestiais que podem favorecê-lo caso suas ações não inflija seu juramento. Se for concedida a benção o mago pode ser contemplado com Vigor extra, acréscimo de Rúnico, Regeneração e até uma intervenção direta de um Arcanjo. A cada estágio aumenta +1 no d10 de Sorte e o valor mínimo para ser atendido são proporcionais ao seu pedido. Penitência: A oração deve ser feita dentro de uma rodada, nesse caso o mago fica totalmente vulnerável. É indicado que a oração seja feita antes de entrar em batalha ou quando estiver longe do oponente para não ser interrompido por ele. Limite de Uso: Uma vez por batalha.
 
