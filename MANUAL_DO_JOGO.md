@@ -139,14 +139,14 @@ A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo d
 | Racial | 5 | 0, 10, 20, 30 e 40 |
 | Instrumental | 5 | Conforme equipamentos e seleção |
 | Classe | 2 | 1 e 10 |
-| Perícia | 1 | Conforme liberação do narrador |
+| Perícia | 1 | 1 |
 | Subclasse | 2 | 20 e 30 |
 
-O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe.
+O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para uma habilidade específica de Classe Mística.
 
 **Particularidades raciais:** Meta-Humano não possui habilidades de raça. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
-**Habilidades e magias do Mago:** as habilidades básicas místicas concorrem pelos dois espaços convencionais de classe. As habilidades específicas do Mago são as magias, mantidas em uma lista de espaços próprios, sem ocupar os dois espaços comuns de subclasse. Na criação, o narrador determina a quantidade de magias permitida para cada personagem conforme a narrativa. Elas são escolhidas durante a criação da ficha, mas só podem ser utilizadas após liberação do narrador. A evolução dos estágios também é determinada por ele. Não se aplicam automaticamente os desbloqueios por nível nem os custos comuns em SCP às magias. O Mago pode desenvolver mais de uma área de estudo místico, quando autorizado pelo narrador. A progressão dos graus de cada área também ocorre por decisão narrativa, sem custo fixo obrigatório de SCP. Uma magia pode alcançar um estágio superior ao grau de sua área de estudo, se o narrador autorizar.
+**Habilidades e magias das classes místicas:** os dois espaços convencionais de classe recebem duas escolhas da lista Habilidades básicas de classe. Os três espaços restantes (um de perícia e dois de subclasse) recebem três escolhas da lista Magias específicas de Classe Mística. As magias por área de estudo são distintas dessas cinco escolhas e permanecem em lista própria. Na criação, o narrador determina a quantidade de magias por área de estudo permitida para cada personagem conforme a narrativa. Elas são escolhidas durante a criação da ficha, mas só podem ser utilizadas após liberação do narrador. A evolução de seus estágios também é determinada por ele. Não se aplicam automaticamente os desbloqueios por nível nem os custos comuns em SCP às magias por área de estudo. O Mago pode desenvolver mais de uma área de estudo místico, quando autorizado pelo narrador. A progressão dos graus de cada área também ocorre por decisão narrativa, sem custo fixo obrigatório de SCP. Uma magia pode alcançar um estágio superior ao grau de sua área de estudo, se o narrador autorizar.
 
 Desbloquear uma habilidade comum não consome pontos. Para liberar habilidades de subclasse pelo modelo padrão, as duas habilidades de classe devem estar efetivamente escolhidas. O jogador pode adiar a escolha após atingir o nível necessário. Uma vez confirmada, a escolha de habilidade racial, de classe ou de subclasse é permanente para o jogador, salvo intervenção do narrador.
 
