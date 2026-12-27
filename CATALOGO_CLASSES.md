@@ -599,6 +599,8 @@ Proteção, artes marciais e conjuração de equipamentos rúnicos.
 
 **Front.** Essa habilidade permite que o Guerreiro abra caminho com escudo. Perfeito furar bloqueios ou atropelar seus inimigos para abrir caminho em caso de cerco. A cada Estágio tem um acréscimo de 200 em Força.
 
+**Fluência Impiedosa.** Concede acréscimo acumulativo de 30 de dano a cada ataque sequenciado bem-sucedido. Em combate corpo a corpo, cada golpe bem-sucedido também reduz em 10 pontos percentuais o custo-base de Vigor do próximo golpe da sequência, até o limite de 50%. O primeiro golpe paga o custo integral e o peso da arma continua sendo descontado normalmente. A cada estágio, aumenta em +5 a possibilidade máxima de ataques sequenciados por turno.
+
 **Concha Venosa.** Essa habilidade só pode ser usado em defesa contra ataques sequenciados. A cada Estágio acumula +10% do dano sofrido pelo oponente que é convertido em adicional de Ataque no próximo turno.
 
 ### Habilidades específicas
