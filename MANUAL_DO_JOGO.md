@@ -362,6 +362,18 @@ O Rúnico nativo não recarrega passivamente durante o combate. Sua recuperaçã
 
 **Recarga ativa de Rúnico:** somente personagens com Sangue Rúnico ou uma Afinidade Rúnica habilitada podem sacrificar seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva e não pode ser utilizada durante uma penitência que impeça a recarga.
 
+Habilidades que habilitam a recarga ativa no modelo oficial:
+
+- Sangue Rúnico
+- Afinidade Rúnico Glacial
+- Afinidade Rúnico Flamejante
+- Afinidade Rúnico Electrostático
+- Afinidade Rúnico Líquido
+- Afinidade Rúnico Mineral
+- Afinidade Rúnico Éolo
+- Afinidade Rúnico Psíquico
+- Afinidade Rúnico Negro
+
 ### 9.3. Poder Biológico
 
 A cada dez níveis comuns, o personagem elemental ganha um nível elemental e +100 de capacidade de Poder Biológico, independentemente do número de afinidades. As afinidades evoluem juntas.
