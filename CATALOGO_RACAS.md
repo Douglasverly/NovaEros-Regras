@@ -168,7 +168,9 @@ Habilidade onde os Arcanos exalam de forma resplandecente a sua luz interior. Ca
 - **Estágio II:** O flash causa atordoamento no oponente reduzindo 25% do Status de Inteligência e Velocidade por três turnos.
 - **Estágio III:** O flash causa atordoamento no oponente reduzindo 30% do Status de Inteligência e Velocidade por quatro turnos.
 - **Estágio IV:** O flash causa atordoamento no oponente reduzindo 35% do Status de Inteligência e Velocidade por cinco turnos.
-- **Estágio V:** o efeito atordoador é definido pelo narrador.
+- **Estágio V:** O flash causa atordoamento no oponente reduzindo 50% do Status de Inteligência e Velocidade por cinco turnos.
+
+Essa habilidade só é defendida quando o oponente vence na disputa de Percepção. Pode ser usada uma vez por batalha, sacrificando toda a Energia Arcana para liberar a luz.
 
 ### Brutal Trigger
 
