@@ -406,6 +406,10 @@ As pedras recarregam sem precisar estar equipadas ou em uso. Na tabela específi
 
 Entre combates não consecutivos, os recursos com recuperação passiva começam cheios. Combates consecutivos preservam os saldos anteriores. O HP e o Rúnico nativo seguem suas regras próprias de recuperação.
 
+### 9.5. Energia Vital Extra (Arcano)
+
+A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompanhar a reserva acumulada pela habilidade Regeneração, distinto do HP e da Energia Arcana. O acúmulo e os efeitos de recuperação seguem a descrição de Regeneração no [catálogo racial](CATALOGO_RACAS.md).
+
 ## 10. Inventário e equipamentos
 
 ### 10.1. Espaços corporais
