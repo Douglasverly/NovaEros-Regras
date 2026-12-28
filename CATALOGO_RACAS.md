@@ -473,7 +473,7 @@ Permite fabricar construtos de Poder Biológico, como armas, escudos e partes de
 - **Armas:** o custo é o dano do elemento no nível 1 somado ao peso da arma no metal que está sendo copiado, conforme a Tabela de Armas. Dano e Bloqueio dos instrumentos seguem essa tabela.
 - **Vida útil:** durabilidade inicial 3 no estágio zero, aumentando em +1 a cada estágio. Deteriora-se conforme a narrativa, sob controle do narrador, como a durabilidade de equipamentos; não diminui automaticamente por turno, rodada ou uso. Instrumento com durabilidade zero fica inutilizável.
 - **Evolução:** pode abrir novo subslot ou aumentar o refino de instrumento já habilitado.
-- Para reforçar o ATK ou a DEF do mesmo instrumento masterizado, consuma novamente o custo de criação do construto. Cada reforço acrescenta 50% do valor base do atributo escolhido, de modo aditivo (dois reforços = +100% da base), sem multiplicar os benefícios anteriores. Exemplo: uma arma com custo de 500 PB, dano 766 e bloqueio 298 custa 1.000 PB com um reforço de ATK (dano 1.149), ou 1.500 PB com dois reforços de ATK (dano 1.532). O bloqueio fica inalterado.
+- Para reforçar o ATK ou a DEF do mesmo instrumento masterizado, consuma novamente o custo de criação do construto. Cada reforço acrescenta 50% do valor base do atributo escolhido, de modo aditivo (dois reforços = +100% da base), sem multiplicar os benefícios anteriores. Exemplo: uma arma com custo de 500 PB, dano 766 e bloqueio 298 custa 1.000 PB com um reforço de ATK (dano 1.149), ou 1.500 PB com dois reforços de ATK (dano 1.532). O bloqueio fica inalterado. Os reforços permanecem ativos até o instrumento ser desfeito ou destruído; uma nova invocação não herda os reforços anteriores.
 
 #### Aura Protetora
 
