@@ -47,7 +47,15 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 #### Assassino em Série
 
-**Frenesi.** Uma única rolagem de D10 de Ataque e um único gasto de Vigor permitem realizar até três golpes. Cada golpe é defendido separadamente, com rolagem e consumo de Vigor próprios. O Crítico só pode ser usado no primeiro golpe. Bônus de dano por golpe: estágio I, +50/+100/+150; estágio II, +70/+140/+210; estágio III, +90/+180/+270. Com HP abaixo de 25%, o benefício fica ativo passivamente, mas o jogador pode optar pelo ataque convencional. A habilidade também pode ser utilizada fora dessa condição.
+**Frenesi.** Uma única rolagem de D10 de Ataque e um único gasto de Vigor permitem realizar até três golpes. Cada golpe é defendido separadamente, com rolagem e consumo de Vigor próprios. O Crítico só pode ser usado no primeiro golpe; a Defesa Instintiva pode ser usada uma vez na sequência recebida.
+
+| Estágio | Bônus do golpe 1 | Bônus do golpe 2 | Bônus do golpe 3 |
+|---|---:|---:|---:|
+| I | +50 | +100 | +150 |
+| II | +70 | +140 | +210 |
+| III | +90 | +180 | +270 |
+
+Com HP abaixo de 25%, o benefício fica ativo passivamente, mas o jogador pode optar pelo ataque convencional. A habilidade também pode ser utilizada fora dessa condição.
 
 ---
 
@@ -239,7 +247,7 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 
 **Conjuração.** +20% de Reação para conjuração a cada estágio.
 
-**Absorção Energética.** Absorve 20% da energia disponível em uma fonte mística por estágio: I = 20%, II = 40%, III = 60%. Arredonde o valor final para baixo. Em combate, requer uma fonte mística disponível, autorização do narrador e sacrifício do turno de ataque. A energia absorvida recupera o Rúnico nativo até sua capacidade máxima, respeitando penitências que impeçam recarga.
+**Absorção Energética.** Absorve 20% da energia disponível em uma fonte mística por estágio: I = 20%, II = 40%, III = 60%. Arredonde o valor final para baixo. Em combate, requer uma fonte mística disponível, autorização do narrador e sacrifício do turno de ataque. A energia absorvida recupera o Rúnico nativo até sua capacidade máxima, respeitando penitências que impeçam recarga. É uma habilidade distinta da recarga ativa de 15 × D10.
 
 **Economista.** Reduz em 10% o consumo de Rúnico das magias conjuradas da sua área de estudo a cada estágio; para magias conjuradas fora da sua área de estudo, a redução é de 5% por estágio.
 
