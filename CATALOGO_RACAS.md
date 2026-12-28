@@ -436,7 +436,7 @@ Permite drenar Vigor ou Poder Biológico de outros Elementais ou de energia elem
 - **Estágio III:** roubo de 35% de qualquer Elemental natural, inclusive elementos conflitantes, e criaturas elementais; disputa de 4D10 +6.
 - **Estágio IV:** roubo de 50% de qualquer Elemental, inclusive raro, e criaturas elementais; disputa de 4D10 +8.
 - **Estágio V:** roubo de 50% do Vigor e do Poder Biológico de qualquer Elemental, criatura elemental ou energia elemental de fonte rúnica; disputa de 4D10 +10.
-- **Penitência:** em caso de falha, perde Vigor ou Poder Biológico no valor relativo ao estágio zero da habilidade e sofre penalidade de -2 no acréscimo a cada falha.
+- **Penitência:** em caso de falha, perde 10% do saldo atual do próprio recurso que tentou drenar, independentemente do estágio da habilidade, e sofre penalidade de -2 no acréscimo a cada falha.
 - **Limite de uso:** uma vez a cada rodada.
 - **Energia excedente:** pode permanecer como adicional de Vigor ou Poder Biológico por até três dias no jogo. Depois, os atributos retornam ao teto convencional. Para armazenar a energia, pode-se utilizar cristal vazio no espaço de droplist físico, dedicar espaço de droplist extrafísico/espiritual ou transferi-la para um receptáculo externo, como pepitas, cristais vazios ou com pouca carga, ou outro Elemental com Poder Biológico reduzido.
 
