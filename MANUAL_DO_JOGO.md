@@ -473,6 +473,8 @@ Cada par representa **peso / dano**. PP = pequeno porte; MP = médio porte; GP =
 
 ### 11.1. Perícias de armas e instrumentos
 
+Os benefícios de perícia seguem a tabela por porte abaixo. As antigas bonificações genéricas de Bloqueio e reduções de peso por estágio não se acumulam automaticamente com os benefícios específicos atuais.
+
 A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio. A evolução de perícia ocorre mediante treino narrativo; o narrador determina quando a perícia avança, sem custo automático de SP ou SCP.
 
 Uma restrição de classe para adquirir perícia não impede equipar ou usar a arma sem essa perícia. Um Assassino pode utilizar uma arma restrita à perícia de classe pesada, sem receber o bônus de perícia que não possui.
