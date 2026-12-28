@@ -523,31 +523,31 @@ A cada estágio é possível realizar mais uma expansão de 10 metros a partir d
 
 #### Aura Poliesférica
 
-Essa habilidade só pode ser usada em conjunto com outro Elemental que possui a mesma habilidade. Podendo então fazer a fusão de duas ou mais Autas onde os Elementais envolvidos poderão fazer empréstimos de habilidades de raça, poder biológico e vida.
+Essa habilidade só pode ser usada em conjunto com outro Elemental que possui a mesma habilidade. Podendo então fazer a fusão de duas ou mais Autas onde os Elementais envolvidos poderão fazer empréstimos de habilidades de raça, poder biológico e vida. Os tempos indicados são de preparação para completar a fusão, não sua duração após a ativação.
 - **Estágio 0:** Permitido a fusão de duas auras com Elementais de mesma etnia.
 Aliados terão que permanecer proximos para manter a fusão estável.
 Apenas HP e Poder Biológico poderão ser transferidos.
-Tempo em Batalha para fusão é de 4 turnos.
+Tempo de preparação em batalha para completar a fusão: 4 turnos.
 - **Estágio I:** Permitido a fusão de duas auras com Elementais de etnias diferentes que não tenha elemento conflituoso.
 Aliados terão que permanecer proximos para manter a fusão estável.
 Apenas HP, Poder Biológico e uso de manipulação do elemento bruto do aliado poderão ser transferidos.
-Tempo em Batalha para fusão é de 3 turnos.
+Tempo de preparação em batalha para completar a fusão: 3 turnos.
 - **Estágio II:** Permitido a fusão de duas auras com Elementais de etnias diferentes mesmo com elemento conflituoso.
 Aliados terão que permanecer proximos para manter a fusão estável.
 HP, Poder Biológico, uso de manipulação do elemento bruto do aliado e uma habilidade de raça poderão ser transferidos.
-Tempo em Batalha para fusão é de 2 turnos.
+Tempo de preparação em batalha para completar a fusão: 2 turnos.
 - **Estágio III:** Permitido a fusão de três auras com Elementais de etnias diferentes mesmo com elemento conflituoso.
 Aliados terão que permanecer proximos para manter a fusão estável.
 HP, Poder Biológico, uso de manipulação do elemento bruto do aliado e duas habilidades de raça poderão ser transferidos.
-Tempo em Batalha para fusão é de 1 turnos por Elementais envolvidos.
+Tempo de preparação em batalha para completar a fusão: um turno por Elemental envolvido.
 - **Estágio IV:** Permitido a fusão de três auras ou mais com Elementais de etnias diferentes mesmo com elemento conflituoso.
 Aliados terão que permanecer proximos para manter a fusão estável.
 HP, Poder Biológico, uso de manipulação do elemento bruto do aliado e três habilidades de raça poderão ser transferidos.
-Tempo em Batalha para fusão é de 1 turnos por Elementais envolvidos.
+Tempo de preparação em batalha para completar a fusão: um turno por Elemental envolvido.
 - **Estágio V:** Permitido a fusão de três auras ou mais com Elementais de etnias diferentes mesmo com elemento conflituoso.
 Aliados não precisam permanecer proximos para manter a fusão estável, mas um será definido como referencial do epicentro da Aura e os demais elementais que distanciar ficarão na condição de elementais vazios temporários.
 HP, Vigor, Poder Biológico, uso de manipulação do elemento bruto do aliado, licença temporária de uso da arma de pacto e até quatro habilidades de raça poderão ser transferidos.
-Tempo em Batalha para fusão é de 1 turnos por Elementais envolvidos.
+Tempo de preparação em batalha para completar a fusão: um turno por Elemental envolvido.
 A partir desse estágio é possível usar essa habilidade para fazer a fusão a força com outros Elementais que possuam a mesma habilidade em estágio inferior.
 
 #### Pacto Efêmero
