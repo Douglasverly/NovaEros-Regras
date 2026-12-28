@@ -135,7 +135,7 @@ Essa habilidade pode ser usado para fuga em qualquer momento, mesmo no intervalo
 ### Blindagem Divina
 
 Proteção concedida por Yawe para seus guerreiros celestes. A invulnerabilidade de 100% da Blindagem Divina protege contra um único ataque físico ou mágico por ativação, não durante um turno completo.
-Essa habilidade só pode ser aplicada sacrificando as chances de uso de Defesa Instintiva. A cada estágio receberá +1 no d6 quando for tirar chance de uso de Crítico/Defesa Instintiva.
+A ativação de Blindagem Divina exige uma reserva de Chances de Uso disponível e sacrifica todas as Chances de Uso restantes da reserva compartilhada de Crítico e Defesa Instintiva, zerando-a. A cada estágio receberá +1 no d6 quando for tirar chance de uso de Crítico/Defesa Instintiva.
 
 ### Elo Autânio
 
