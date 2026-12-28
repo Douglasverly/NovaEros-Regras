@@ -440,6 +440,8 @@ Permite drenar Vigor ou Poder Biológico de outros Elementais ou de energia elem
 - **Limite de uso:** uma vez a cada rodada.
 - **Energia excedente:** pode permanecer como adicional de Vigor ou Poder Biológico por até três dias no jogo. Depois, os atributos retornam ao teto convencional. Para armazenar a energia, pode-se utilizar cristal vazio no espaço de droplist físico, dedicar espaço de droplist extrafísico/espiritual ou transferi-la para um receptáculo externo, como pepitas, cristais vazios ou com pouca carga, ou outro Elemental com Poder Biológico reduzido.
 
+Na condensação, consome-se integralmente a energia indicada na primeira coluna para obter o cristal da segunda. A diferença é perdida, numa proporção de 3:1 (por exemplo, 150 pontos consumidos geram uma pepita de 50).
+
 | Energia para condensação | Resultado |
 |---|---|
 | 150 | 1 pepita (50 de energia descartável) |
