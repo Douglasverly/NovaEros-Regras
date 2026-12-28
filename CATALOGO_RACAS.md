@@ -471,7 +471,7 @@ Invoca o espírito de um antepassado para auxiliar o Elemental em combate. O ní
 
 Permite fabricar construtos de Poder Biológico, como armas, escudos e partes de armadura. A cada estágio, a partir do zero, disponibiliza um subslot para instrumento ou peça.
 - **Armas:** o custo é o dano do elemento no nível 1 somado ao peso da arma de metal paladino conforme a Tabela de Armas. Dano e Bloqueio dos instrumentos seguem essa tabela.
-- **Vida útil:** 3, aumentando em +1 a cada estágio.
+- **Vida útil:** durabilidade inicial 3 no estágio zero, aumentando em +1 a cada estágio. Deteriora-se conforme a narrativa, sob controle do narrador, como a durabilidade de equipamentos; não diminui automaticamente por turno, rodada ou uso. Instrumento com durabilidade zero fica inutilizável.
 - **Evolução:** pode abrir novo subslot ou aumentar o refino de instrumento já habilitado.
 - Para aumentar o poder de ATK ou DEF do mesmo instrumento masterizado, consuma novamente o custo do construto para ganhar +50% de eficácia.
 
