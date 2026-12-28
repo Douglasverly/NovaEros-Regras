@@ -416,7 +416,7 @@ A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompa
 
 **Asas Angelicais.** O custo de Vigor de cada movimento sequenciado realizado com Asas Angelicais é calculado por piso(custo-base do movimento × 1,15^n), em que n é a posição do movimento na sequência, a partir de 1. Não arredondar o multiplicador intermediário. Exemplo com custo-base de 100 por movimento: 115, 132, 152, 174 e 201; os três primeiros totalizam 399 de Vigor.
 
-**Blindagem Divina.** A invulnerabilidade de 100% da Blindagem Divina protege contra um único ataque físico ou mágico por ativação, não durante um turno completo.
+**Blindagem Divina.** A invulnerabilidade de 100% da Blindagem Divina protege contra um único ataque físico ou mágico por ativação, não durante um turno completo. A ativação de Blindagem Divina exige uma reserva de Chances de Uso disponível e sacrifica todas as Chances de Uso restantes da reserva compartilhada de Crítico e Defesa Instintiva, zerando-a.
 
 ## 10. Inventário e equipamentos
 
