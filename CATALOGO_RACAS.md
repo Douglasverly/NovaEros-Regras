@@ -697,7 +697,7 @@ Essa habilidade permite que através Aura seja drenada energia da natureza. O co
 #### Maremoto
 
 Essa habilidade permite que o Elemental provoque abalos sísmicos desde que esteja em regiões litorâneas ou próximo a grande concentração de água. A cada estágio aumenta a escala de destruição de cidades (considerativamente). Aplicações em batalha o abalo sísmico terá efeito atordoador no oponente, reduzindo sua velocidade e inteligência em 25% enquanto durar. O tempo do Maremoto será definido por um d6 e a cada estágio a partir do PRIMEIRO é acrescentado +2. O oponente terá que jogar 4d6 e bater 4d6 com acréscimo de +2 ou mais dependendo do estágio e caso o oponente não consiga bater terá que jogar um d6 de Sorte para definir a gravidade do dano gerado por quedas e escombros.
-O Elemental sacrifica metade de seu poder para executar o Maremoto, conforme a reserva determinada pelo narrador.
+O Elemental sacrifica 50% de seu Poder Biológico máximo para executar o Maremoto (não metade do HP nem do saldo atual).
 
 #### Tsunami
 
