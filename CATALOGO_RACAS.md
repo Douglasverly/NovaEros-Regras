@@ -150,7 +150,7 @@ Caso o oponente não fure a onda de repulsão, será arremessado e terá que jog
 
 ### Regeneração
 
-O Arcano tem a capacidade de acumular energia vital extra. A ficha do Arcano possui um contador separado de Energia Vital Extra para registrar a reserva da Regeneração, distinto de HP e Energia Arcana.
+O Arcano tem a capacidade de acumular energia vital extra. A ficha do Arcano possui um contador separado de Energia Vital Extra para registrar a reserva da Regeneração, distinto de HP e Energia Arcana. O acúmulo diário é calculado sobre o HP máximo do personagem: por exemplo, um Arcano com 1.000 HP máximo no estágio zero acumula 100 de Energia Vital Extra por dia.
 - **Estágio 0:** Por dia o Arcano acumula 10% de energia vital extra e em batalha consegue regenerar até 20% do seu HP em um turno.
 - **Estágio I:** Por dia o Arcano acumula 15% de energia vital extra e em batalha consegue regenerar até 40% em dois turnos.
 - **Estágio II:** Por dia o Arcano acumula 20% de energia vital extra e em batalha consegue regenerar até 60% em três turnos.
