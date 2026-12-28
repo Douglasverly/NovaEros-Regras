@@ -708,7 +708,7 @@ O elemental consegue criar ondas gigantes com alto poder de devastação. Pra is
 - **Estágio III:** Onda de 15 metros de altura/700 de Dano.
 - **Estágio IV:** Onda de 18 metros de altura/850 de Dano.
 - **Estágio V:** Onda de 21 metros de altura/1000 de Dano.
-- **Obs:** Oponente terá chance de reduzir o dano jogando um dado de sorte e caso tire d6:5 ou 6 poderá jogar 4d20 pra diluir o dano.
+- **Redução de dano:** o oponente que obtiver 5 ou 6 no D6 de Sorte pode rolar 4D20. O narrador interpreta o resultado e determina a redução de dano narrativamente, sem desconto numérico automático.
 
 #### Corpo Anfíbio
 
