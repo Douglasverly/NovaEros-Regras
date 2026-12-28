@@ -429,7 +429,7 @@ Quando ativada, funciona passivamente e afeta qualquer personagem dentro da áre
 
 #### Transferência de Energia
 
-Permite drenar Vigor ou Poder Biológico de outros Elementais ou de energia elemental, condensá-los em cristais, armazená-los no próprio corpo ou em outros receptáculos. É necessário vencer na Reação para tocar o alvo; se o movimento for agarrar ou imobilizar, utiliza-se uma rolagem de Força.
+Permite drenar Vigor ou Poder Biológico de outros Elementais ou de energia elemental, condensá-los em cristais, armazená-los no próprio corpo ou em outros receptáculos. É necessário vencer na Reação para tocar o alvo; se o movimento for agarrar ou imobilizar, utiliza-se uma rolagem de Força. O percentual drenado incide sobre o saldo atual do recurso da vítima, não sobre sua capacidade máxima (exemplo: 10% de 300 PB atuais = 30 PB). Arredonde para baixo.
 - **Estágio 0:** roubo de 10% de Vigor ou Poder Biológico de Elementais da mesma etnia; disputa de 4D10.
 - **Estágio I:** roubo de 15% de Elementais com afinidade elemental; disputa de 4D10 +2.
 - **Estágio II:** roubo de 25% de Elementais de qualquer etnia exceto elementos conflitantes; disputa de 4D10 +4.
