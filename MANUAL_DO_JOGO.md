@@ -115,7 +115,7 @@ Se houver um déficit em relação à referência calculável do nível atual, e
 
 ### 3.1. Experiência e níveis
 
-A experiência é concedida pelas missões, pelas vantagens aplicáveis e pelas demais recompensas reconhecidas pelo narrador. A conclusão de uma campanha também pode conferir uma recompensa adicional, somada ao XP individual de suas missões. O XP variável integra o XP normal. A tabela de progressão até o nível 70 consta na seção 13.
+A experiência é obtida pelas missões, pelas vantagens aplicáveis e pelas demais recompensas reconhecidas pelo narrador, mas o XP somente é concedido pelo narrador após o encerramento da sessão. Durante a sessão, não ocorre evolução ordinária do personagem. Concessões narrativas excepcionais seguem as regras próprias. A conclusão de uma campanha também pode conferir uma recompensa adicional, somada ao XP individual de suas missões. O XP variável integra o XP normal. A tabela de progressão até o nível 70 consta na seção 13.
 
 A cada nível comum conquistado, o personagem recebe:
 
