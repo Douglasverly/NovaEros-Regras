@@ -412,6 +412,8 @@ A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompa
 
 **Starlight.** Starlight reduz Inteligência e Velocidade em 10/20/25/30/35/50% por 1/2/3/4/5/5 turnos, respectivamente nos estágios 0/I/II/III/IV/V. A única defesa é o oponente vencer a disputa de Percepção. Para ativar Starlight, a Energia Arcana deve estar totalmente carregada (150/150 no padrão). A ativação consome toda a reserva, e o limite é de uma vez por batalha. A Energia Arcana é distinta da reserva de Energia Vital Extra. A Energia Arcana possui capacidade padrão fixa de 150 pontos, sem aumento automático por nível. É recuperada integralmente após repouso reconhecido pelo narrador.
 
+**Legião.** No estágio zero de Legião, um Anjo Soldier Bronze (Espadachim ou Lanceiro) pode ser invocado para realizar um único movimento de ataque ou de defesa, encerrando sua participação após esse movimento. Os demais estágios seguem o [catálogo racial](CATALOGO_RACAS.md).
+
 ## 10. Inventário e equipamentos
 
 ### 10.1. Espaços corporais
