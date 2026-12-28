@@ -418,7 +418,7 @@ A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompa
 
 **Blindagem Divina.** A invulnerabilidade de 100% da Blindagem Divina protege contra um único ataque físico ou mágico por ativação, não durante um turno completo. A ativação de Blindagem Divina exige uma reserva de Chances de Uso disponível e sacrifica todas as Chances de Uso restantes da reserva compartilhada de Crítico e Defesa Instintiva, zerando-a.
 
-**Brutal Trigger.** O acréscimo de Resistência de Brutal Trigger (+100 no estágio I; +200 nos estágios II, III e IV) começa após o uso da habilidade e permanece somente até o fim do turno em que ela foi utilizada.
+**Brutal Trigger.** O acréscimo de Resistência de Brutal Trigger (+100 no estágio I; +200 nos estágios II, III e IV) expira quando o efeito da habilidade for finalizado. Preservar sua aplicação após o uso, conforme a descrição, e as demais penitências do estágio.
 
 ## 10. Inventário e equipamentos
 
