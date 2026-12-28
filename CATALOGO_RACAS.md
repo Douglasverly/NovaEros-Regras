@@ -512,7 +512,7 @@ Nesse estagio é permitido aumentar o dano da Arma de Pacto.
 #### Extensão
 
 Habilidade onde o Elemental desenvolve a capacidade de alterar a área de sua Aura. À medida que a Aura é expandida, habilidades de Dano em Área, Habilidades de ATK a média distancia ou qualquer outra habilidade que tenha qualquer critério relacionado a distancia, disparo, arremesso terá um alcance maior, mas com a penalidade de -10% de eficácia a cada expansão.
-A cada estágio será possível fazer mais uma expansão (10 metros) a partir da área natural da Aura do Elemental. 85 de Poder Biológico serão sacrificados perpetuamente a cada expansão. 
+A cada estágio é possível realizar mais uma expansão de 10 metros a partir da área natural da aura. O custo de Poder Biológico é sacrificado perpetuamente por incremento de 10 m, conforme a taxa do estágio vigente: 85 no estágio zero e os valores indicados abaixo nos estágios seguintes. Exemplo: no estágio I, +20 m custa 2 × 70 = 140 PB.
 - **Estágio 0:** +10 metros de Extensão/-85 de Poder Biológio.
 - **Estágio I:** +20 metros de Extensão/-70 de Poder Biológio a cada 10m.
 - **Estágio II:** +30 metros de Extensão/-55 de Poder Biológio a cada 10m.
