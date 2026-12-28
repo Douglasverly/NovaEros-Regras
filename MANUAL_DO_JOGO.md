@@ -473,7 +473,7 @@ Cada par representa **peso / dano**. PP = pequeno porte; MP = médio porte; GP =
 
 ### 11.1. Perícias de armas e instrumentos
 
-Os benefícios de perícia seguem a tabela por porte abaixo. As antigas bonificações genéricas de Bloqueio e reduções de peso por estágio não se acumulam automaticamente com os benefícios específicos atuais. Para médio e grande porte, o bônus de +10% de Bloqueio por estágio de perícia de classe é um acréscimo de 10 pontos percentuais sobre a taxa de dano da arma: 10% sem perícia, 20% no I, 30% no II e 40% no III.
+Os benefícios de perícia seguem a tabela por porte abaixo. As antigas bonificações genéricas de Bloqueio e reduções de peso por estágio não se acumulam automaticamente com os benefícios específicos atuais. Para médio e grande porte, o bônus de +10% de Bloqueio por estágio de perícia de classe é um acréscimo de 10 pontos percentuais sobre a taxa de dano da arma: 10% sem perícia, 20% no I, 30% no II e 40% no III. Para extra porte, some 20 pontos percentuais por estágio: 50% sem perícia, 70% no I, 90% no II e 110% no III. O Bloqueio adicional da arma pode superar 100% do seu dano, sem teto de 100%.
 
 A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio. A evolução de perícia ocorre mediante treino narrativo; o narrador determina quando a perícia avança, sem custo automático de SP ou SCP.
 
