@@ -129,7 +129,7 @@ No *Estágio Zero* a Asa quando usada como arma em ataques da 150 de dano, em Bl
 A cada estágio são acrescentados +20 em ATK, Bloqueio e Esquiva.
 - **Limite de Uso:** No Estágio Zero só é permitido usar uma única vez ou para ataques ou para defesas dentro do turno. A partir do Estágio l é possível usar a habilidade por todo turno. A cada Estágio a partir do primeiro aumenta mais um turno de uso.
 O intervalo de uso é de 5 turnos.
-- **Penitências:** Sempre que as Asas Angelicais forem usadas será consumido 15% a mais do Vigor que aumentará exponencialmente a cada movimento sequenciado.
+- **Penitências:** O custo de Vigor de cada movimento sequenciado realizado com Asas Angelicais é calculado por piso(custo-base do movimento × 1,15^n), em que n é a posição do movimento na sequência, a partir de 1. Não arredondar o multiplicador intermediário. Exemplo com custo-base de 100 por movimento: 115, 132, 152, 174 e 201; os três primeiros totalizam 399 de Vigor.
 Essa habilidade pode ser usado para fuga em qualquer momento, mesmo no intervalo de uso da habilidade, dando +150 em Fuga. Caso o oponente esteja armado com Arco e flecha ou qualquer arma similar, o Arcano tem chance de Defesa reduzida em 25% no Ar.
 
 ### Blindagem Divina
