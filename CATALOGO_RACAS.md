@@ -523,7 +523,7 @@ A cada estágio é possível realizar mais uma expansão de 10 metros a partir d
 
 #### Aura Poliesférica
 
-Essa habilidade só pode ser usada em conjunto com outro Elemental que possui a mesma habilidade. Podendo então fazer a fusão de duas ou mais Autas onde os Elementais envolvidos poderão fazer empréstimos de habilidades de raça, poder biológico e vida. Os tempos indicados são de preparação para completar a fusão, não sua duração após a ativação.
+Essa habilidade só pode ser usada em conjunto com outro Elemental que possui a mesma habilidade. Podendo então fazer a fusão de duas ou mais Autas onde os Elementais envolvidos poderão fazer empréstimos de habilidades de raça, poder biológico e vida. Os tempos indicados são de preparação para completar a fusão, não sua duração após a ativação. Depois de formada, a fusão permanece ativa sem limite fixo de turnos até ser desfeita ou o narrador reconhecer que as condições de estabilidade foram rompidas.
 - **Estágio 0:** Permitido a fusão de duas auras com Elementais de mesma etnia.
 Aliados terão que permanecer proximos para manter a fusão estável.
 Apenas HP e Poder Biológico poderão ser transferidos.
