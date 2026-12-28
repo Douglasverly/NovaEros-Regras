@@ -106,11 +106,11 @@ Com essa habilidade o Ancestral terá a possibilidade de reaver suas antigas mem
 
 ## Arcano
 
-As habilidades arcanas envolvem proteção, energia vital, luz e afinidade com Autânio. Habilidades restritas a Arcanjo ou a personagens em condições especiais só são acessíveis quando seus requisitos forem atendidos e o narrador as autorizar.
+As habilidades arcanas envolvem proteção, energia vital, luz e afinidade com Autânio. Arcanjo é uma condição narrativa da raça Arcano, não uma classe adicional. Habilidades restritas a Arcanjo ou a personagens em condições especiais só são acessíveis quando seus requisitos forem atendidos e o narrador as autorizar.
 
 ### Legião
 
-Essa habilidade é restrita para classe Arcanjo. Uma vez que ativada alguns membros de sua Legião são invocados para darem suporte tanto para ataques quanto para defesa. 
+Essa habilidade é restrita aos Arcanos com a condição narrativa de Arcanjo reconhecida pelo narrador. Uma vez que ativada alguns membros de sua Legião são invocados para darem suporte tanto para ataques quanto para defesa. 
 - **Estágio 0:** Apenas um Anjo Soldier nível Bronze (Espadachim ou Lanceiro) pode ser invocado. ATK: 260/Bloqueio: +150.
 - **Estágio I:** Apenas um Anjo Soldier nível Bronze (Espadachim ou Lanceiro) pode ser invocado por um turno completo. ATK: 260/Bloqueio: +150.
 - **Estágio II:** Até dois Anjos Soldier nível Bronze (Espadachim ou Lanceiro) podem ser invocados por um turno completo. ATK: 260/Bloqueio: +150.
