@@ -409,6 +409,8 @@ A raça Elemental possui afinidades definidas na criação. A rolagem padrão de
 
 Quando o HP do Elemental está em 15%, próximo da morte, ele sobrecarrega o próprio corpo com energia elemental e provoca uma explosão mortífera, sacrificando a própria vida. Dano: duas vezes o Poder Biológico máximo de seu nível, somado ao HP restante no momento da ativação. A cada estágio, acrescenta 15 metros à extensão da explosão além da área da aura. A cada 10 metros que um oponente precise se deslocar para fugir da área da explosão, realiza uma rolagem de Esquiva contra a Reação do Elemental acrescida de 60%.
 
+**Estágio VI em diante (acima do teto de evolução por pontos do primeiro arco):** recebe +100 de Poder Biológico sobre o teto dobrado. Pode conter a sobrecarga energética e converter a energia elemental excedente em adicionais nos atributos de batalha até se esgotar. Em vez de dispersar toda a energia e se autodestruir de uma vez, desfaz-se aos poucos enquanto mantiver os bônus.
+
 #### Aura Tóxica
 
 Quando ativada, funciona passivamente e afeta qualquer personagem dentro da área, inclusive aliados. Se a aura estiver dormente, a habilidade fica inativa e o Elemental não pode utilizar habilidades elementais.
@@ -418,6 +420,12 @@ Quando ativada, funciona passivamente e afeta qualquer personagem dentro da áre
 - **Estágio III:** reduz também Resistência em 25%. Pode ativar e desativar Aura Tóxica sem tornar a aura dormente, com penitência de -50% de Poder Biológico enquanto a habilidade estiver inativa.
 - **Estágio IV:** causa também perda de 50 de Vigor a cada turno enquanto o alvo estiver na área. A penitência de Poder Biológico para retirar a habilidade da condição passiva passa a -25%.
 - **Estágio V:** reduz também Poder Biológico em 25%.
+
+**Estágios superiores ao teto de evolução por pontos do primeiro arco:**
+- **Estágio VI:** pode imunizar dois aliados mantendo a Aura Tóxica ativa passivamente, perdendo dois pontos de Foco. A extensão da aura aumenta 2 metros.
+- **Estágio VII:** pode escolher um atributo físico do oponente para redução perpétua de 50%, sem acumular com a redução anterior nesse atributo (prevalece a maior). Pode imunizar até quatro aliados, perdendo dois pontos de Foco. A extensão da aura aumenta mais 2 metros.
+- **Estágio VIII:** causa envenenamento de 50 de dano por turno direto ao HP de quem estiver na área sem imunidade ou resistência a venenos. A extensão da aura aumenta mais 2 metros.
+- **Estágio IX:** aumenta o dano de envenenamento para 100 por turno direto ao HP de quem estiver na área sem imunidade ou resistência a venenos. A extensão da aura aumenta mais 2 metros.
 
 #### Transferência de Energia
 
@@ -511,6 +519,7 @@ A cada estágio será possível fazer mais uma expansão (10 metros) a partir da
 - **Estágio III:** +40 metros de Extensão/-40 de Poder Biológio a cada 10m.
 - **Estágio IV:** +50 metros de Extensão/-25 de Poder Biológio a cada 10m.
 - **Estágio V:** +60 metros de Extensão/-10 de Poder Biológio a cada 10m.
+- **Estágio VI (acima do teto de evolução por pontos do primeiro arco):** pode comprimir a área da aura a partir de sua extensão natural, produzindo o efeito inverso. A cada 2 metros comprimidos, a eficácia das habilidades elementais e ataques com elemento aumenta 25% a cada estágio, gradativamente.
 
 #### Aura Poliesférica
 
@@ -580,6 +589,14 @@ Movimento de DEF (ESQ) onde Elemental consegue rebater ataques elementais com la
 Elemental consegue transferir sua própria alma para arma. Podendo programar o momento que vai acontecer antes da batalha se iniciar.
 Uma vez que a alma se aloja na arma o corpo do elemental fica semi-morto tendo o prazo máximo de retorno de 3 dias.
 Caso a alma do Elemental fique preso a arma o mesmo pode possuir o corpo de outro elemental caso tente se apossar da arma. Se a arma for destruida antes de outro elemental ser possesso ou se passar 3 dias o usuário da arma morre definitivamente.
+
+###### Anulação Regressiva
+
+A cada contato contra a arma inimiga, elimina momentaneamente um upgrade, nesta ordem: primeiro rebaixa gradativamente os refinos; depois, as perícias de arma como habilidade de raça; por último, as perícias de arma como habilidade de classe.
+
+###### Visão
+
+A cada ferida provocada ou contato consentido em um Elemental que possua arma de pacto, permite visualizar em retrospecto todas as vezes em que sua arma foi usada.
 
 ### Habilidades específicas por afinidade
 
