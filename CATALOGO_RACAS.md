@@ -401,7 +401,7 @@ Habilidade que permite que o Draconiano ande sobre qualquer superfície. A cada 
 
 ## Elemental
 
-A raça Elemental possui afinidades definidas na criação. A rolagem padrão de D6 concede uma afinidade com resultado 1–2, duas com 3–4 e três com 5–6. O jogador escolhe seus elementos, e o narrador pode autorizar afinidades adicionais em situações excepcionais. As habilidades neutras não dependem de uma única afinidade; para as habilidades específicas, respeite seu elemento indicado e requisitos próprios. A progressão do Poder Biológico segue as regras gerais do manual.
+A raça Elemental possui afinidades definidas na criação. A rolagem padrão de D6 concede uma afinidade com resultado 1–2, duas com 3–4 e três com 5–6. O jogador escolhe seus elementos, e o narrador pode autorizar afinidades adicionais em situações excepcionais. As habilidades neutras não dependem de uma única afinidade; para as habilidades específicas, respeite seu elemento indicado e requisitos próprios. A progressão do Poder Biológico segue as regras gerais do manual. A área natural da aura depende do nível elemental; o narrador define seu alcance exato conforme o nível, sem uma fórmula fixa. Os modificadores de extensão das habilidades são aplicados sobre essa área natural.
 
 ### Habilidades elementais neutras
 
