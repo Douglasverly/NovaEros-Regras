@@ -408,7 +408,7 @@ Entre combates não consecutivos, os recursos com recuperação passiva começam
 
 ### 9.5. Energia Vital Extra (Arcano)
 
-A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompanhar a reserva acumulada pela habilidade Regeneração, distinto do HP e da Energia Arcana e utilizado exclusivamente pela Regeneração no padrão atual. O acúmulo diário é calculado sobre o HP máximo do Arcano, conforme o percentual de seu estágio. A capacidade máxima é 50%, 75%, 100%, 125%, 150% e 200% do HP máximo, respectivamente nos estágios 0, I, II, III, IV e V. O acúmulo respeita esse limite. Cada ponto consumido recupera um ponto de HP mediante Regeneração, respeitando a reserva disponível. Os efeitos de recuperação seguem a descrição de Regeneração no [catálogo racial](CATALOGO_RACAS.md).
+A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompanhar a reserva acumulada pela habilidade Regeneração, distinto do HP e da Energia Arcana e utilizado exclusivamente pela Regeneração no padrão atual. O acúmulo diário é calculado sobre o HP máximo do Arcano, conforme o percentual de seu estágio. A capacidade máxima é 50%, 75%, 100%, 125%, 150% e 200% do HP máximo, respectivamente nos estágios 0, I, II, III, IV e V. O acúmulo respeita esse limite. Cada ponto consumido recupera um ponto de HP mediante Regeneração, respeitando a reserva disponível. Essa habilidade pode elevar temporariamente o HP atual acima do HP máximo convencional, sem alterar o HP máximo-base da ficha. Os efeitos de recuperação seguem a descrição de Regeneração no [catálogo racial](CATALOGO_RACAS.md).
 
 ## 10. Inventário e equipamentos
 
