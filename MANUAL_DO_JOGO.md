@@ -408,7 +408,7 @@ Entre combates não consecutivos, os recursos com recuperação passiva começam
 
 ### 9.5. Energia Vital Extra (Arcano)
 
-A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompanhar a reserva acumulada pela habilidade Regeneração, distinto do HP e da Energia Arcana. O acúmulo diário é calculado sobre o HP máximo do Arcano, conforme o percentual de seu estágio. Os efeitos de recuperação seguem a descrição de Regeneração no [catálogo racial](CATALOGO_RACAS.md).
+A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompanhar a reserva acumulada pela habilidade Regeneração, distinto do HP e da Energia Arcana e utilizado exclusivamente pela Regeneração no padrão atual. O acúmulo diário é calculado sobre o HP máximo do Arcano, conforme o percentual de seu estágio. Os efeitos de recuperação seguem a descrição de Regeneração no [catálogo racial](CATALOGO_RACAS.md).
 
 ## 10. Inventário e equipamentos
 
