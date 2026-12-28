@@ -182,6 +182,8 @@ Habilidade onde é concedida uma fagulha do poder de Yawe que permite o aumento 
 - **Estágio IV:** O poder de ataque do Arcano é multiplicado por 5 um turno e duplica o seu Vigor. Após o uso da habilidade o Vigor é zerado impossibilitando o movimento de defesa no mesmo turno, mas é acrescentado + 200 nos status de Resistência.
 - **Estágio V:** O poder de ataque do Arcano é multiplicado por 10 um turno e duplica o seu Vigor. Após o uso da habilidade o Arcano desmaia e só desperta após três dias.
 
+O acréscimo de Resistência de Brutal Trigger (+100 no estágio I; +200 nos estágios II, III e IV) começa após o uso da habilidade e permanece somente até o fim do turno em que ela foi utilizada.
+
 ### Benção Divina
 
 Essa habilidade funciona de forma passiva dando adicional de Sorte. A cada estágio aumenta +1 no d6, +2 no d10 e +4 no d20. Em 4 dados d6 +2 e em 4 dados d10 +4.
