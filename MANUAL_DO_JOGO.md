@@ -414,6 +414,8 @@ A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompa
 
 **Legião.** No estágio zero de Legião, um Anjo Soldier Bronze (Espadachim ou Lanceiro) pode ser invocado para realizar um único movimento de ataque ou de defesa, encerrando sua participação após esse movimento. Os demais estágios seguem o [catálogo racial](CATALOGO_RACAS.md).
 
+**Asas Angelicais.** O custo de Vigor de cada movimento sequenciado realizado com Asas Angelicais é calculado por piso(custo-base do movimento × 1,15^n), em que n é a posição do movimento na sequência, a partir de 1. Não arredondar o multiplicador intermediário. Exemplo com custo-base de 100 por movimento: 115, 132, 152, 174 e 201; os três primeiros totalizam 399 de Vigor.
+
 ## 10. Inventário e equipamentos
 
 ### 10.1. Espaços corporais
