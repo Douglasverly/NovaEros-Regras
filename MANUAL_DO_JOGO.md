@@ -12,7 +12,9 @@ Acesse as referências complementares para escolher seu personagem e consultar a
 - [Catálogo de raças e habilidades raciais](CATALOGO_RACAS.md): atributos-base das raças jogáveis, afinidades, linhagens e habilidades raciais.
 - [Catálogo de classes, subclasses e magias](CATALOGO_CLASSES.md): escolha de classe, especializações, habilidades básicas, específicas e magias do Mago.
 
-As condições de desbloqueio, evolução e autorização do narrador continuam regidas por este manual. A disponibilidade de uma raça ou classe não garante acesso imediato a todas as habilidades do catálogo.
+As condições gerais de desbloqueio, evolução e autorização do narrador são regidas por este manual. Os efeitos, custos, estágios, requisitos e exemplos de habilidades individuais ficam exclusivamente em seus respectivos catálogos. A disponibilidade de uma raça ou classe não garante acesso imediato a todas as habilidades do catálogo.
+
+- [Ficha-base do personagem](FICHA_BASE.md): modelo preenchível e exemplo de criação.
 
 ## Sumário
 
@@ -286,13 +288,13 @@ Antes de cada combate, o personagem rola um D6 para determinar sua reserva de **
 
 O Crítico não é automático ao obter 10 no dado de ataque. Para utilizá-lo, gaste uma Chance de Uso e role um D10 adicional. Cada face acrescenta 10% do atributo Ataque de batalha, inclusive quando o ataque original for uma magia ou um arremesso.
 
-O jogador pode declarar Crítico após a própria rolagem inicial, antes de o adversário rolar a defesa. Só é permitido no primeiro ataque da sequência, inclusive em Frenesi. A rolagem adicional não consome Vigor.
+O jogador pode declarar Crítico após a própria rolagem inicial, antes de o adversário rolar a defesa. Só é permitido no primeiro ataque da sequência. A rolagem adicional não consome Vigor.
 
 Exemplo: Ataque de batalha 22, D10 de ataque igual a 5 e D10 de Crítico igual a 5. Resultado convencional de 11 mais adicional de 11 resulta em 22.
 
 A potência convencional efetivamente limitada pelo Vigor é calculada primeiro. Some separadamente o Crítico, que não tem teto universal de 100% quando combinado com outros bônus.
 
-**Elementais:** a potência mínima do Crítico é de 10% × (1 + nível elemental), aplicada ao atributo Ataque. Por exemplo, nível elemental 2 assegura um mínimo de 30%. Aplique primeiro esse mínimo e depois os bônus em pontos percentuais.
+A vantagem racial específica de Crítico do Elemental está no [catálogo racial](CATALOGO_RACAS.md#elemental).
 
 **Deidade:** quando aplicável, dobra a face do D10 adicional de Crítico. Uma face 2, por exemplo, passa a 4.
 
@@ -316,17 +318,9 @@ Após uma rolagem de ataque desfavorável, é possível desistir do ataque sem g
 
 Exemplo: um resultado 3 guardado e um novo D10 de 10 totalizam 13. O custo-base necessário para executar o ataque físico acumulado é 130 de Vigor, sujeito à reserva efetivamente disponível. Peso e sobretaxas são descontados depois. Os dados guardados que não forem usados são descartados ao fim do combate.
 
-### 8.2. Frenesi (Assassino)
+### 8.2. Habilidades especiais de combate
 
-Permite executar até três golpes com uma única rolagem de ataque e um único custo de Vigor. Cada defesa é resolvida separadamente, com sua própria rolagem e custo. O Crítico aplica-se apenas ao primeiro golpe; a Defesa Instintiva pode ser usada uma vez na sequência recebida.
-
-| Estágio | Bônus do golpe 1 | Bônus do golpe 2 | Bônus do golpe 3 |
-|---|---:|---:|---:|
-| I | +50 | +100 | +150 |
-| II | +70 | +140 | +210 |
-| III | +90 | +180 | +270 |
-
-Com HP abaixo de 25%, Frenesi torna-se um benefício ativo passivamente. Isso não restringe o uso da habilidade acima desse limite nem obriga o jogador a utilizá-la quando ativa.
+Habilidades individuais podem modificar o número de golpes, as rolagens, o custo das ações e seus efeitos. Consulte as descrições na categoria correspondente do [catálogo de classes e subclasses](CATALOGO_CLASSES.md) ou [catálogo de raças](CATALOGO_RACAS.md). Quando houver uma condição específica, aplique-a no lugar da regra convencional apenas naquela habilidade.
 
 ### 8.3. Contra-ataques
 
@@ -354,7 +348,6 @@ O Crítico de ativação se aplica a todos os alvos atingidos por uma magia em �
 
 Quando o narrador reconhece a realização de um repouso, o HP é restaurado integralmente. Em combate, habilidades, poções e itens restauram HP conforme suas descrições.
 
-O Chi do Monge é recuperado integralmente apenas após repouso reconhecido pelo narrador; não há recarga passiva em combate.
 
 Ferimentos graves podem impor penitências persistentes. Restabelecer o HP não remove automaticamente essas condições, que permanecem até serem removidas pelo narrador.
 
@@ -366,21 +359,11 @@ O Rúnico nativo não recarrega passivamente durante o combate. Sua recuperaçã
 
 **Recarga ativa de Rúnico (15 × D10):** somente personagens com Sangue Rúnico ou uma Afinidade Rúnica habilitada podem usar esta ação sacrificando seu turno de ataque para rolar 1D10 e recuperar 15 de Rúnico por ponto do dado (1 = 15, 10 = 150), respeitando o máximo do recurso. Essa ação substitui o ataque, não é recarga passiva e não pode ser utilizada durante uma penitência que impeça a recarga.
 
-**Absorção Energética (Classe Mística):** recupera Rúnico nativo a partir de uma fonte mística disponível (I: 20%, II: 40%, III: 60% da energia da fonte), respeitando o máximo e as penitências. Em combate, exige autorização do narrador e sacrifício do turno de ataque. É uma habilidade distinta da recarga de 15 × D10.
+Outras formas específicas de recuperar Rúnico dependem da habilidade habilitada, descrita no catálogo correspondente; não se confundem automaticamente com a recarga ativa acima.
 
 **Gemas rúnicas e penitência:** Quando o Rúnico utilizado provém de uma gema rúnica com recarga própria e está sujeito a uma penitência de espera, a contagem da recarga automática da gema utilizada começa somente após o término dessa penitência, respeitando o ciclo, a taxa e a capacidade da gema. Não creditar ciclos durante a espera, nem preencher automaticamente a reserva ao expirar. Outras gemas não afetadas mantêm suas próprias regras de recarga.
 
-Habilidades que habilitam a recarga de 15 × D10 no modelo oficial:
-
-- Sangue Rúnico
-- Afinidade Rúnico Glacial
-- Afinidade Rúnico Flamejante
-- Afinidade Rúnico Electrostático
-- Afinidade Rúnico Líquido
-- Afinidade Rúnico Mineral
-- Afinidade Rúnico Éolo
-- Afinidade Rúnico Psíquico
-- Afinidade Rúnico Negro
+As habilidades habilitadoras e suas variantes constam no [catálogo racial](CATALOGO_RACAS.md) (Sangue Rúnico) e no [catálogo de classes](CATALOGO_CLASSES.md#magias-específicas-de-classe-mística) (as oito Afinidades Rúnicas). Ter mais de uma habilidade habilitadora não concede ações adicionais de recarga.
 
 ### 9.3. Poder Biológico
 
@@ -406,19 +389,9 @@ As pedras recarregam sem precisar estar equipadas ou em uso. Na tabela específi
 
 Entre combates não consecutivos, os recursos com recuperação passiva começam cheios. Combates consecutivos preservam os saldos anteriores. O HP e o Rúnico nativo seguem suas regras próprias de recuperação.
 
-### 9.5. Energia Vital Extra (Arcano)
+### 9.5. Recursos específicos de raça ou classe
 
-A ficha do Arcano inclui um contador separado de Energia Vital Extra para acompanhar a reserva acumulada pela habilidade Regeneração, distinto do HP e da Energia Arcana e utilizado exclusivamente pela Regeneração no padrão atual. O acúmulo diário é calculado sobre o HP máximo do Arcano, conforme o percentual de seu estágio. A capacidade máxima é 50%, 75%, 100%, 125%, 150% e 200% do HP máximo, respectivamente nos estágios 0, I, II, III, IV e V. O acúmulo respeita esse limite. Cada ponto consumido recupera um ponto de HP mediante Regeneração, respeitando a reserva disponível. Essa habilidade pode elevar temporariamente o HP atual acima do HP máximo convencional, sem alterar o HP máximo-base da ficha. Esse HP excedente é consumido primeiro por dano e, se restar algum excedente ao final do combate, ele expira, sem recuperar HP perdido nem restituir Energia Vital Extra consumida. A recuperação gradual é distribuída igualmente: até 20% do HP máximo-base por turno nos estágios 0–IV (durante 1/2/3/4/5 turnos, respectivamente), ou até 25% por turno durante cinco turnos no estágio V. No V, a alternativa instantânea recupera até 100% do HP máximo-base quando o HP atual estiver abaixo de 10% do máximo-base. Ambas as modalidades respeitam o saldo da reserva e o arredondamento para baixo. Os demais efeitos de recuperação seguem a descrição de Regeneração no [catálogo racial](CATALOGO_RACAS.md).
-
-**Starlight.** Starlight reduz Inteligência e Velocidade em 10/20/25/30/35/50% por 1/2/3/4/5/5 turnos, respectivamente nos estágios 0/I/II/III/IV/V. A única defesa é o oponente vencer a disputa de Percepção. Para ativar Starlight, a Energia Arcana deve estar totalmente carregada (150/150 no padrão). A ativação consome toda a reserva, e o limite é de uma vez por batalha. A Energia Arcana é distinta da reserva de Energia Vital Extra. A Energia Arcana possui capacidade padrão fixa de 150 pontos, sem aumento automático por nível. É recuperada integralmente após repouso reconhecido pelo narrador.
-
-**Legião.** No estágio zero de Legião, um Anjo Soldier Bronze (Espadachim ou Lanceiro) pode ser invocado para realizar um único movimento de ataque ou de defesa, encerrando sua participação após esse movimento. Os demais estágios seguem o [catálogo racial](CATALOGO_RACAS.md).
-
-**Asas Angelicais.** O custo de Vigor de cada movimento sequenciado realizado com Asas Angelicais é calculado por piso(custo-base do movimento × 1,15^n), em que n é a posição do movimento na sequência, a partir de 1. Não arredondar o multiplicador intermediário. Exemplo com custo-base de 100 por movimento: 115, 132, 152, 174 e 201; os três primeiros totalizam 399 de Vigor.
-
-**Blindagem Divina.** A invulnerabilidade de 100% da Blindagem Divina protege contra um único ataque físico ou mágico por ativação, não durante um turno completo. A ativação de Blindagem Divina exige uma reserva de Chances de Uso disponível e sacrifica todas as Chances de Uso restantes da reserva compartilhada de Crítico e Defesa Instintiva, zerando-a.
-
-**Brutal Trigger.** Nos estágios 0–IV, após o ataque com Brutal Trigger, o Arcano tem o Vigor zerado e não realiza movimentos de defesa no turno de defesa correspondente. Nos estágios I (+100) e II–IV (+200), o acréscimo de Resistência é passivo e reduz o dano recebido durante esse turno, sem permitir ações de defesa. Ao fim desse turno de defesa, remover o bônus temporário sem alterar a Resistência-base. No estágio V, permanece a penitência original de desmaio por três dias.
+Recursos exclusivos de uma raça, classe ou habilidade são registrados separadamente na ficha quando aplicáveis. Suas capacidades, taxas de recuperação, condições e custos estão nas respectivas descrições do [catálogo racial](CATALOGO_RACAS.md) e do [catálogo de classes](CATALOGO_CLASSES.md). Consulte também a [ficha-base](FICHA_BASE.md) para ver como representá-los sem confundi-los com HP, Vigor ou Rúnico.
 
 ## 10. Inventário e equipamentos
 
