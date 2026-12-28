@@ -407,7 +407,7 @@ Habilidade que permite que o Draconiano ande sobre qualquer superfície. A cada 
 
 ## Elemental
 
-A raça Elemental possui afinidades definidas na criação. A rolagem padrão de D6 concede uma afinidade com resultado 1–2, duas com 3–4 e três com 5–6. O jogador escolhe seus elementos, e o narrador pode autorizar afinidades adicionais em situações excepcionais. As habilidades neutras não dependem de uma única afinidade; para as habilidades específicas, respeite seu elemento indicado e requisitos próprios. A progressão do Poder Biológico segue as regras gerais do manual. A área natural da aura depende do nível elemental; o narrador define seu alcance exato conforme o nível, sem uma fórmula fixa. Os modificadores de extensão das habilidades são aplicados sobre essa área natural.
+A raça Elemental possui afinidades definidas na criação. A rolagem padrão de D6 concede uma afinidade com resultado 1–2, duas com 3–4 e três com 5–6. O jogador escolhe seus elementos, e o narrador pode autorizar afinidades adicionais em situações excepcionais. As habilidades neutras não dependem de uma única afinidade; para as habilidades específicas, respeite seu elemento indicado e requisitos próprios. A progressão do Poder Biológico segue as regras gerais do manual. **Vantagem racial de Crítico:** a potência mínima do Crítico é de 10% × (1 + nível elemental), aplicada ao atributo Ataque, sem teto de 100%. No nível elemental 2, o mínimo é 30%. Aplique primeiro o mínimo e depois os bônus em pontos percentuais; essa vantagem não se aplica à Defesa Instintiva. A área natural da aura depende do nível elemental; o narrador define seu alcance exato conforme o nível, sem uma fórmula fixa. Os modificadores de extensão das habilidades são aplicados sobre essa área natural.
 
 ### Habilidades elementais neutras
 
@@ -791,7 +791,7 @@ Gigante e Gigante Endiabrado compartilham a lista de habilidades raciais, manten
 
 ### Sangue Rúnico
 
-Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso.
+Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso. A recarga fica indisponível durante penitências que a impeçam. Possuir outra habilidade habilitadora não concede ações adicionais de recarga.
 
 ### Alteração de Tamanho
 
@@ -855,7 +855,7 @@ As habilidades raciais de Lycan envolvem sentidos aprimorados, transformação, 
 
 ### Sangue Rúnico
 
-Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso.
+Habilidade que possibilita Seres de Raça Mágica usar seus corpos como canalizador de feitiços. A cada Estágio abre um subslot onde podem ser adicionados até 5 feitiços. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso. A recarga fica indisponível durante penitências que a impeçam. Possuir outra habilidade habilitadora não concede ações adicionais de recarga.
 
 ### Convocação dos Lobos
 
@@ -931,7 +931,7 @@ Vampiros possuem tradições de habilidades distintas, incluindo as linhagens Vl
 
 #### Sangue Rúnico
 
-Habilidade que possibilita o Vampiro usar seu corpo como canalizador de feitiços. A cada Estágio abre um subslot onde pode ser adicionado um feitiço. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso.
+Habilidade que possibilita o Vampiro usar seu corpo como canalizador de feitiços. A cada Estágio abre um subslot onde pode ser adicionado um feitiço. O consumo do Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar seu turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso. A recarga fica indisponível durante penitências que a impeçam. Possuir outra habilidade habilitadora não concede ações adicionais de recarga.
 
 #### Enxame de Morcegos
 
