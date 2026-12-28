@@ -443,6 +443,32 @@ Trocar armas ou equipamentos em combate custa uma ação e requer autorização 
 
 Uma arma perdida por desarme e ainda presente no cenário fica desequipada e indisponível, mas continua registrada no inventário de seu personagem até que o narrador autorize sua recuperação. Se outro personagem a recolher, o item é transferido para o inventário de quem o recolheu, sem duplicação.
 
+### 10.5. Tabela de armas por material e porte
+
+Cada par representa **peso / dano**. PP = pequeno porte; MP = médio porte; GP = grande porte; XP = extra porte. A última coluna apresenta a vida útil na mesma ordem. Armas de Ohagane não existem em extra porte; Ohagane, Odyssérium e Kitsugin possuem durabilidade infinita.
+
+| Material | PP | MP | GP | XP | Vida útil PP / MP / GP / XP |
+|---|---:|---:|---:|---:|---|
+| Simultal | 14 / 15 | 28 / 30 | 70 / 60 | 140 / 120 | 1 / 5 / 10 / 15 |
+| Cobre | 12 / 17 | 24 / 35 | 64 / 70 | 128 / 140 | 3 / 10 / 20 / 30 |
+| Bronze | 18 / 20 | 36 / 40 | 91 / 80 | 182 / 160 | 5 / 15 / 25 / 35 |
+| Ferro | 10 / 25 | 20 / 50 | 55 / 100 | 112 / 200 | 10 / 20 / 30 / 40 |
+| Aço | 6 / 32 | 12 / 65 | 34 / 130 | 68 / 260 | 20 / 40 / 60 / 80 |
+| Aço Paladino | 6 / 40 | 12 / 80 | 34 / 160 | 68 / 320 | 25 / 50 / 70 / 90 |
+| Aço Meliriano | 8 / 50 | 16 / 100 | 43 / 200 | 86 / 400 | 20 / 45 / 65 / 85 |
+| Ohagane | 0 / 57 | 0 / 115 | 0 / 230 | Indisponível | Infinita |
+| Prata | 21 / 65 | 42 / 130 | 108 / 260 | 216 / 520 | 30 / 50 / 70 / 90 |
+| Agnídio | 20 / 75 | 40 / 150 | 100 / 300 | 200 / 600 | 30 / 60 / 90 / 120 |
+| Mithril | 18 / 100 | 38 / 200 | 93 / 400 | 186 / 680 | 50 / 75 / 100 / 125 |
+| Mithril Negro | 18 / 120 | 38 / 240 | 99 / 480 | 198 / 720 | 60 / 80 / 120 / 150 |
+| Autânio | 22 / 125 | 44 / 250 | 112 / 500 | 224 / 780 | 100 / 150 / 200 / 250 |
+| Odyssérium | 40 / 170 | 80 / 240 | 207 / 680 | 414 / 820 | Infinita |
+| Uru | 80 / 500 | 160 / 1000 | 320 / 2000 | 640 / 4000 | 90 / 120 / 150 / 180 |
+| Nifernal | 25 / 50 | 50 / 100 | 100 / 200 | 200 / 400 | 20 / 40 / 60 / 80 |
+| Kitsugin | 20 / 60 | 40 / 130 | 80 / 260 | 120 / 480 | Infinita |
+
+**Bloqueio base:** armas de pequeno, médio e grande porte acrescentam 10% do dano total da própria arma ao Bloqueio quando utilizadas nessa defesa. Armas de extra porte acrescentam 50% do dano da arma, mesmo sem perícia. Exemplo: uma arma com dano 230 e Bloqueio base de 10% concede 23 de Bloqueio. Arredonde para baixo o resultado final e aplique as perícias, melhorias e efeitos específicos conforme suas regras.
+
 ## 11. Perícias, durabilidade e refino
 
 ### 11.1. Perícias de armas e instrumentos
