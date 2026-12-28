@@ -150,13 +150,13 @@ Caso o oponente não fure a onda de repulsão, será arremessado e terá que jog
 
 ### Regeneração
 
-O Arcano tem a capacidade de acumular energia vital extra.
+O Arcano tem a capacidade de acumular energia vital extra. A ficha do Arcano possui um contador separado de Energia Vital Extra para registrar a reserva da Regeneração, distinto de HP e Energia Arcana.
 - **Estágio 0:** Por dia o Arcano acumula 10% de energia vital extra e em batalha consegue regenerar até 20% do seu HP em um turno.
 - **Estágio I:** Por dia o Arcano acumula 15% de energia vital extra e em batalha consegue regenerar até 40% em dois turnos.
 - **Estágio II:** Por dia o Arcano acumula 20% de energia vital extra e em batalha consegue regenerar até 60% em três turnos.
 - **Estágio III:** Por dia o Arcano acumula 25% de energia vital extra e em batalha consegue regenerar até 80% em quatro turnos.
 - **Estágio IV:** Por dia o Arcano acumula 30% de energia vital extra e em batalha consegue regenerar até 100% em cinco turnos.
-- **Estágio V:** por dia, o Arcano acumula 35% de energia vital extra. A recuperação em batalha é determinada pelo narrador.
+- **Estágio V:** por dia, o Arcano acumula 35% de energia vital extra e em batalha consegue regenerar até 125% em cinco turnos ou 100% instantaneamente quando o HP estiver abaixo de 10%.
 
 ### Starlight
 
