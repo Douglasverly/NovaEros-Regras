@@ -106,7 +106,7 @@ Com essa habilidade o Ancestral terá a possibilidade de reaver suas antigas mem
 
 ## Arcano
 
-As habilidades arcanas envolvem proteção, energia vital, luz e afinidade com Autânio. Arcanjo é uma condição narrativa da raça Arcano, não uma classe adicional. Habilidades restritas a Arcanjo ou a personagens em condições especiais só são acessíveis quando seus requisitos forem atendidos e o narrador as autorizar.
+As habilidades arcanas envolvem proteção, energia vital, luz e afinidade com Autânio. A Energia Arcana possui capacidade padrão fixa de 150 pontos, sem aumento automático por nível. É recuperada integralmente após repouso reconhecido pelo narrador. Arcanjo é uma condição narrativa da raça Arcano, não uma classe adicional. Habilidades restritas a Arcanjo ou a personagens em condições especiais só são acessíveis quando seus requisitos forem atendidos e o narrador as autorizar.
 
 ### Legião
 
