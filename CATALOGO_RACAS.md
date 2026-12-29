@@ -267,7 +267,7 @@ O Demônio pode assumir a forma de qualquer pessoas ou animal desde que tenha um
 
 #### Manequim
 
-Essa habilidade permite que o Demônio crie um corpo falso do barro com Status Sobre-humano e, a partir do estágio I, permite substituir progressivamente um atributo físico adicional do Manequim, escolhido pelo jogador a cada estágio, pelo atributo correspondente do Demônio. O corpo falso tem como referência a ficha-base de Meta-Humano: HP 120, Vigor 40, Força 70, Resistência 50, Velocidade 70 e Inteligência 100. No ultimo estágio é possível controlar o manequim mentalmente e no caso do manequim ser destruído enquanto o demônio habitar seu corpo, terá a garantia do seu corpo original ser reestruturado com todos seus status com downgrade de 20% da HP.
+Essa habilidade permite que o Demônio crie um corpo falso do barro com Status Sobre-humano e, a partir do estágio I, permite substituir progressivamente um atributo físico adicional do Manequim, escolhido pelo jogador a cada estágio, pelo atributo correspondente do Demônio. O corpo falso tem como referência a ficha-base de Meta-Humano: HP 120, Vigor 40, Força 70, Resistência 50, Velocidade 70 e Inteligência 100. No estágio V, é possível controlar o Manequim mentalmente. Se ele for destruído enquanto o Demônio estiver habitando seu corpo, o corpo original será reestruturado com seus status e HP atual de 80% do próprio HP máximo, arredondado para baixo, sem redução permanente do máximo.
 
 #### Invocação de Chamas (Mãos Incineradoras)
 
