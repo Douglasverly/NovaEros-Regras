@@ -213,7 +213,7 @@ Essa habilidade eleva o grau do poder demoníaco.
 - **Estágio III:** Aumenta x6 dos Status de Força, Resistência e Velocidade e 100% do Vigor. O aumento de poder é definido pelo resultado do d6+4. Após os efeitos da habilidade todos os Status são reduzidos em 25% e durante o uso da habilidade o Status de Inteligência é reduzido em 15%.
 - **Estágio IV:** Aumenta x8 dos Status de Força, Resistência e Velocidade e 100% do Vigor. O aumento de poder é definido pelo resultado do d6+6. Após os efeitos da habilidade todos os Status são reduzidos em 30% e durante o uso da habilidade o Status de Inteligência é reduzido em 30%.
 - **Estágio V:** Aumenta x10 dos Status de Força, Resistência e Velocidade e 100% do Vigor. O aumento de poder é definido pelo resultado do d10+5. Após os efeitos da habilidade todos os Status são reduzidos em 35% e durante o uso da habilidade o Status de Inteligência é reduzido em 50%.
-- **Limite de Uso:** O intervalo de uso é correspondente ao resultado do dado d6 ou d10 que definem a quantidade de turnos que a habilidade ficará ativa. Até o terceiro estágio a habilidade pode ser reativada três vezes, a partir da quarta duas vezes e na quinta uma única vez.
+- **Limite de Uso:** A duração da transformação em turnos é o resultado do dado (D6 ou D10, com o modificador do estágio). Após seu término, inicia-se a espera para reutilização, com a mesma duração em turnos. Exemplo: D6+1 com face 4 no estágio I resulta em cinco turnos ativos e cinco turnos de espera. Até o terceiro estágio a habilidade pode ser reativada três vezes, a partir da quarta duas vezes e na quinta uma única vez.
 - **OBS.:** A cada estágio que o poder é elevado o demônio fica mais ensandecido, perdendo o controle de suas ações.
 
 #### Fúria
