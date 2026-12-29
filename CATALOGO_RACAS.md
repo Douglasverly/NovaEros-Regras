@@ -253,7 +253,7 @@ Sempre que morrer, terá chance de fugir do Inferno, cujo sucesso é definido na
 
 #### Teletransporte
 
-Essa habilidade permite ao Demônio sacrificar uma Chance de Uso da reserva compartilhada de Crítico e Defesa Instintiva por ativação para se teletransportar. É necessário ter pelo menos uma chance disponível. Para o Teletransporte ser efetuado, o Demônio terá que travar em um alvo que esteja no alcance dos seus olhos. Caso o Teletransporte seja usado em batalha o Teletransporte adicionará +50 de Esquiva/Reação a cada estágio. Se o Teletransporte for usado para defesa de ataca sequenciada do oponente, terá chance de aplicação de contra-ataque direto. A cada estágio é adicionado +1 no dado d6 para chance de uso do Crítico ou Defesa Instintiva.
+Essa habilidade permite ao Demônio sacrificar uma Chance de Uso da reserva compartilhada de Crítico e Defesa Instintiva por ativação para se teletransportar. É necessário ter pelo menos uma chance disponível. Para o Teletransporte ser efetuado, o Demônio terá que travar em um alvo que esteja no alcance dos seus olhos. Em batalha, o Teletransporte adiciona +50 de Esquiva/Reação a cada estágio, somente no movimento em que é ativado. Se o Teletransporte for usado para defesa de ataca sequenciada do oponente, terá chance de aplicação de contra-ataque direto. A cada estágio é adicionado +1 no dado d6 para chance de uso do Crítico ou Defesa Instintiva.
 
 #### Mudança de Forma
 
