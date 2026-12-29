@@ -206,7 +206,7 @@ O catálogo demoníaco disponível no primeiro arco se organiza em dez habilidad
 
 #### Overdemon/Fulldemon
 
-Essa habilidade eleva o grau do poder demoníaco. Os aumentos de status utilizam os valores originais antes da penitência de Overdemon/Fulldemon, inclusive nas reativações.
+Essa habilidade eleva o grau do poder demoníaco. Os aumentos de status utilizam os valores efetivos já reduzidos pela penitência acumulada, inclusive nas reativações. Exemplo: Força 200 com penitência de 15% resulta em 170; o multiplicador ×2 do estágio I eleva a Força a 340 durante a transformação.
 - **Estágio 0:** Aumenta 50% dos Status de Força, Resistência e Velocidade e 25% do Vigor. O aumento de poder é definido pelo resultado do d6. Após os efeitos da habilidade todos os Status são reduzidos em 10%.
 - **Estágio I:** Aumenta x2 dos Status de Força, Resistência e Velocidade e 50% do Vigor. O aumento de poder é definido pelo resultado do d6+1. Após os efeitos da habilidade todos os Status são reduzidos em 15%.
 - **Estágio II:** Aumenta x4 dos Status de Força, Resistência e Velocidade e 75% do Vigor. O aumento de poder é definido pelo resultado do d6+2. Após os efeitos da habilidade todos os Status são reduzidos em 20%.
