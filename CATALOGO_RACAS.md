@@ -249,7 +249,7 @@ Essa habilidade dá ao Demônio poder de convencimento. A cada estágio é adici
 
 #### Imortalidade
 
-Sempre que morrer terá chance de fugir do inferno. Caso tenha sucesso, ganhará uma vida extra quando o HP chegar a Zero. A cada estágio receberá +1 vida que poderá ser acumulada sempre que retornar do Inferno.
+Sempre que morrer, terá chance de fugir do Inferno, cujo sucesso é definido narrativamente pelo narrador, sem rolagem fixa obrigatória. Caso tenha sucesso, ganhará uma vida extra quando o HP chegar a zero. A cada estágio receberá +1 vida que poderá ser acumulada sempre que retornar do Inferno.
 
 #### Teletransporte
 
