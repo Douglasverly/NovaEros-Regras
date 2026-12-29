@@ -194,8 +194,8 @@ Habilidade onde os Arcanos transferem suas energias vitais para outros seres. Os
 - **Estágio 0:** Até 20% da sua HP.
 - **Estágio I:** Até 40% da sua HP.
 - **Estágio II:** Até 60% da sua HP.
-- **Estágio III:** Até 80% da sua HP e 10% de retorno por Benevolência.
-- **Estágio IV:** Até 99% da sua HP e 20% de retorno por benevolência.
+- **Estágio III:** Até 80% do HP atual, com retorno por Benevolência de 10% do HP efetivamente transferido.
+- **Estágio IV:** Até 99% do HP atual, com retorno por Benevolência de 20% do HP efetivamente transferido.
 - **Estágio V:** 100% da sua HP com garantia de retorno a vida por benevolência após três dias. Em caso da benção ser aplicado integralmente a um aliado morto ou gravemente ferido, será ressuscitado e totalmente recuperado.
 
 ## Demônio
