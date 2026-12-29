@@ -224,7 +224,7 @@ Habilidade que eleva a Força e Poder de Fogo.
 - **Estágio II:** Aumenta +360 nos Status de Força e +70 de Fogo. -150 de Inteligência. Fúria dura 4 turnos e o intervalo de tempo são 8 turnos.
 - **Estágio III:** Aumenta +480 nos Status de Força e +90 de Fogo. -200 de Inteligência. Fúria dura 5 turnos e o intervalo de tempo são 10 turnos. Resultado mínimo no dado de ATK é d10:3.
 - **Estágio IV:** Aumenta +600 nos Status de Força e +110 de Fogo. -250 de Inteligência. Fúria dura 6 turnos e o intervalo de tempo são 12 turnos. Resultado mínimo no dado de ATK é d10:4.
-- **Estágio V:** O bônus de Força é determinado pelo narrador; o bônus de Fogo é +130. -300 de Inteligência. Fúria dura 7 turnos e o intervalo de tempo são 14 turnos. Resultado mínimo no dado de ATK e DEF é d10:5.
+- **Estágio V:** Aumenta +720 nos Status de Força e +130 de Fogo. -300 de Inteligência. Fúria dura 7 turnos e o intervalo de tempo são 14 turnos. Resultado mínimo no dado de ATK e DEF é d10:5.
 
 #### Invocação de Chamas (Terreno Infernal)
 
