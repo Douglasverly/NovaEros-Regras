@@ -51,6 +51,7 @@ Os 50 Points da criação podem ser distribuídos entre Força, Resistência, Ve
 | Poder Biológico | | | Quando aplicável |
 | Energia Arcana | | | Quando aplicável |
 | Energia Vital Extra | | | Reserva separada, quando Regeneração estiver habilitada |
+| Vidas extras | | | Contador condicionado à habilidade Imortalidade de Demônio |
 | Chi | | | Quando habilitado |
 | Outro recurso específico | | | Conforme catálogo ou autorização do narrador |
 
