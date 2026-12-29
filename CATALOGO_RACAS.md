@@ -190,7 +190,7 @@ Essa habilidade funciona de forma passiva dando adicional de Sorte. A cada está
 
 ### Benção Arcana
 
-Habilidade onde os Arcanos transferem suas energias vitais para outros seres.
+Habilidade onde os Arcanos transferem suas energias vitais para outros seres. Os percentuais de transferência são calculados sobre o HP atual do Arcano no momento da ativação, arredondando para baixo. A habilidade utiliza o próprio HP, não a reserva de Energia Vital Extra.
 - **Estágio 0:** Até 20% da sua HP.
 - **Estágio I:** Até 40% da sua HP.
 - **Estágio II:** Até 60% da sua HP.
