@@ -200,7 +200,7 @@ Habilidade onde os Arcanos transferem suas energias vitais para outros seres. Os
 
 ## Demônio
 
-O catálogo demoníaco se organiza em habilidades naturais e extrafísicas. Os requisitos e a disponibilidade de cada habilidade são avaliados pelo narrador.
+O catálogo demoníaco disponível no primeiro arco se organiza em habilidades naturais e extrafísicas. As habilidades superiores ficam reservadas para arcos futuros ou NPCs específicos do narrador, fora da seleção padrão do primeiro arco. Os requisitos e a disponibilidade de cada habilidade são avaliados pelo narrador.
 
 ### Habilidades naturais
 
