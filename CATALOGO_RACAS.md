@@ -321,7 +321,7 @@ No *Estágio V* o demônio não só consegue pressentir a má intensão contra s
 
 #### Contrato
 
-Essa habilidade permite que o demônio crie pactos.
+Essa habilidade permite que o demônio crie pactos. Nos estágios II e III, quando a habilidade concedida também pertence ao Demônio, o narrador determina se ele a mantém ou perde de acordo com os termos do pacto, preservando a regressão de estágio de Contrato prevista na descrição.
 No *estágio zero:* O demônio pode conceder um hobbie a qualquer criatura racional. O valor do pacto é definido pelo demônio e está limitado a pagamentos materiais, como: Moedas ou Armas.
 - **Estágio I:** O Demônio pode conceder parte de seus status físicos (exceto HP e Vigor) a qualquer criatura racional. O narrador define, conforme os termos do pacto, se os valores concedidos são descontados do Demônio ou apenas acrescentados ao beneficiário. O valor do pacto é definido pelo Demônio e permanece limitado a pagamentos materiais.
 - **Estágio II:** Demônio poder conceder suas habilidades de raça para qualquer criatura racional, O valor do pacto é definido pelo demônio. Sempre que o demônio ceder sua habilidade, a habilidade de *Contrato* retornará a *estágio zero*. A partir desse estágio o demônio pode exigir o pelo pacto coisas imateriais, como: Conhecimento sobre qualquer coisa que o "cliente" possua, memórias, Perícia em alguma arma ou habilidade de classe.
