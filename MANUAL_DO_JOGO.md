@@ -82,6 +82,8 @@ Escolha uma das 13 raças disponíveis e utilize seus atributos-base. Orks não 
 | Meta-Humano | 120 | 40 | 70 | 50 | 70 | 100 |
 | Vampiro | 200 | 75 | 100 | 90 | 150 | 120 |
 
+**Reservas iniciais:** Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus valores.
+
 ### 2.2. Escolha de classe e subclasse
 
 Escolha uma classe e uma subclasse compatíveis. A ficha do personagem dispõe de uma classe principal no primeiro arco; outras classes não estão disponíveis pela progressão ordinária deste arco.
