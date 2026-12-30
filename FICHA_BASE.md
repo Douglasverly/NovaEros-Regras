@@ -33,7 +33,7 @@ Um personagem existente pode conservar sua ficha original, com ajustes de valore
 | Nível elemental (se aplicável) | |
 | Afinidades elementais (se aplicável) | |
 
-Os 50 Points da criação podem ser distribuídos entre Força, Resistência, Velocidade e Inteligência. XP é concedido após a sessão. Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus valores.
+Os 50 Points da criação podem ser distribuídos entre Força, Resistência, Velocidade e Inteligência. XP é concedido após a sessão, com os combates encerrados. Ao subir de nível, recuperar integralmente HP, Vigor, Rúnico e Poder Biológico aplicável até os novos máximos; se não houver evolução, não aplicar essa regeneração. Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus valores.
 
 ## 3. Atributos físicos e recursos
 
