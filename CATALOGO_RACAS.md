@@ -1140,7 +1140,7 @@ Basta fazer uma oração a Amós e ele lhe atenderá. Mas ficará devendo um fav
 
 ### Feitiços Victorianos
 
-Estes são feitiços próprios da tradição Victoriana, não habilidades raciais automaticamente adquiridas. Sua disponibilidade e os requisitos de aprendizado são determinados pelo narrador. Os requisitos individuais continuam aplicáveis.
+Estes dez feitiços próprios da tradição Victoriana são registrados em uma lista de slots independente das habilidades raciais. Sangue Rúnico é inerente à linhagem, mas não libera automaticamente os feitiços. O narrador determina quantos são aprendidos e quando os libera, respeitando os requisitos individuais de cada feitiço e as demais restrições aplicáveis.
 
 #### Fogo Azul
 
