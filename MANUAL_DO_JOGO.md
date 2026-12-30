@@ -11,6 +11,7 @@ Acesse as referências complementares para escolher seu personagem e consultar a
 
 - [Catálogo de raças e habilidades raciais](CATALOGO_RACAS.md): atributos-base das raças jogáveis, afinidades, linhagens e habilidades raciais.
 - [Catálogo de classes, subclasses e magias](CATALOGO_CLASSES.md): escolha de classe, especializações, habilidades básicas, específicas e magias do Mago.
+- [Catálogo de artefatos](CATALOGO_ARTEFATOS.md): itens especiais e seus efeitos.
 
 As condições gerais de desbloqueio, evolução e autorização do narrador são regidas por este manual. Os efeitos, custos, estágios, requisitos e exemplos de habilidades individuais ficam exclusivamente em seus respectivos catálogos. A disponibilidade de uma raça ou classe não garante acesso imediato a todas as habilidades do catálogo.
 
