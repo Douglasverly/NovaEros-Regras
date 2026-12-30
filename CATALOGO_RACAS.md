@@ -926,7 +926,7 @@ Meta-Humanos não possuem habilidades raciais na criação ou na progressão pad
 
 ## Vampiro
 
-Vampiros possuem tradições de habilidades distintas, incluindo as linhagens Vladoriana e Victoriana. Os catálogos a seguir são específicos das linhagens descritas. A linhagem e suas habilidades disponíveis são definidas com o narrador; a escolha de Vampiro não concede simultaneamente todos os poderes das duas linhagens.
+Vampiros possuem duas linhagens: Vladoriana e Victoriana. Na criação padrão, escolha uma única linhagem, com acesso ao respectivo catálogo de habilidades. O narrador pode autorizar exceções específicas; por padrão, a escolha de Vampiro não concede acesso simultâneo aos dois catálogos.
 
 ### Vampiro Vladoriano
 
