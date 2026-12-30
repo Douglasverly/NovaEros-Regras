@@ -106,7 +106,7 @@ Para definir a quantidade inicial de afinidades elementais, role um D6:
 | 3–4 | 2 |
 | 5–6 | 3 |
 
-O jogador escolhe os elementos de suas afinidades. O narrador pode conceder afinidades adicionais por decisão narrativa. As afinidades não se expandem pela progressão comum; um personagem mestiço pode despertar uma natureza elemental latente mediante autorização narrativa.
+O jogador escolhe os elementos de suas afinidades. O narrador pode conceder afinidades adicionais por decisão narrativa. As afinidades não se expandem pela progressão comum; um personagem mestiço pode despertar uma natureza elemental latente mediante autorização narrativa. Consulte o catálogo racial para o acesso às habilidades por afinidade e as opções de personalização narrativa.
 
 ### 2.4. Personagens já existentes
 
@@ -147,7 +147,7 @@ A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo d
 
 A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística. Excepcionalmente, o Mago Arcano pode escolher perícia em um tipo específico de espada no nível 20, em vez dessa terceira habilidade básica. A perícia evolui por treino narrativo.
 
-**Particularidades raciais:** Meta-Humano não possui habilidades de raça. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
+**Particularidades raciais:** Meta-Humano não possui habilidades de raça; sua Individualidade personalizada é definida pelo narrador e não ocupa slot racial. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
 **Habilidades e magias das classes místicas:** os dois espaços de classe e o espaço de perícia recebem três escolhas da lista Habilidades básicas de classe (níveis 1, 10 e 20). Os dois espaços de subclasse recebem duas escolhas da lista Magias específicas de Classe Mística (níveis 30 e 40). As três básicas evoluem pelos custos em SCP de classe, e as duas específicas pelos custos em SCP de subclasse, inclusive os respectivos estágios iniciais e limites. As magias por área de estudo são distintas dessas cinco escolhas e permanecem em lista própria. Na criação, o narrador determina a quantidade de magias por área de estudo permitida para cada personagem conforme a narrativa. Elas são escolhidas durante a criação da ficha, mas só podem ser utilizadas após liberação do narrador. A evolução de seus estágios também é determinada por ele. Não se aplicam automaticamente os desbloqueios por nível nem os custos comuns em SCP às magias por área de estudo. O Mago pode desenvolver mais de uma área de estudo místico, quando autorizado pelo narrador. A progressão dos graus de cada área também ocorre por decisão narrativa, sem custo fixo obrigatório de SCP. Uma magia pode alcançar um estágio superior ao grau de sua área de estudo, se o narrador autorizar.
 
