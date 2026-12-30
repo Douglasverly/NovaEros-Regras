@@ -1,7 +1,7 @@
 # NOVA EROS
 ## Manual de regras do RPG
 
-**Primeiro arco · Edição para jogadores e narradores · Versão pública de revisão**
+**Primeiro arco · Edição inicial v1.0 para jogadores e narradores**
 
 > O Nova Eros combina a interpretação narrativa com regras de progressão, resolução de ações e combate. Este manual apresenta o sistema oficial. Cada narrador pode adaptar sua campanha, sem alterar o padrão das demais mesas.
 
@@ -527,7 +527,7 @@ As regras gerais orientam a progressão normal. Qualquer exceção às regras de
 - aprovar fichas existentes, determinar consequências de eventos, liberar acesso a itens e arbitrar conflitos de habilidades;
 - restaurar recursos individualmente ou para o grupo, sem que isso implique automaticamente a remoção de condições ou retorno à vida.
 
-Campanhas personalizadas mantêm suas alterações isoladas. O padrão oficial permanece a referência para o funcionamento das mecânicas e automatizações do Nova Eros.
+Campanhas personalizadas mantêm suas alterações isoladas. O padrão oficial permanece a referência para o funcionamento das mecânicas e automatizações do Nova Eros. O narrador pode cadastrar itens ou efeitos próprios e definir parâmetros não estabelecidos em sua campanha. Esses efeitos podem ser resolvidos manualmente, sem alterar os valores oficiais.
 
 ## 13. Tabelas de referência
 
