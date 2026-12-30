@@ -12,6 +12,7 @@ Use esta ficha para criar personagens ou cadastrar fichas existentes. As regras 
 | Jogador / narrador / campanha | |
 | Título / origem / idade | |
 | Raça / linhagem, se aplicável | |
+| Individualidade (Meta-Humano, definida pelo narrador) | |
 | Classe / subclasse | |
 | Hobbies / descrição narrativa (opcional) | |
 | Estado da ficha | Rascunho / aguardando aprovação / aprovada |
