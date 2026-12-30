@@ -1140,7 +1140,7 @@ Basta fazer uma oração a Amós e ele lhe atenderá. Mas ficará devendo um fav
 
 ### Feitiços Victorianos
 
-Estes dez feitiços próprios da tradição Victoriana são registrados em uma lista de slots independente das habilidades raciais. Sangue Rúnico é inerente à linhagem, mas não libera automaticamente os feitiços. O narrador determina quantos são aprendidos e quando os libera, respeitando os requisitos individuais de cada feitiço e as demais restrições aplicáveis.
+Estes dez feitiços próprios da tradição Victoriana são registrados em uma lista de slots independente das habilidades raciais. Sangue Rúnico é inerente à linhagem, mas não libera automaticamente os feitiços. O narrador determina quantos são aprendidos, quando os libera e quando evoluem de estágio, respeitando os requisitos individuais de cada feitiço e as demais restrições aplicáveis. A evolução é narrativa, sem consumo obrigatório de SCP ou progressão automática por nível.
 
 #### Fogo Azul
 
