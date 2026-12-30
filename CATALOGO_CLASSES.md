@@ -322,6 +322,8 @@ Habilitar uma Afinidade Rúnica comum concede também os bônus próprios da pro
 
 ### Magias por área de estudo
 
+O narrador determina os graus iniciais e a evolução das áreas de estudo; exemplos de fichas não estabelecem graus obrigatórios. Artefatos que concedam graus adicionais são descritos no [catálogo de artefatos](CATALOGO_ARTEFATOS.md).
+
 #### Necromante
 
 Magias relacionadas ao plano espiritual, aos mortos, invocações e barganhas sobrenaturais.
