@@ -1181,7 +1181,7 @@ O Victoriano deve se privar de utilizar qualquer habilidade de raça; do contrá
 
 #### Hibernação
 
-O Victoriano se induz a um sono profundo por um tempo indeterminado. Para ativar o feitiço, sacrifica perpetuamente 90% do Rúnico. Ao despertar, estará desnutrido e faminto e poderá agir irracionalmente. O narrador determina as consequências narrativas e qualquer progressão durante a hibernação; seus efeitos não permitem ultrapassar automaticamente os limites do arco.
+O Victoriano se induz a um sono profundo por um tempo indeterminado. A cada década de sono, há um salto de 50 LVL e 10 NVL, condicionado à passagem de tempo reconhecida pelo narrador e aos limites do arco vigente. Não há progressão automática acima do teto do arco. Para ativar o feitiço, sacrifica perpetuamente 90% do Rúnico. Após despertar, o Rúnico nativo aumentará conforme o Victoriano avançar de NVL. Ao despertar, estará desnutrido e faminto e agirá irracionalmente, atacando o primeiro que estiver à sua frente. O cristal de proteção possui Resistência base de 500 e regenera até 250 de Resistência quase instantaneamente a cada dano sofrido; a cada estágio, sua Resistência e velocidade de regeneração aumentam 25%.
 
 #### Teletransporte
 
