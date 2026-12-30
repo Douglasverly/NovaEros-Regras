@@ -18,7 +18,7 @@ Use esta ficha para criar personagens ou cadastrar fichas existentes. As regras 
 | Estado da ficha | Rascunho / aguardando aprovação / aprovada |
 | Tipo de cadastro | Novo personagem / personagem existente |
 
-Um personagem existente pode conservar sua ficha original, com ajustes de valores divergentes e alertas informativos de déficit, sem recálculo retroativo. Sua liberação depende de aprovação do narrador.
+Um personagem existente pode conservar sua ficha original, com ajustes de valores divergentes e alertas informativos de déficit, sem recálculo retroativo. Fichas criadas por jogadores dependem de aprovação do narrador; as criadas diretamente pelo narrador já nascem aprovadas.
 
 ## 2. Progressão
 
@@ -48,7 +48,7 @@ Os 50 Points da criação podem ser distribuídos entre Força, Resistência, Ve
 |---|---:|---:|---|
 | HP | | | Excedente temporário somente se permitido pela habilidade |
 | Vigor | | | Dívida pode tornar saldo negativo |
-| Rúnico nativo | | | Conforme a ficha e condições do personagem |
+| Rúnico nativo | | | +5 por nível somente quando elegível; ver regra abaixo |
 | Poder Biológico | | | Quando aplicável |
 | Energia Arcana | | | Quando aplicável |
 | Energia Vital Extra | | | Reserva separada, quando Regeneração estiver habilitada |
@@ -103,6 +103,8 @@ Distinguir slot bloqueado, disponível sem escolha e preenchido. Estágio 0 é v
 | Área de estudo | Grau | Magia escolhida | Estágio | Liberada pelo narrador? | Observações |
 |---|---|---|---|---|---|
 | | | | | | |
+
+**Progressão rúnica:** O ganho de +5 de Rúnico por nível é condicionado à elegibilidade no momento da evolução: Humanos somente quando pertencem a uma classe mística (Mago no primeiro arco); demais raças somente se tiverem Sangue Rúnico habilitado, inclusive o passivo dos Vampiros Victorianos. Sem esse requisito, o personagem novo permanece em 0/0 e não ganha Rúnico por nível. Concessões narrativas e valores anteriores são preservados, sem recálculo retroativo ou ganho de níveis anteriores ao requisito.
 
 **Para Vampiros Victorianos:** Sangue Rúnico é uma característica racial passiva, sem ocupar slot racial. Os feitiços são registrados em slots próprios, conforme a quantidade, a liberação e a evolução de estágio definidas pelo narrador, sem consumo obrigatório de SCP.
 
