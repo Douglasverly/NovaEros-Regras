@@ -1140,7 +1140,7 @@ Basta fazer uma oração a Amós e ele lhe atenderá. Mas ficará devendo um fav
 
 ### Feitiços Victorianos
 
-Estes dez feitiços próprios da tradição Victoriana são registrados em uma lista de slots independente das habilidades raciais. Sangue Rúnico é inerente à linhagem, mas não libera automaticamente os feitiços. O narrador determina quantos são aprendidos, quando os libera e quando evoluem de estágio, respeitando os requisitos individuais de cada feitiço e as demais restrições aplicáveis. A evolução é narrativa, sem consumo obrigatório de SCP ou progressão automática por nível.
+Estes dez feitiços próprios da tradição Victoriana são registrados em uma lista de slots independente das habilidades raciais. Sangue Rúnico é inerente à linhagem, mas não libera automaticamente os feitiços. O narrador determina quantos são aprendidos, quando os libera e quando evoluem de estágio, respeitando os requisitos individuais de cada feitiço e as demais restrições aplicáveis. A evolução é narrativa, sem consumo obrigatório de SCP ou progressão automática por nível. No primeiro arco, o teto padrão dos Feitiços Victorianos é o estágio V, respeitando eventuais limites individuais.
 
 #### Fogo Azul
 
@@ -1177,7 +1177,7 @@ A cada estágio consumo de runico reduz 10 e todos os efeitos de bonus e peniten
 #### Mímico
 
 É necessário ter a habilidade de raça Metamorfose. Esse feitiço permite que o vampiro se transforme temporariamente em qualquer pessoa que ja tenha visto e escutado sua voz. O feitiço dura 10 minutos e é necessario gastar 200 de Rúnico para ativa-lo. A cada estágio o tempo de duração do feitiço dobra e o consumo de rúnico reduz 10.
-O Victoriano deve se privar de utilizar qualquer habilidade de raça; do contrário, o feitiço se desfaz imediatamente.
+O Victoriano deve se privar de utilizar qualquer habilidade de raça; do contrário, o feitiço se desfaz imediatamente. A transformação em objetos, disponível a partir do estágio X, fica reservada a arcos futuros ou NPCs autorizados pelo narrador.
 
 #### Hibernação
 
