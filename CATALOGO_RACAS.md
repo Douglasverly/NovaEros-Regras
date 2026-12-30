@@ -1044,9 +1044,9 @@ Cada Estágio aumenta a possibilidade de uso ou a proporçao de um único pedido
 
 ### Vampiro Victoriano
 
-#### Sangue Rúnico
+**Característica racial passiva — Sangue Rúnico.** O Victoriano possui naturalmente Sangue Rúnico, sem ocupar slot de habilidade racial. Seu corpo funciona como canalizador de feitiços. O consumo de Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. O Victoriano pode sacrificar o turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso, penitências e demais restrições específicas. A recarga não é automática. Possuir outra habilidade habilitadora não concede ações adicionais de recarga. A característica não concede automaticamente todos os feitiços.
 
-Habilidade que possibilita ao Vampiro usar seu corpo como canalizador de feitiços. A cada estágio abre um subslot para feitiços. O consumo de Rúnico, o limite de uso em turnos e as penitências são relativos a cada feitiço. Com Sangue Rúnico ativo, o personagem pode sacrificar o turno de ataque para recuperar Rúnico nativo: role 1D10 e recupere 15 × o resultado (15 a 150), respeitando o máximo do recurso e eventuais penitências que impeçam a recarga. Possuir outra habilidade habilitadora não concede ações adicionais de recarga.
+**Habilidades raciais selecionáveis:**
 
 #### Espelho
 
