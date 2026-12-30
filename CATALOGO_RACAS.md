@@ -926,7 +926,7 @@ Meta-Humanos não possuem habilidades raciais na criação ou na progressão pad
 
 ## Vampiro
 
-Vampiros possuem duas linhagens: Vladoriana e Victoriana. Na criação padrão, escolha uma única linhagem, com acesso ao respectivo catálogo de habilidades. O narrador pode autorizar exceções específicas; por padrão, a escolha de Vampiro não concede acesso simultâneo aos dois catálogos.
+Vampiros possuem duas linhagens: Vladoriana e Victoriana. Na criação padrão, escolha uma única linhagem, com acesso ao respectivo catálogo de habilidades. O narrador pode autorizar exceções específicas; por padrão, a escolha de Vampiro não concede acesso simultâneo aos dois catálogos. As descrições específicas de cada linhagem prevalecem sobre versões genéricas divergentes, sem duplicar habilidades.
 
 ### Vampiro Vladoriano
 
@@ -1150,7 +1150,7 @@ A cada estágio o consumo reduz 5 e o Dano é +50.
 
 #### Instrumentos de Sombra
 
-A cada Estágio abre um Subslot para ser preenchida por alguma arma ou instrumento que será "masterizado". O custo será 100 de Rúnico + o dano e o peso correspondente a tabela de armas e seus materias. Dos materiais disponiveis para emular os intrumentos estão: Simultal, Cobre, Ferro, Bronze, Aço e Prata. A cada estágio é possivel fazer refinos nas suas armas de sombra ao inves de abrir um novo slot pra mais instrumentos.
+A cada Estágio abre um Subslot para ser preenchida por alguma arma ou instrumento que será "masterizado". O custo de invocação será 100 de Rúnico + dano + peso de referência da tabela de armas, conforme o material e porte copiados. O instrumento de sombra materializado possui peso efetivo zero; o peso de referência integra apenas o custo. Dos materiais disponiveis para emular os intrumentos estão: Simultal, Cobre, Ferro, Bronze, Aço e Prata. A cada estágio é possivel fazer refinos nas suas armas de sombra ao inves de abrir um novo slot pra mais instrumentos.
 
 #### Sprint
 
@@ -1171,7 +1171,7 @@ Possibilita o Bloqueio de qualquer ataque Rúnico sacrificado o mesmo valor do R
 
 #### Bestial
 
-A cada 100 de Rúnico sacrificado perpetuamente +10% de Força, Resistencia e Velocidade/+150 de Vigor/Dano de Garra Densa dobra/-50 de Inteligencia.
+A cada 100 de Rúnico investido: +10% de Força, Resistência e Velocidade; +150 de Vigor; dano de Garra Densa dobra; -50 de Inteligência. O Rúnico investido fica comprometido enquanto a transformação estiver ativa, sem recarga dessa parcela. Ao desativá-la, a recarga normal volta a ser permitida, sem restituição automática.
 A cada estágio consumo de runico reduz 10 e todos os efeitos de bonus e penitencia aumenta 10% com excessão da Garra Densa.
 
 #### Mímico
@@ -1181,7 +1181,7 @@ O Victoriano deve se privar de utilizar qualquer habilidade de raça; do contrá
 
 #### Hibernação
 
-O Victoriano se induz a um sono profundo por um tempo indeterminado. A cada década de sono, há um salto de 50 LVL e 10 NVL, condicionado à passagem de tempo reconhecida pelo narrador e aos limites do arco vigente. Não há progressão automática acima do teto do arco. Para ativar o feitiço, sacrifica 90% do saldo atual de Rúnico, sem reduzir o Rúnico máximo. A parcela consumida não pode ser recarregada durante a hibernação; a recarga normal volta a ser permitida somente após despertar, respeitando as regras de recuperação e penitências. Após despertar, o Rúnico nativo aumentará conforme o Victoriano avançar de NVL. Ao despertar, estará desnutrido e faminto e agirá irracionalmente, atacando o primeiro que estiver à sua frente. O cristal de proteção possui Resistência base de 500 e regenera até 250 de Resistência quase instantaneamente a cada dano sofrido; a cada estágio, sua Resistência e velocidade de regeneração aumentam 25%.
+O Victoriano se induz a um sono profundo por um tempo indeterminado. A cada década de sono, há um salto de 50 LVL e 10 NVL, condicionado à passagem de tempo reconhecida pelo narrador e aos limites do arco vigente. Não há progressão automática acima do teto do arco. Para ativar o feitiço, sacrifica 90% do saldo atual de Rúnico, sem reduzir o Rúnico máximo. A parcela consumida não pode ser recarregada durante a hibernação; a recarga normal volta a ser permitida somente após despertar, respeitando as regras de recuperação e penitências. Após despertar, o Rúnico nativo aumentará conforme o Victoriano avançar de NVL. Ao despertar, estará desnutrido e faminto e agirá irracionalmente, atacando o primeiro que estiver à sua frente. O cristal de proteção possui Resistência de 500 no estágio 0, aumentando 125 por estágio (I: 625; II: 750; III: 875; IV: 1.000; V: 1.125). A cada dano recebido, regenera até 250 de Resistência, sem ultrapassar sua capacidade. A velocidade de regeneração aumenta 25% por estágio; o narrador determina quando a regeneração ocorre.
 
 #### Teletransporte
 
