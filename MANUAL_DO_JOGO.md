@@ -114,7 +114,7 @@ O jogador escolhe os elementos de suas afinidades. O narrador pode conceder afin
 
 Ao incorporar à plataforma um personagem que já participou de sessões, preserve seus atributos, conquistas e recursos. É possível cadastrar os valores da ficha existente sem recalcular sua progressão passada.
 
-Se houver um déficit em relação à referência calculável do nível atual, ele será indicado para conferência. O valor não será corrigido automaticamente e o alerta não impede o envio da ficha. A aprovação do narrador é necessária antes de liberar o personagem para jogar.
+Se houver um déficit em relação à referência calculável do nível atual, ele será indicado para conferência. O valor não será corrigido automaticamente e o alerta não impede o envio da ficha. Fichas criadas por jogadores exigem aprovação do narrador antes de liberar o personagem para jogar. Fichas criadas pelo próprio narrador já são aprovadas; NPCs permanecem reservados por padrão.
 
 ## 3. Progressão e habilidades
 
@@ -128,10 +128,12 @@ A cada nível comum conquistado, o personagem recebe:
 |---|---:|
 | HP | +30 |
 | Vigor | +15 |
-| Rúnico | +5 |
+| Rúnico | +5 (quando elegível) |
 | Points | +50 |
 | SP | +5 |
 | SCP | +2 |
+
+**Progressão rúnica:** O ganho de +5 de Rúnico por nível é condicionado à elegibilidade no momento da evolução: Humanos somente quando pertencem a uma classe mística (Mago no primeiro arco); demais raças somente se tiverem Sangue Rúnico habilitado, inclusive o passivo dos Vampiros Victorianos. Sem esse requisito, o personagem novo permanece em 0/0 e não ganha Rúnico por nível. Concessões narrativas e valores anteriores são preservados, sem recálculo retroativo ou ganho de níveis anteriores ao requisito.
 
 **Regeneração ao evoluir:** O narrador concede XP e permite evolução ordinária apenas após o encerramento da sessão, com os combates finalizados. Quando o personagem sobe de nível, HP, Vigor, Rúnico nativo e Poder Biológico (quando aplicável) recuperam integralmente até seus novos máximos. Se o XP concedido não resultar em subida de nível, essa recuperação não ocorre. Reservas especiais e condições seguem suas próprias regras; não restaurar automaticamente vidas extras, Energia Vital Extra ou remover penitências. Exemplo: HP 80/100 e ganho de +30 HP resultam em 130/130.
 
