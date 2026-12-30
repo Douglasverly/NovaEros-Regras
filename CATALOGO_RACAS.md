@@ -408,7 +408,7 @@ Habilidade que permite que o Draconiano ande sobre qualquer superfície. A cada 
 
 ## Elemental
 
-A raça Elemental possui afinidades definidas na criação. A rolagem padrão de D6 concede uma afinidade com resultado 1–2, duas com 3–4 e três com 5–6. O jogador escolhe seus elementos, e o narrador pode autorizar afinidades adicionais em situações excepcionais. As habilidades neutras não dependem de uma única afinidade; para as habilidades específicas, respeite seu elemento indicado e requisitos próprios. A progressão do Poder Biológico segue as regras gerais do manual. **Vantagem racial de Crítico:** a potência mínima do Crítico é de 10% × (1 + nível elemental), aplicada ao atributo Ataque, sem teto de 100%. No nível elemental 2, o mínimo é 30%. Aplique primeiro o mínimo e depois os bônus em pontos percentuais; essa vantagem não se aplica à Defesa Instintiva. A área natural da aura depende do nível elemental; o narrador define seu alcance exato conforme o nível, sem uma fórmula fixa. Os modificadores de extensão das habilidades são aplicados sobre essa área natural.
+A raça Elemental possui afinidades definidas na criação. A rolagem padrão de D6 concede uma afinidade com resultado 1–2, duas com 3–4 e três com 5–6. O jogador escolhe seus elementos, e o narrador pode autorizar afinidades adicionais em situações excepcionais. As habilidades neutras estão disponíveis para qualquer afinidade. As específicas exigem ao menos uma das afinidades indicadas, salvo requisito expresso de combinação ou exceção autorizada pelo narrador; respeite os requisitos próprios. Afinidades cujo catálogo de habilidades ainda não esteja completo continuam permitidas, e o narrador pode cadastrar efeitos personalizados para a campanha, sem concessão automática de habilidades inexistentes. A progressão do Poder Biológico segue as regras gerais do manual. **Vantagem racial de Crítico:** a potência mínima do Crítico é de 10% × (1 + nível elemental), aplicada ao atributo Ataque, sem teto de 100%. No nível elemental 2, o mínimo é 30%. Aplique primeiro o mínimo e depois os bônus em pontos percentuais; essa vantagem não se aplica à Defesa Instintiva. A área natural da aura depende do nível elemental; o narrador define seu alcance exato conforme o nível, sem uma fórmula fixa. Os modificadores de extensão das habilidades são aplicados sobre essa área natural.
 
 ### Habilidades elementais neutras
 
@@ -922,7 +922,7 @@ Basta fazer uma oração e Amós te atenderá. Mas deverá um favor a ele. Cada 
 
 ## Meta-Humano
 
-Meta-Humanos não possuem habilidades raciais na criação ou na progressão padrão. São uma raça distinta de Humano; a perícia racial genérica de Humano não se aplica automaticamente a Meta-Humano. Qualquer individualidade ou condição narrativa do personagem é tratada pelo narrador conforme seus requisitos, sem conceder automaticamente uma habilidade racial.
+Meta-Humanos não possuem habilidades raciais na criação ou na progressão padrão. São uma raça distinta de Humano; a perícia racial genérica de Humano não se aplica automaticamente a Meta-Humano. A Individualidade é uma característica personalizada definida pelo narrador e registrada em campo próprio da ficha, sem ocupar slot de habilidade racial nem conceder automaticamente uma habilidade racial.
 
 ## Vampiro
 
