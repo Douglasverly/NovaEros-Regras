@@ -103,6 +103,12 @@ Distinguir slot bloqueado, disponível sem escolha e preenchido. Estágio 0 é v
 |---|---|---|---|---|---|
 | | | | | | |
 
+**Para Vampiros Victorianos:** Sangue Rúnico é uma característica racial passiva, sem ocupar slot racial. Os feitiços são registrados em slots próprios, conforme a quantidade e a liberação definidas pelo narrador.
+
+| Feitiço Victoriano | Estágio | Liberado pelo narrador? | Requisitos / observações |
+|---|---|---|---|
+| | | | |
+
 ## 6. Equipamento
 
 | Espaço corporal | Item equipado | Observações |
