@@ -14,7 +14,7 @@ Use esta ficha para criar personagens ou cadastrar fichas existentes. As regras 
 | Raça / linhagem, se aplicável | |
 | Individualidade (Meta-Humano, definida pelo narrador) | |
 | Classe / subclasse | |
-| Hobbies / descrição narrativa (opcional) | |
+| Talentos / descrição narrativa (opcional) | |
 | Estado da ficha | Rascunho / aguardando aprovação / aprovada |
 | Tipo de cadastro | Novo personagem / personagem existente |
 

@@ -217,7 +217,7 @@ Ataque, defesa e demais ações são resolvidos pelos valores aplicáveis e pela
 
 ### 5.1. Turnos, rodadas e iniciativa
 
-Os participantes rolam Reação para ordenar a iniciativa, do maior ao menor resultado; empates são resolvidos por nova rolagem. A ordem permanece até um evento que a altere. A entrada de novos participantes é arbitrada pelo narrador. Os participantes exercem ações ofensivas e defensivas conforme essa ordem; a rodada se encerra quando todos completarem as etapas aplicáveis. Passar a vez também cumpre o turno. Na ausência de ataque contra determinado personagem, a etapa defensiva é considerada cumprida. Ações adicionais não equivalem automaticamente a novas rodadas.
+Na preparação do combate, cada participante realiza sua rolagem de Reação individualmente para ordenar a iniciativa, do maior ao menor resultado; empates são resolvidos por nova rolagem. Antes da rolagem, o narrador pode reconhecer modificadores temporários de Reação associados a habilidades ou circunstâncias. O jogador também pode solicitar um modificador de Reação de seu personagem; ele só será aplicado à iniciativa após a aprovação do narrador, sem alterar a ficha permanente. Em situações como surpresa, pode estabelecer diretamente a ordem narrativa de iniciativa, sem exigir a rolagem. A preparação não realiza rolagens automáticas. A ordem permanece até um evento que a altere. A entrada de novos participantes é arbitrada pelo narrador. Os participantes exercem ações ofensivas e defensivas conforme essa ordem; a rodada se encerra quando todos completarem as etapas aplicáveis. Passar a vez também cumpre o turno. Na ausência de ataque contra determinado personagem, a etapa defensiva é considerada cumprida. Ações adicionais não equivalem automaticamente a novas rodadas.
 
 ### 5.2. Foco e ações simultâneas
 
@@ -229,7 +229,7 @@ O Foco também protege contra desvantagens de enfrentar inimigos simultâneos, f
 
 ### 5.3. Ataque, Esquiva e Bloqueio
 
-O defensor escolhe como se proteger:
+O defensor escolhe como se proteger. Na interface, **ATK.Base** identifica a potência do ataque físico (rolagem convencional efetiva e eventual crítico, sem acrescentar o dano da arma); as magias apresentam a Ativação separadamente do dano.
 
 | Defesa | Comparação | Resultado |
 |---|---|---|
@@ -289,7 +289,7 @@ Exemplo: Vigor máximo 100, saldo -15 → Vigor final 85. Se ainda restar dívid
 
 ### 7.1. Chances de Uso
 
-Antes de cada combate, o personagem rola um D6 para determinar sua reserva de **Chances de Uso**. Cada chance pode ser utilizada para Crítico ou Defesa Instintiva; a reserva é compartilhada. Chances não utilizadas são descartadas ao fim do combate.
+Antes de cada combate, cada personagem rola individualmente um D6 para determinar sua reserva de **Chances de Uso**, mesmo quando a ordem de iniciativa é definida narrativamente. Cada chance pode ser utilizada para Crítico ou Defesa Instintiva; a reserva é compartilhada. Chances não utilizadas são descartadas ao fim do combate.
 
 ### 7.2. Crítico
 
