@@ -261,7 +261,7 @@ A sequência ocupa o Foco ofensivo e não impede ações de outras categorias se
 
 ### 6.1. Custos e potência
 
-Após uma rolagem convencional de ataque físico, Bloqueio ou Esquiva, o personagem pode escolher usar uma face inteira de 1 até o valor sorteado, antes de confirmar. A face escolhida determina potência e custo-base de Vigor; a face original permanece registrada. Ex.: D10 sorteado 8, escolhido 5: ataque físico/Esquiva custam 50 de Vigor e Bloqueio 25, antes dos custos adicionais e respeitando a reserva disponível. A penalidade de Foco, quando aplicável, reduz apenas a face defensiva para cálculo da potência, não o custo escolhido. Rolagens extras de Crítico e Defesa Instintiva mantêm suas regras.
+Após a rolagem convencional de ataque físico, o personagem pode escolher uma face inteira de 1 até o valor sorteado, antes de confirmar. O defensor realiza uma única rolagem de D10 defensivo, sem compromisso de Vigor, antes de escolher Esquiva, Bloqueio ou não defender. Após conhecer o resultado, escolhe o tipo e a face inteira de 1 até o valor sorteado, respeitando o Vigor-base disponível; se optar por não defender, não gasta Vigor e não usa Defesa Instintiva, preservando o registro do D10 quando rolado. A escolha não permite uma nova rolagem. A face escolhida determina potência e custo-base de Vigor; a face original permanece registrada. Ex.: D10 sorteado 8, escolhido 5: ataque físico/Esquiva custam 50 de Vigor e Bloqueio 25, antes dos custos adicionais e respeitando a reserva disponível. A penalidade de Foco, quando aplicável, reduz apenas a face defensiva para cálculo da potência, não o custo escolhido. Rolagens extras de Crítico e Defesa Instintiva mantêm suas regras.
 
 | Ação | Custo-base | Vigor mínimo inicial |
 |---|---:|---:|
@@ -313,7 +313,7 @@ Gaste uma Chance de Uso para rolar um D10 adicional de defesa.
 
 **Adicional = média dos atributos de batalha Bloqueio e Esquiva × (face adicional ÷ 10).**
 
-Some o adicional ao resultado original de Bloqueio ou Esquiva. A Defesa Instintiva pode ser declarada após conhecer a rolagem original, antes de finalizar a resolução da defesa. Só pode ser usada uma vez por personagem a cada rodada, independentemente de quantos inimigos atacarem ou quantas sequências receber, respeitada a reserva compartilhada. O limite renova ao fim da rodada.
+Some o adicional ao resultado original de Bloqueio ou Esquiva. A Defesa Instintiva pode ser declarada após conhecer a rolagem original e confirmar Bloqueio ou Esquiva, antes de finalizar a resolução da defesa. Só pode ser usada uma vez por personagem a cada rodada, independentemente de quantos inimigos atacarem ou quantas sequências receber, respeitada a reserva compartilhada. O limite renova ao fim da rodada.
 
 O adicional não consome Vigor e não é afetado pela penalidade defensiva de Foco. Pode compensar a redução de potência por insuficiência de Vigor. Para iniciar a defesa convencional, ainda é necessário o Vigor mínimo correspondente.
 
