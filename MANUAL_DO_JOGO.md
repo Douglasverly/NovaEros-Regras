@@ -1,7 +1,7 @@
 # NOVA EROS
 ## Manual de regras do RPG
 
-**Primeiro arco · Edição inicial v1.0 para jogadores e narradores**
+**Primeiro arco · Edição v1.0 para jogadores e narradores, atualizada em 31/12/2026**
 
 > O Nova Eros combina a interpretação narrativa com regras de progressão, resolução de ações e combate. Este manual apresenta o sistema oficial. Cada narrador pode adaptar sua campanha, sem alterar o padrão das demais mesas.
 
@@ -68,21 +68,21 @@ Escolha uma das 13 raças disponíveis e utilize seus atributos-base. Orks não 
 
 | Raça | HP | Vigor | Força | Resistência | Velocidade | Inteligência |
 |---|---:|---:|---:|---:|---:|---:|
-| Ancestral | 820 | 60 | 100 | 80 | 120 | 180 |
-| Arcano | 620 | 120 | 250 | 120 | 130 | 170 |
-| Demônio | 520 | 150 | 270 | 150 | 150 | 150 |
-| Draconiano | 120 | 70 | 120 | 170 | 130 | 90 |
-| Elemental | 280 | 100 | 150 | 150 | 150 | 150 |
-| Elfo | 350 | 70 | 100 | 100 | 130 | 180 |
-| Elfo Negro | 380 | 90 | 150 | 80 | 140 | 160 |
-| Gigante | 500 | 150 | 250 | 250 | 50 | 50 |
-| Gigante Endiabrado | 600 | 300 | 300 | 350 | 100 | 80 |
-| Humano | 100 | 30 | 50 | 30 | 50 | 80 |
-| Lycan | 180 | 80 | 150 | 120 | 100 | 100 |
-| Meta-Humano | 120 | 40 | 70 | 50 | 70 | 100 |
-| Vampiro | 200 | 75 | 100 | 90 | 150 | 120 |
+| Ancestral | 820 | 210 | 100 | 80 | 120 | 180 |
+| Arcano | 620 | 270 | 250 | 120 | 130 | 170 |
+| Demônio | 520 | 300 | 270 | 150 | 150 | 150 |
+| Draconiano | 120 | 220 | 120 | 170 | 130 | 90 |
+| Elemental | 280 | 250 | 150 | 150 | 150 | 150 |
+| Elfo | 350 | 220 | 100 | 100 | 130 | 180 |
+| Elfo Negro | 380 | 240 | 150 | 80 | 140 | 160 |
+| Gigante | 500 | 300 | 250 | 250 | 50 | 50 |
+| Gigante Endiabrado | 600 | 450 | 300 | 350 | 100 | 80 |
+| Humano | 100 | 180 | 50 | 30 | 50 | 80 |
+| Lycan | 180 | 230 | 150 | 120 | 100 | 100 |
+| Meta-Humano | 120 | 190 | 70 | 50 | 70 | 100 |
+| Vampiro | 200 | 225 | 100 | 90 | 150 | 120 |
 
-**Reservas iniciais:** Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus valores.
+**Reservas iniciais:** Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus outros valores. O ajuste de balanceamento de 31/12/2026 acrescenta +150 ao Vigor máximo e atual das fichas existentes uma única vez, preservando o desgaste. O avanço de nível continua concedendo +15 de Vigor.
 
 ### 2.2. Escolha de classe e subclasse
 
@@ -223,7 +223,7 @@ Na preparação do combate, cada participante realiza sua rolagem de Reação in
 
 Cada personagem começa com 1 ponto de Foco e ganha +1 a cada 1.000 de Inteligência. Cada ponto permite uma ação simultânea de categoria distinta: ataque físico e magia ofensiva pertencem à mesma categoria, enquanto trocar arma e atacar podem ser ações simultâneas quando houver Foco suficiente.
 
-O Foco também protege contra desvantagens de enfrentar inimigos simultâneos, flanqueamento e surpresa. Cada ponto de Foco faltante reduz em 1 a face do D10 defensivo contra inimigos sem Foco investido, até o mínimo de 1. O custo de Vigor é calculado pela face original, não pela reduzida. Exemplo: Foco 1 contra três inimigos pode impor -2 no D10 de defesa contra os dois não focados.
+O Foco também protege contra desvantagens de enfrentar inimigos simultâneos, flanqueamento e surpresa. Cada ponto de Foco faltante reduz em 1 a face do D10 defensivo contra inimigos sem Foco investido, até o mínimo de 1. O custo de Vigor é calculado pela face voluntariamente escolhida antes da penalidade de Foco, não pela face reduzida pelo Foco. Exemplo: Foco 1 contra três inimigos pode impor -2 no D10 de defesa contra os dois não focados.
 
 É possível redistribuir Foco livremente no próprio turno. Declarar um ataque implica investir Foco no alvo. Fora do turno, não há redistribuição livre; se o inimigo focado deixar de constituir ameaça, o ponto liberado pode ser redirecionado imediatamente. O narrador pode determinar consequências narrativas adicionais.
 
@@ -261,17 +261,19 @@ A sequência ocupa o Foco ofensivo e não impede ações de outras categorias se
 
 ### 6.1. Custos e potência
 
+Após uma rolagem convencional de ataque físico, Bloqueio ou Esquiva, o personagem pode escolher usar uma face inteira de 1 até o valor sorteado, antes de confirmar. A face escolhida determina potência e custo-base de Vigor; a face original permanece registrada. Ex.: D10 sorteado 8, escolhido 5: ataque físico/Esquiva custam 50 de Vigor e Bloqueio 25, antes dos custos adicionais e respeitando a reserva disponível. A penalidade de Foco, quando aplicável, reduz apenas a face defensiva para cálculo da potência, não o custo escolhido. Rolagens extras de Crítico e Defesa Instintiva mantêm suas regras.
+
 | Ação | Custo-base | Vigor mínimo inicial |
 |---|---:|---:|
-| Ataque físico | D10 × 10 | 10 |
-| Esquiva | D10 × 10 | 10 |
-| Bloqueio | D10 × 5 | 5 |
+| Ataque físico | Face escolhida × 10 | 10 |
+| Esquiva | Face escolhida × 10 | 10 |
+| Bloqueio | Face escolhida × 5 | 5 |
 
-Se faltar Vigor para pagar o custo-base completo, a potência é limitada pela reserva efetivamente disponível. Por exemplo, com 30 de Vigor e face 8, a Esquiva aplica 30% da base e o Bloqueio aplica 60%.
+A escolha da face inteira não pode exceder o Vigor disponível para pagar integralmente o custo-base. Com 35 de Vigor e D10 8, pode escolher até 3 no ataque/Esquiva (30 Vigor) ou até 7 no Bloqueio (35 Vigor). Dados guardados entram no custo-base do ataque. Sem saldo para uma face válida, a ação convencional não pode ser confirmada.
 
 Depois de calcular e descontar o custo-base efetivo, desconte os custos adicionais aplicáveis: peso da arma utilizada no ataque ou Bloqueio, peso do escudo utilizado no Bloqueio, sobretaxa de sequência e eventual custo de Esquiva decorrente da descrição da armadura. Não cobre o peso de uma arma apenas por estar equipada.
 
-Exemplo: 50 de Vigor, D10 igual a 8 em ataque físico e arma de peso 20. O personagem aplica potência de 50%, gasta os 50 de Vigor restantes e, após descontar o peso, fica com Vigor -20.
+Exemplo: 50 de Vigor, D10 igual a 8 em ataque físico e arma de peso 20. O personagem pode escolher no máximo 5, aplicando potência de 50%, gastando os 50 de Vigor restantes e, após descontar o peso, ficando com Vigor -20.
 
 ### 6.2. Cansado e recuperação
 
@@ -311,7 +313,7 @@ Gaste uma Chance de Uso para rolar um D10 adicional de defesa.
 
 **Adicional = média dos atributos de batalha Bloqueio e Esquiva × (face adicional ÷ 10).**
 
-Some o adicional ao resultado original de Bloqueio ou Esquiva. A Defesa Instintiva pode ser declarada após conhecer a rolagem original, antes de finalizar a resolução da defesa. Só pode ser usada uma vez por sequência ofensiva recebida, em qualquer uma das defesas da sequência. Sequências independentes de inimigos diferentes permitem uma utilização cada, respeitada a reserva compartilhada.
+Some o adicional ao resultado original de Bloqueio ou Esquiva. A Defesa Instintiva pode ser declarada após conhecer a rolagem original, antes de finalizar a resolução da defesa. Só pode ser usada uma vez por personagem a cada rodada, independentemente de quantos inimigos atacarem ou quantas sequências receber, respeitada a reserva compartilhada. O limite renova ao fim da rodada.
 
 O adicional não consome Vigor e não é afetado pela penalidade defensiva de Foco. Pode compensar a redução de potência por insuficiência de Vigor. Para iniciar a defesa convencional, ainda é necessário o Vigor mínimo correspondente.
 

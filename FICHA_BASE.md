@@ -9,6 +9,8 @@ Use esta ficha para criar personagens ou cadastrar fichas existentes. As regras 
 | Campo | Preenchimento |
 |---|---|
 | Nome do personagem | |
+| Apelido público do NPC (quando o nome real estiver oculto pelo narrador) | |
+| Compartilhar atributos e recursos com demais jogadores (opcional) | Não / Sim |
 | Jogador / narrador / campanha | |
 | Título / origem / idade | |
 | Raça / linhagem, se aplicável | |
@@ -33,7 +35,7 @@ Um personagem existente pode conservar sua ficha original, com ajustes de valore
 | Nível elemental (se aplicável) | |
 | Afinidades elementais (se aplicável) | |
 
-Os 50 Points da criação podem ser distribuídos entre Força, Resistência, Velocidade e Inteligência. XP é concedido após a sessão, com os combates encerrados. Ao subir de nível, recuperar integralmente HP, Vigor, Rúnico e Poder Biológico aplicável até os novos máximos; se não houver evolução, não aplicar essa regeneração. Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus valores.
+Os 50 Points da criação podem ser distribuídos entre Força, Resistência, Velocidade e Inteligência. XP é concedido após a sessão, com os combates encerrados. Ao subir de nível, recuperar integralmente HP, Vigor, Rúnico e Poder Biológico aplicável até os novos máximos; se não houver evolução, não aplicar essa regeneração. Na criação padrão de nível 1, SP, SCP e Rúnico nativo (máximo e saldo atual) iniciam em 0. Somente Elementais começam com 100 de Poder Biológico (100/100 no nível elemental 0). As demais raças não recebem essa reserva automaticamente. O narrador pode conceder valores adicionais por decisão narrativa. Fichas existentes preservam seus demais valores; por balanceamento de 31/12/2026, adicionar +150 ao Vigor máximo e atual uma única vez, sem apagar o desgaste.
 
 ## 3. Atributos físicos e recursos
 
@@ -174,7 +176,7 @@ Distribuição dos 50 Points: +10 Força, +10 Resistência, +20 Velocidade, +10 
 | Velocidade | 50 | 20 | 70 |
 | Inteligência | 80 | 10 | 90 |
 
-HP: 100/100. Vigor: 30/30. Points disponíveis: 0 de 50. SP: 0; SCP: 0; Rúnico: 0/0. Poder Biológico: não aplicável. XP: 0/500 (exemplo de início). Foco: 1. Chances de Uso ainda não roladas, pois está fora do combate.
+HP: 100/100. Vigor: 180/180. Points disponíveis: 0 de 50. SP: 0; SCP: 0; Rúnico: 0/0. Poder Biológico: não aplicável. XP: 0/500 (exemplo de início). Foco: 1. Chances de Uso ainda não roladas, pois está fora do combate.
 
 | Ataque | Bloqueio | Esquiva | Reação | Percepção | Fuga | Arremesso |
 |---:|---:|---:|---:|---:|---:|---:|

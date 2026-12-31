@@ -15,21 +15,23 @@ Este catálogo acompanha o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as raça
 
 ## Raças disponíveis
 
+Valores-base vigentes após o balanceamento de 31/12/2026 (+150 de Vigor para todas as raças, sem alterar outros atributos nem a progressão por nível).
+
 | Raça | HP | Vigor | Força | Resistência | Velocidade | Inteligência |
 |---|---:|---:|---:|---:|---:|---:|
-| Ancestral | 820 | 60 | 100 | 80 | 120 | 180 |
-| Arcano | 620 | 120 | 250 | 120 | 130 | 170 |
-| Demônio | 520 | 150 | 270 | 150 | 150 | 150 |
-| Draconiano | 120 | 70 | 120 | 170 | 130 | 90 |
-| Elemental | 280 | 100 | 150 | 150 | 150 | 150 |
-| Elfo | 350 | 70 | 100 | 100 | 130 | 180 |
-| Elfo Negro | 380 | 90 | 150 | 80 | 140 | 160 |
-| Gigante | 500 | 150 | 250 | 250 | 50 | 50 |
-| Gigante Endiabrado | 600 | 300 | 300 | 350 | 100 | 80 |
-| Humano | 100 | 30 | 50 | 30 | 50 | 80 |
-| Lycan | 180 | 80 | 150 | 120 | 100 | 100 |
-| Meta-Humano | 120 | 40 | 70 | 50 | 70 | 100 |
-| Vampiro | 200 | 75 | 100 | 90 | 150 | 120 |
+| Ancestral | 820 | 210 | 100 | 80 | 120 | 180 |
+| Arcano | 620 | 270 | 250 | 120 | 130 | 170 |
+| Demônio | 520 | 300 | 270 | 150 | 150 | 150 |
+| Draconiano | 120 | 220 | 120 | 170 | 130 | 90 |
+| Elemental | 280 | 250 | 150 | 150 | 150 | 150 |
+| Elfo | 350 | 220 | 100 | 100 | 130 | 180 |
+| Elfo Negro | 380 | 240 | 150 | 80 | 140 | 160 |
+| Gigante | 500 | 300 | 250 | 250 | 50 | 50 |
+| Gigante Endiabrado | 600 | 450 | 300 | 350 | 100 | 80 |
+| Humano | 100 | 180 | 50 | 30 | 50 | 80 |
+| Lycan | 180 | 230 | 150 | 120 | 100 | 100 |
+| Meta-Humano | 120 | 190 | 70 | 50 | 70 | 100 |
+| Vampiro | 200 | 225 | 100 | 90 | 150 | 120 |
 
 **Ork:** indisponível como raça jogável até nova autorização.
 
@@ -267,7 +269,7 @@ O Demônio pode assumir a forma de qualquer pessoas ou animal desde que tenha um
 
 #### Manequim
 
-Essa habilidade permite que o Demônio crie um corpo falso do barro com Status Sobre-humano e, a partir do estágio I, permite substituir progressivamente um atributo físico adicional do Manequim, escolhido pelo jogador a cada estágio, pelo atributo correspondente do Demônio. O corpo falso tem como referência a ficha-base de Meta-Humano: HP 120, Vigor 40, Força 70, Resistência 50, Velocidade 70 e Inteligência 100. No estágio V, é possível controlar o Manequim mentalmente. Se ele for destruído enquanto o Demônio estiver habitando seu corpo, o corpo original será reestruturado com seus status e HP atual de 80% do próprio HP máximo, arredondado para baixo, sem redução permanente do máximo.
+Essa habilidade permite que o Demônio crie um corpo falso do barro com Status Sobre-humano e, a partir do estágio I, permite substituir progressivamente um atributo físico adicional do Manequim, escolhido pelo jogador a cada estágio, pelo atributo correspondente do Demônio. O corpo falso tem como referência a ficha-base de Meta-Humano: HP 120, Vigor 190, Força 70, Resistência 50, Velocidade 70 e Inteligência 100. No estágio V, é possível controlar o Manequim mentalmente. Se ele for destruído enquanto o Demônio estiver habitando seu corpo, o corpo original será reestruturado com seus status e HP atual de 80% do próprio HP máximo, arredondado para baixo, sem redução permanente do máximo.
 
 #### Invocação de Chamas (Mãos Incineradoras)
 
