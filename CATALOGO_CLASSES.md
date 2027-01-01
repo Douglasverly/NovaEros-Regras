@@ -17,6 +17,28 @@ Este catálogo complementa o [Manual do Jogo](MANUAL_DO_JOGO.md) e reúne as cla
 - [Cavaleiro](#cavaleiro)
 - [Guerreiro](#guerreiro)
 
+## Perícias de armas e instrumentos por classe
+
+Os bônus base de perícia racial genérica e de classe aprendidas no estágio 0 são metade do estágio I, com piso por perícia (R265); os benefícios adicionais específicos da classe permanecem conforme a regra vigente.
+
+As escolhas de perícia racial genérica de Humanos e Meta-Humanos e de perícia convencional de classe respeitam os tipos abaixo (R262). A lista deriva das armas e instrumentos associados às classes nas fontes originais e das decisões sobre Lanceiro, Lutador e Mago Arcano. Nomes equivalentes indicados não abrangem outros tipos; escolher um tipo não libera os demais do mesmo porte. O porte da arma determina os bônus, não substitui a lista da classe. Escudo é uma única perícia (R258). O narrador pode autorizar outro tipo por exceção narrativa; equipamentos continuam utilizáveis sem perícia. Escolhas já registradas são preservadas.
+
+| Classe | Tipos permitidos |
+|---|---|
+| Assassino | Fukibari, Kusarigama, Neko-Te, Shuko, Tessen, Agulhas, Bo Shuriken, Shuriken, Faca de arremesso, Kunai, Sai, Faca, Aikuchi, Kaiken, Kodachi, Adaga, Adaga longa, Espada, Florete, Sabre, Katana, Ninjaken, Naginata |
+| Arqueiro | Arco, Besta, Adaga |
+| Ladino | Faca, Adaga, Adaga longa, Florete, Espada, Besta, Corda com garra, Bomba de fumaça, Zarabatana com dardos soníferos |
+| Espadachim | Faca, Adaga, Espada, Florete, Sabre, Katana, Ninjaken, Kodachi, Bastão |
+| Lanceiro | Lança, Escudo |
+| Lutador | Bastão, Manopla |
+| Mago | Somente por exceção narrativa |
+| Caçador | Faca, Facão, Adaga, Cutelo, Machadinha, Serrote, Espada, Machado, Sabre, Lança, Besta, Corda para laço, Arataca, Picareta, Chicote, Pregos, Arpão |
+| Cavaleiro | Espada, Espada Longa, Machado, Escudo |
+| Guerreiro | Espada Longa, Montante, Massa de Ferro, Machado, Martelo, Clava, Glaive, Foice, Escudo |
+| Mago Arcano | Espada, Florete, Sabre, Katana, Ninjaken, Kodachi |
+
+Para Espadachim e Mago Arcano, a categoria histórica de espadas foi discriminada em tipos comuns das classes leves. Variantes e outros instrumentos não listados podem ser autorizados pelo narrador. Para Lutador, tipos equivalentes de combate corporal podem ser registrados por exceção narrativa; Lanceiro segue os tipos específicos de lanças e escudos. A lista não altera as restrições de acesso à classe ou os demais espaços místicos.
+
 ## Assassino
 
 **Classe leve.** Especialista em ações furtivas, infiltração, ataques surpresa e controle de presença.

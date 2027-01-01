@@ -834,11 +834,13 @@ Mediante a Morte o gigante pode renascer a partir do seu antigo corpo. A cada Es
 
 ## Humano
 
-Humanos possuem Perícia como habilidade racial em lugar de um catálogo de poderes raciais sobrenaturais.
+Humanos possuem Perícia como habilidade racial em lugar de um catálogo de poderes raciais sobrenaturais. Meta-Humanos têm acesso à mesma perícia racial.
 
 ### Perícia racial em armas e instrumentos
 
-O Humano pode escolher uma perícia para uma arma ou um instrumento de tipo específico. O porte define o bônus por estágio, mas não abrange automaticamente as demais armas do mesmo porte. A perícia em Escudo é única e se aplica a qualquer escudo utilizado, independentemente de formato ou tipo. Os bônus raciais e de classe acumulam quando se aplicam ao mesmo tipo, e cada habilidade possui seu estágio próprio. Os benefícios adicionais de perícia de classe não são concedidos pela perícia racial.
+Humanos e Meta-Humanos podem escolher uma perícia para uma arma ou um instrumento de tipo específico. A escolha respeita a lista de tipos permitidos à classe do personagem, salvo exceção narrativa do narrador (R262). O porte define o bônus por estágio, mas não abrange automaticamente as demais armas do mesmo porte. A perícia em Escudo é única e se aplica a qualquer escudo utilizado, independentemente de formato ou tipo. Os bônus raciais e de classe acumulam quando se aplicam ao mesmo tipo, e cada habilidade possui seu estágio próprio. Os benefícios adicionais de perícia de classe não são concedidos pela perícia racial.
+
+No estágio 0, uma perícia escolhida concede metade do bônus base do estágio I, arredondada para baixo por perícia (R265). Ausência de perícia não concede bônus. Estágios I e seguintes mantêm os valores da tabela.
 
 | Tipo ou porte | Bônus base por estágio |
 |---|---:|
@@ -924,7 +926,7 @@ Basta fazer uma oração e Amós te atenderá. Mas deverá um favor a ele. Cada 
 
 ## Meta-Humano
 
-Meta-Humanos não possuem habilidades raciais na criação ou na progressão padrão. São uma raça distinta de Humano; a perícia racial genérica de Humano não se aplica automaticamente a Meta-Humano. A Individualidade é uma característica personalizada definida pelo narrador e registrada em campo próprio da ficha, sem ocupar slot de habilidade racial nem conceder automaticamente uma habilidade racial.
+Meta-Humanos são uma raça distinta de Humano e podem escolher a mesma [Perícia racial em armas e instrumentos](#perícia-racial-em-armas-e-instrumentos) nos slots raciais liberados nos níveis 0, 10, 20, 30 e 40, com os mesmos estágios, bônus, acúmulo e evolução por treino narrativo. A escolha é necessária: não há perícia automática. A Individualidade é uma característica personalizada definida pelo narrador e registrada em campo próprio da ficha, sem ocupar slot de habilidade racial nem conceder automaticamente uma habilidade racial.
 
 ## Vampiro
 

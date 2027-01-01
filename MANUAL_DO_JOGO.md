@@ -151,9 +151,9 @@ A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo d
 | Perícia | 1 | 20 |
 | Subclasse | 2 | 30 e 40 |
 
-A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística. Excepcionalmente, o Mago Arcano pode escolher perícia em um tipo específico de espada no nível 20, em vez dessa terceira habilidade básica. A perícia evolui por treino narrativo. A categoria de cada espaço é obrigatória também para intervenções do narrador: habilidades raciais somente em espaços raciais, de classe nos de classe, de subclasse nos de subclasse. Permanecem a perícia racial do Humano e as particularidades místicas do espaço de perícia. Concessões narrativas continuam disponíveis separadamente.
+A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos e Meta-Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística. Excepcionalmente, o Mago Arcano pode escolher perícia em um tipo específico de espada no nível 20, em vez dessa terceira habilidade básica. A perícia evolui por treino narrativo. A categoria de cada espaço é obrigatória também para intervenções do narrador: habilidades raciais somente em espaços raciais, de classe nos de classe, de subclasse nos de subclasse. Permanecem a perícia racial de Humanos e Meta-Humanos e as particularidades místicas do espaço de perícia. Concessões narrativas continuam disponíveis separadamente.
 
-**Particularidades raciais:** Meta-Humano não possui habilidades de raça; sua Individualidade personalizada é definida pelo narrador e não ocupa slot racial. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
+**Particularidades raciais:** Meta-Humano possui a mesma perícia racial genérica de Humano, escolhida e evoluída pela mesma progressão; sua Individualidade personalizada continua definida pelo narrador e não ocupa slot racial. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
 **Habilidades e magias das classes místicas:** os dois espaços de classe e o espaço de perícia recebem três escolhas da lista Habilidades básicas de classe (níveis 1, 10 e 20). Os dois espaços de subclasse recebem duas escolhas da lista Magias específicas de Classe Mística (níveis 30 e 40). As três básicas evoluem pelos custos em SCP de classe, e as duas específicas pelos custos em SCP de subclasse, inclusive os respectivos estágios iniciais e limites. As magias por área de estudo são distintas dessas cinco escolhas e permanecem em lista própria. Na criação, o narrador determina a quantidade de magias por área de estudo permitida para cada personagem conforme a narrativa. Elas são escolhidas durante a criação da ficha, mas só podem ser utilizadas após liberação do narrador. A evolução de seus estágios também é determinada por ele. Não se aplicam automaticamente os desbloqueios por nível nem os custos comuns em SCP às magias por área de estudo. O Mago pode desenvolver mais de uma área de estudo místico, quando autorizado pelo narrador. A progressão dos graus de cada área também ocorre por decisão narrativa, sem custo fixo obrigatório de SCP. Uma magia pode alcançar um estágio superior ao grau de sua área de estudo, se o narrador autorizar.
 
@@ -362,7 +362,7 @@ Ferimentos graves podem impor penitências persistentes. Restabelecer o HP não 
 
 Ao atingir zero de Inteligência, o personagem desmaia e suas ações são interrompidas. A Inteligência efetiva não fica negativa. Para voltar a agir após esse desmaio, é necessário recuperar Inteligência acima de zero e ter o despertar reconhecido pelo narrador, respeitando as demais condições de vida.
 
-Ao atingir zero de HP, as ações são interrompidas. O narrador decide se o personagem está incapacitado, inconsciente ou morto. Um personagem inconsciente ou incapacitado volta a agir quando tiver HP positivo e o narrador remover a condição. A morte não é revertida por recuperação comum: o retorno depende de uma habilidade apropriada, como habilidade necromântica ou Barganha com a Morte, ou de uma decisão narrativa.
+Ao atingir zero de HP, as ações são interrompidas. O personagem fica provisoriamente Derrubado, sem desmaio ou morte automática. O narrador decide se o personagem está incapacitado, inconsciente ou morto. A recuperação de HP sem reconhecimento narrativo não libera a ação de um personagem derrubado. Ao atingir HP zero em combate, o combatente sai da ordem da batalha e não pode mais ser alvo; a ficha e o histórico são preservados. Recuperar HP não reintegra automaticamente à batalha em curso. O narrador classifica os participantes como aliados ou inimigos; quando restarem somente aliados após a saída do último inimigo, encerrar apenas o combate, mantendo a sessão aberta. Reforços autorizados pelo narrador entram ao fim da ordem atual sem reiniciar a rodada, rolam individualmente suas Chances de Uso e podem agir nessa rodada. Se restarem somente inimigos, o encerramento fica a critério do narrador. Um personagem inconsciente ou incapacitado volta a agir quando tiver HP positivo e o narrador remover a condição. A morte não é revertida por recuperação comum: o retorno depende de uma habilidade apropriada, como habilidade necromântica ou Barganha com a Morte, ou de uma decisão narrativa.
 
 ### 9.2. Rúnico
 
@@ -437,7 +437,7 @@ Exemplares iguais, inclusive parcialmente consumidos, podem compartilhar um slot
 
 ### 10.4. Trocas, perda e desarme
 
-Trocar armas ou equipamentos em combate custa uma ação e requer autorização do narrador. O narrador pode criar, editar ou remover itens de acordo com os acontecimentos da história; alterações solicitadas pelos jogadores dependem de aprovação.
+Fora do combate ativo do personagem, o jogador pode equipar e desequipar diretamente itens já aprovados de seu próprio inventário acessível, respeitando disponibilidade, posições, mãos e espaço. Trocar armas ou equipamentos em combate custa uma ação e requer autorização do narrador. O narrador pode criar, editar ou remover itens de acordo com os acontecimentos da história; aquisição, remoção, transferência, recuperação e demais alterações solicitadas pelos jogadores continuam dependendo de aprovação.
 
 Uma arma perdida por desarme e ainda presente no cenário fica desequipada e indisponível, mas continua registrada no inventário de seu personagem até que o narrador autorize sua recuperação. Se outro personagem a recolher, o item é transferido para o inventário de quem o recolheu, sem duplicação.
 
@@ -475,7 +475,9 @@ Os benefícios de perícia seguem a tabela por porte abaixo. As antigas bonifica
 
 A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio. A perícia em Escudo abrange qualquer escudo, independentemente de formato ou tipo. A evolução de perícia ocorre mediante treino narrativo; o narrador determina quando a perícia avança, sem custo automático de SP ou SCP.
 
-Uma restrição de classe para adquirir perícia não impede equipar ou usar a arma sem essa perícia. Um Assassino pode utilizar uma arma restrita à perícia de classe pesada, sem receber o bônus de perícia que não possui.
+A seleção de perícia racial genérica (Humano e Meta-Humano) e de perícia convencional de classe deve respeitar os tipos de armas e instrumentos permitidos na [lista por classe](CATALOGO_CLASSES.md#perícias-de-armas-e-instrumentos-por-classe). Mago Arcano pode optar por tipos específicos de espada, conforme essa lista; os demais Magos somente por exceção narrativa. Uma restrição de classe para adquirir perícia não impede equipar ou usar a arma sem essa perícia. Um Assassino pode utilizar uma arma restrita à perícia de classe pesada, sem receber o bônus de perícia que não possui.
+
+No estágio 0, uma perícia aprendida concede metade do bônus base de dano ou Bloqueio do estágio I (piso por perícia, R265). A ausência de perícia não concede bônus. A regra se aplica à perícia racial genérica e à convencional de classe, mantendo os benefícios adicionais próprios da classe e os estágios I em diante. Por exemplo, médio porte +20 de dano no estágio 0, +40 no estágio I; Escudo +37 de Bloqueio no estágio 0, +75 no estágio I.
 
 | Porte ou categoria | Bônus base por estágio | Benefício adicional da perícia de classe |
 |---|---:|---|
@@ -487,7 +489,7 @@ Uma restrição de classe para adquirir perícia não impede equipar ou usar a a
 | Arco | +30 Dano | +50 Dano em ataque concentrado e +20 Reação em disparos sequenciados |
 | Escudo | +75 Bloqueio | -20% peso |
 
-Humanos possuem a perícia genérica de armas e instrumentos como habilidade racial. Os ganhos base por estágio são iguais aos da perícia de classe. Quando ambas se aplicam ao mesmo tipo de arma, seus bônus se somam. Habilidades específicas de outras raças podem conceder benefícios próprios, conforme suas descrições.
+Humanos e Meta-Humanos possuem a perícia genérica de armas e instrumentos como habilidade racial. Os ganhos base por estágio são iguais aos da perícia de classe. Quando ambas se aplicam ao mesmo tipo de arma, seus bônus se somam. Habilidades específicas de outras raças podem conceder benefícios próprios, conforme suas descrições.
 
 ### 11.2. Durabilidade
 
