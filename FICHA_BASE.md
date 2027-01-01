@@ -98,7 +98,7 @@ Calcule com os atributos vigentes e aplique modificadores específicos somente q
 | S1 | Subclasse | Nível 30 | | | |
 | S2 | Subclasse | Nível 40 | | | |
 
-Distinguir slot bloqueado, disponível sem escolha e preenchido. Estágio 0 é válido e não equivale a bloqueado. Meta-Humanos não recebem habilidades raciais pelo modelo padrão. Narradores podem autorizar exceções à ficha.
+Distinguir slot bloqueado, disponível sem escolha e preenchido. Estágio 0 é válido e não equivale a bloqueado. Meta-Humanos não recebem habilidades raciais pelo modelo padrão. Narradores podem autorizar exceções à ficha, mas não trocar a categoria dos slots (racial, classe, subclasse e perícia), respeitadas as particularidades do Humano e das classes místicas.
 
 **Para classes místicas:** C1, C2 e normalmente P1 recebem as três habilidades básicas; S1 e S2 recebem as duas específicas. Mago Arcano pode receber perícia de espada específica em P1 quando aplicável. As magias por área de estudo têm lista independente, quantidade e evolução decididas pelo narrador.
 
@@ -133,7 +133,7 @@ Para cada item, registrar quando aplicável: tipo, material, porte, dano, Bloque
 
 ## 7. Inventário e baús
 
-Capacidade do inventário: ____ slots (narrador).
+Inventário padrão: 5 slots iniciais, ajustáveis pelo narrador. Capacidade atual: ____ slots.
 
 | Slot | Item | Quantidade | Usos restantes | Peso por unidade | Disponibilidade | Dados específicos |
 |---|---|---:|---:|---:|---|---|

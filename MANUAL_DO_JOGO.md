@@ -151,7 +151,7 @@ A ficha padrão tem 15 espaços de habilidades, incluindo um espaço exclusivo d
 | Perícia | 1 | 20 |
 | Subclasse | 2 | 30 e 40 |
 
-A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística. Excepcionalmente, o Mago Arcano pode escolher perícia em um tipo específico de espada no nível 20, em vez dessa terceira habilidade básica. A perícia evolui por treino narrativo.
+A ordem padrão de liberação é: dois espaços de classe, um de perícia e dois de subclasse. O espaço de perícia é independente dos espaços de classe e subclasse. Nos Humanos, a perícia racial continua separada e pode acumular seus bônus com a perícia de classe. As classes místicas utilizam o espaço de perícia para a terceira habilidade básica de Classe Mística. Excepcionalmente, o Mago Arcano pode escolher perícia em um tipo específico de espada no nível 20, em vez dessa terceira habilidade básica. A perícia evolui por treino narrativo. A categoria de cada espaço é obrigatória também para intervenções do narrador: habilidades raciais somente em espaços raciais, de classe nos de classe, de subclasse nos de subclasse. Permanecem a perícia racial do Humano e as particularidades místicas do espaço de perícia. Concessões narrativas continuam disponíveis separadamente.
 
 **Particularidades raciais:** Meta-Humano não possui habilidades de raça; sua Individualidade personalizada é definida pelo narrador e não ocupa slot racial. Elfo Negro utiliza as habilidades raciais de Elfo, e Gigante Endiabrado utiliza as de Gigante, mantendo seus próprios atributos-base.
 
@@ -416,11 +416,11 @@ Não há proibição de equipar armaduras pesadas para classes leves. O peso e a
 
 ### 10.2. Inventário e baú
 
-A capacidade do inventário é definida pelo narrador. Cada item possui quantidade e peso, inclusive peso zero.
+Toda ficha nova recebe o Inventário padrão com 5 slots e até 5 exemplares de consumível igual por slot. O narrador pode ajustar a capacidade e os limites. Inventários anteriores mantêm sua configuração. Cada item possui quantidade e peso, inclusive peso zero.
 
 | Armazenamento | Limite padrão de consumíveis iguais por slot | Capacidade |
 |---|---:|---|
-| Inventário | 5 exemplares | Conforme definida pelo narrador |
+| Inventário | 5 exemplares | 5 slots iniciais |
 | Baú | 10 exemplares | 10 slots iniciais |
 
 Itens iguais e agrupáveis compartilham um slot; múltiplas pilhas do mesmo tipo são possíveis quando houver espaço. O limite considera exemplares físicos, não usos.
@@ -473,7 +473,7 @@ Cada par representa **peso / dano**. PP = pequeno porte; MP = médio porte; GP =
 
 Os benefícios de perícia seguem a tabela por porte abaixo. As antigas bonificações genéricas de Bloqueio e reduções de peso por estágio não se acumulam automaticamente com os benefícios específicos atuais. Para médio e grande porte, o bônus de +10% de Bloqueio por estágio de perícia de classe é um acréscimo de 10 pontos percentuais sobre a taxa de dano da arma: 10% sem perícia, 20% no I, 30% no II e 40% no III. Para extra porte, some 20 pontos percentuais por estágio: 50% sem perícia, 70% no I, 90% no II e 110% no III. O Bloqueio adicional da arma pode superar 100% do seu dano, sem teto de 100%.
 
-A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio. A evolução de perícia ocorre mediante treino narrativo; o narrador determina quando a perícia avança, sem custo automático de SP ou SCP.
+A perícia é adquirida para um tipo específico de arma. Por exemplo, uma perícia em Katana não abrange automaticamente outras armas de mesmo porte. O porte ou categoria determina o bônus concedido por estágio. A perícia em Escudo abrange qualquer escudo, independentemente de formato ou tipo. A evolução de perícia ocorre mediante treino narrativo; o narrador determina quando a perícia avança, sem custo automático de SP ou SCP.
 
 Uma restrição de classe para adquirir perícia não impede equipar ou usar a arma sem essa perícia. Um Assassino pode utilizar uma arma restrita à perícia de classe pesada, sem receber o bônus de perícia que não possui.
 

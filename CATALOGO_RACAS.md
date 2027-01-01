@@ -838,7 +838,7 @@ Humanos possuem Perícia como habilidade racial em lugar de um catálogo de pode
 
 ### Perícia racial em armas e instrumentos
 
-O Humano pode escolher uma perícia para uma arma ou um instrumento de tipo específico. O porte define o bônus por estágio, mas não abrange automaticamente as demais armas do mesmo porte. Os bônus raciais e de classe acumulam quando se aplicam ao mesmo tipo, e cada habilidade possui seu estágio próprio. Os benefícios adicionais de perícia de classe não são concedidos pela perícia racial.
+O Humano pode escolher uma perícia para uma arma ou um instrumento de tipo específico. O porte define o bônus por estágio, mas não abrange automaticamente as demais armas do mesmo porte. A perícia em Escudo é única e se aplica a qualquer escudo utilizado, independentemente de formato ou tipo. Os bônus raciais e de classe acumulam quando se aplicam ao mesmo tipo, e cada habilidade possui seu estágio próprio. Os benefícios adicionais de perícia de classe não são concedidos pela perícia racial.
 
 | Tipo ou porte | Bônus base por estágio |
 |---|---:|
