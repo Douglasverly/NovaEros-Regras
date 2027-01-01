@@ -137,6 +137,8 @@ A cada nível comum conquistado, o personagem recebe:
 
 **Regeneração ao evoluir:** O narrador concede XP e permite evolução ordinária apenas após o encerramento da sessão, com os combates finalizados. Quando o personagem sobe de nível, HP, Vigor, Rúnico nativo e Poder Biológico (quando aplicável) recuperam integralmente até seus novos máximos. Se o XP concedido não resultar em subida de nível, essa recuperação não ocorre. Reservas especiais e condições seguem suas próprias regras; não restaurar automaticamente vidas extras, Energia Vital Extra ou remover penitências. Exemplo: HP 80/100 e ganho de +30 HP resultam em 130/130.
 
+**Ajuste manual do nível pelo narrador:** ao aumentar ou diminuir o nível de uma ficha, aplicar a diferença de níveis aos valores anteriores de progressão (HP, Vigor, Points, SP, SCP, reservas elegíveis e marcos elementais), respeitando os mínimos oficiais conhecidos e preservando acréscimos narrativos anteriores. As reservas comuns conhecidas são recuperadas até os novos máximos; atributos físicos já distribuídos, habilidades, condições e reservas especiais não são removidos ou redistribuídos automaticamente. Se o saldo livre não comportar o desconto de Points/SP/SCP, registrar o déficit e compensá-lo com os próximos ganhos, sem saldo negativo ou remoção automática de escolhas. O narrador pode corrigir esses valores livremente em outro ajuste sem mudar o nível. Cadastro histórico de ficha por jogador e valores não contabilizados continuam sem reconstrução retroativa.
+
 O progresso de uma campanha distingue objetivos concluídos, total e restantes. Exemplo: 2 de 5 concluídos, 3 restantes.
 
 ### 3.2. Habilidades e desbloqueios
